@@ -1,6 +1,44 @@
 {
-  "updatedAt": "2026-11-28T06:59:13.020390+00:00",
+  "updatedAt": "2026-11-28T18:29:47.385072+00:00",
   "posts": [
+    {
+      "slug": "hotel-trabzon-ucuz-donem-butce",
+      "category": "hotel",
+      "clusterAngle": "budget_seasons",
+      "templateType": "hotel_blog",
+      "status": "published",
+      "city": "Trabzon",
+      "cityEn": "Trabzon",
+      "cities": {
+        "tr": "Trabzon",
+        "ar": "طرابزون",
+        "ru": "Трабзон",
+        "en": "Trabzon"
+      },
+      "title": "Trabzon En Ucuz Tatil Zamanı ve Bütçe Planı (2026): $58 ile %21 Tasarruf",
+      "excerpt": "Aylara göre fiyat dalgalanmaları, omuz sezon fırsatları ve kur/kart masraflarını sıfırlama taktikleri. Bu güncel 2026 Trabzon rehberinde $58 başlangıçlı canlı fırsatla %21 tasarruf etmenin ve Trabzon en iyi oteller odaklı doğru seçimi yapmanın net adımlarını topladık.",
+      "titles": {
+        "tr": "Trabzon En Ucuz Tatil Zamanı ve Bütçe Planı (2026): $58 ile %21 Tasarruf",
+        "ar": "أرخص شهور السفر إلى طرابزون وجدول الميزانية اليومية (2026): وفر 21% ابتداءً من $58",
+        "ru": "Когда дешевле ехать в Трабзон (2026): реальный бюджет и экономия 21% от $58",
+        "en": "Cheapest Time to Visit Trabzon & Daily Budget (2026): Save 21% from $58"
+      },
+      "excerpts": {
+        "tr": "Aylara göre fiyat dalgalanmaları, omuz sezon fırsatları ve kur/kart masraflarını sıfırlama taktikleri. Bu güncel 2026 Trabzon rehberinde $58 başlangıçlı canlı fırsatla %21 tasarruf etmenin ve Trabzon en iyi oteller odaklı doğru seçimi yapmanın net adımlarını topladık.",
+        "ar": "تحليل أرخص المواسم السياحية في السنة مع جدول مصاريف يومية واقعية وأسرار تفادي فروقات الصرف. في هذا الدليل الميداني لعام 2026 حول طرابزون، نضع بين يديك بيانات حية تبدأ من $58 وتوفير يصل إلى 21% حول فنادق طرابزون.",
+        "ru": "Сезонные спады цен, таблица реальных ежедневных расходов и защита от скрытых комиссий. В этом практическом гиде 2026 года по направлению Трабзон собраны живые тарифы от $58, экономия до 21% и разбор темы «лучшие отели Трабзона».",
+        "en": "Month-by-month pricing calendar, shoulder-season drops, and real daily cost formulas. In this 2026 guide to Trabzon, we break down live pricing from $58 (up to 21% savings) and actionable insights on best hotels in Trabzon."
+      },
+      "heroImage": "https://ucuzakal.pages.dev/assets/blog/images/hotel-trabzon-ucuz-donem-butce/hero.webp?v=55c066b629",
+      "heroHash": "55c066b629",
+      "jsonUrl": "https://ucuzakal.pages.dev/assets/blog/posts/hotel-trabzon-ucuz-donem-butce.json",
+      "affiliateUrl": "https://tp.media/r?campaign_id=137&marker=798779&p=4110&trs=597953&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DTrabzon%2520Turkey%2520hotel%26type%3Dhotel",
+      "price": "$58",
+      "wordCountTr": 970,
+      "readingTimeMin": 8,
+      "publishedAt": "2026-11-28T18:29:47.385072+00:00",
+      "updatedAt": "2026-11-28T18:29:47.385072+00:00"
+    },
     {
       "slug": "flight-istanbul-istanbul-bodrum-havalimani-ulasim-esim-20261127",
       "category": "flight",
@@ -1218,5 +1256,5 @@
       "updatedAt": "2026-11-28T06:59:13.020390+00:00"
     }
   ],
-  "totalPosts": 32
+  "totalPosts": 33
 }
