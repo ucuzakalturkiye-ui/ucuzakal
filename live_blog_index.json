@@ -1,6 +1,44 @@
 {
-  "updatedAt": "2026-11-29T06:44:35.215921+00:00",
+  "updatedAt": "2026-11-29T18:31:53.588052+00:00",
   "posts": [
+    {
+      "slug": "hotel-antalya-4-gunluk-gezi-plani",
+      "category": "hotel",
+      "clusterAngle": "itinerary_guide",
+      "templateType": "hotel_blog",
+      "status": "published",
+      "city": "Antalya",
+      "cityEn": "Antalya",
+      "cities": {
+        "tr": "Antalya",
+        "ar": "أنطاليا",
+        "ru": "Анталья",
+        "en": "Antalya"
+      },
+      "title": "Antalya 4 Günlük Altın Gezi Planı ve Otel Önerileri (2026): $52'dan Başlayan Fiyatlar",
+      "excerpt": "Sabah-akşam zamanlamalı 4 günlük rota, havalimanı transferi, eSIM ve ulaşım kartı kılavuzu. Bu güncel 2026 Antalya rehberinde $52 başlangıçlı canlı fırsatla %19 tasarruf etmenin ve Antalya her şey dahil oteller odaklı doğru seçimi yapmanın net adımlarını topladık.",
+      "titles": {
+        "tr": "Antalya 4 Günlük Altın Gezi Planı ve Otel Önerileri (2026): $52'dan Başlayan Fiyatlar",
+        "ar": "أفضل جدول سياحي في أنطاليا لمدة 4 أيام (2026): المعالم والمواصلات والفنادق من $52",
+        "ru": "Идеальный маршрут по Анталье на 4 дня (2026): локации, транспорт и отели от $52",
+        "en": "Perfect 4-Day Antalya Itinerary & Hotel Base (2026): Live Stays from $52"
+      },
+      "excerpts": {
+        "tr": "Sabah-akşam zamanlamalı 4 günlük rota, havalimanı transferi, eSIM ve ulaşım kartı kılavuzu. Bu güncel 2026 Antalya rehberinde $52 başlangıçlı canlı fırsatla %19 tasarruf etmenin ve Antalya her şey dahil oteller odaklı doğru seçimi yapmanın net adımlarını topladık.",
+        "ar": "خطة عملية مرتّبة يوماً بيوم تشمل أبرز المعالم السياحية وتوقيت الزيارة المثالي والمواصلات وشريحة eSIM. في هذا الدليل الميداني لعام 2026 حول أنطاليا، نضع بين يديك بيانات حية تبدأ من $52 وتوفير يصل إلى 19% حول منتجعات أنطاليا 5 نجوم.",
+        "ru": "Пошаговый маршрут на 4 дня без очередей, логистика из аэропорта и советы по транспорту. В этом практическом гиде 2026 года по направлению Анталья собраны живые тарифы от $52, экономия до 19% и разбор темы «лучшие отели Антальи всё включено».",
+        "en": "Day-by-day sightseeing pacing paired with airport transfers, local transit passes, and eSIM tips. In this 2026 guide to Antalya, we break down live pricing from $52 (up to 19% savings) and actionable insights on best all inclusive resorts in Antalya."
+      },
+      "heroImage": "https://ucuzakal.pages.dev/assets/blog/images/hotel-antalya-4-gunluk-gezi-plani/hero.webp?v=74a5b722cc",
+      "heroHash": "74a5b722cc",
+      "jsonUrl": "https://ucuzakal.pages.dev/assets/blog/posts/hotel-antalya-4-gunluk-gezi-plani.json",
+      "affiliateUrl": "https://tp.media/r?campaign_id=137&marker=798779&p=4110&trs=597953&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DAntalya%2520Turkey%2520hotel%26type%3Dhotel",
+      "price": "$52",
+      "wordCountTr": 985,
+      "readingTimeMin": 8,
+      "publishedAt": "2026-11-29T18:31:53.588052+00:00",
+      "updatedAt": "2026-11-29T18:31:53.588052+00:00"
+    },
     {
       "slug": "flight-kazan-istanbul-en-ucuz-gunler",
       "category": "flight",
@@ -1294,5 +1332,5 @@
       "updatedAt": "2026-11-28T06:59:13.020390+00:00"
     }
   ],
-  "totalPosts": 34
+  "totalPosts": 35
 }
