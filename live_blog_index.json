@@ -1,6 +1,44 @@
 {
-  "updatedAt": "2026-11-29T18:31:53.588052+00:00",
+  "updatedAt": "2026-11-30T07:03:23.319105+00:00",
   "posts": [
+    {
+      "slug": "flight-izmir-antalya-en-ucuz-gunler",
+      "category": "flight",
+      "clusterAngle": "cheapest_dates",
+      "templateType": "flight_blog",
+      "status": "published",
+      "city": "Antalya",
+      "cityEn": "Antalya",
+      "cities": {
+        "tr": "Antalya",
+        "ar": "أنطاليا",
+        "ru": "Анталья",
+        "en": "Antalya"
+      },
+      "title": "İzmir ➔ Antalya En Ucuz Uçak Bileti Günleri (2026): $26'dan Başlayan %14 Fırsat",
+      "excerpt": "Haftanın en ucuz kalkış günleri, 21–45 gün erken rezervasyon penceresi ve fiyat dalgalanma analizi. Bu güncel 2026 İzmir ➔ Antalya rehberinde $26 başlangıçlı canlı fırsatla %14 tasarruf etmenin ve izmir antalya uçak bileti odaklı doğru seçimi yapmanın net adımlarını topladık.",
+      "titles": {
+        "tr": "İzmir ➔ Antalya En Ucuz Uçak Bileti Günleri (2026): $26'dan Başlayan %14 Fırsat",
+        "ar": "أرخص أيام وشهور حجز طيران إزمير ← أنطاليا (2026): أسعار حية من $26 وتوفير 14%",
+        "ru": "Самые дешевые дни для перелета Измир ➔ Анталья (2026): билеты от $26 (-14%)",
+        "en": "Cheapest Days to Book Izmir ➔ Antalya Flights (2026): Live Fares from $26"
+      },
+      "excerpts": {
+        "tr": "Haftanın en ucuz kalkış günleri, 21–45 gün erken rezervasyon penceresi ve fiyat dalgalanma analizi. Bu güncel 2026 İzmir ➔ Antalya rehberinde $26 başlangıçlı canlı fırsatla %14 tasarruf etmenin ve izmir antalya uçak bileti odaklı doğru seçimi yapmanın net adımlarını topladık.",
+        "ar": "تحليل أرخص أيام الأسبوع للطيران، نافذة الحجز الذهبية قبل 3–6 أسابيع، وكيفية اقتناص المقاعد المخفّضة. في هذا الدليل الميداني لعام 2026 حول إزمير ← أنطاليا، نضع بين يديك بيانات حية تبدأ من $26 وتوفير يصل إلى 14% حول أرخص تذاكر طيران إلى أنطاليا.",
+        "ru": "Анализ лучших дней недели для вылета и оптимального окна покупки за 3–6 недель. В этом практическом гиде 2026 года по направлению Измир ➔ Анталья собраны живые тарифы от $26, экономия до 14% и разбор темы «дешевые авиабилеты в Анталью».",
+        "en": "Weekly fare-drop patterns, 21–45 day booking windows, and single-seat pricing tactics. In this 2026 guide to Izmir ➔ Antalya, we break down live pricing from $26 (up to 14% savings) and actionable insights on cheapest day to fly to antalya."
+      },
+      "heroImage": "https://ucuzakal.pages.dev/assets/blog/images/flight-izmir-antalya-en-ucuz-gunler/hero.webp?v=2351590538",
+      "heroHash": "2351590538",
+      "jsonUrl": "https://ucuzakal.pages.dev/assets/blog/posts/flight-izmir-antalya-en-ucuz-gunler.json",
+      "affiliateUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FADB2112AYT1",
+      "price": "$26",
+      "wordCountTr": 958,
+      "readingTimeMin": 8,
+      "publishedAt": "2026-11-30T07:03:23.319105+00:00",
+      "updatedAt": "2026-11-30T07:03:23.319105+00:00"
+    },
     {
       "slug": "hotel-antalya-4-gunluk-gezi-plani",
       "category": "hotel",
@@ -1332,5 +1370,5 @@
       "updatedAt": "2026-11-28T06:59:13.020390+00:00"
     }
   ],
-  "totalPosts": 35
+  "totalPosts": 36
 }

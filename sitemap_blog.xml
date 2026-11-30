@@ -3,9 +3,35 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://ucuzakal.pages.dev/blog/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://ucuzakal.pages.dev/blog/flight-izmir-antalya-en-ucuz-gunler/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/flight-izmir-antalya-en-ucuz-gunler/hero.webp?v=2351590538</image:loc>
+      <image:title>İzmir ➔ Antalya En Ucuz Uçak Bileti Günleri (2026): $26&#x27;dan Başlayan %14 Fırsat</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/flight-izmir-antalya-en-ucuz-gunler/sec_1.webp?v=ceb387184b</image:loc>
+      <image:title>Antalya uçuş ve havalimanı terminali rehberi</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/flight-izmir-antalya-en-ucuz-gunler/sec_2.webp?v=195533bde0</image:loc>
+      <image:title>Antalya varış sonrası şehir merkezi ve ulaşım</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/flight-izmir-antalya-en-ucuz-gunler/sec_3.webp?v=a26f883833</image:loc>
+      <image:title>Antalya gezi rotası ve en güzel manzaralar</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/flight-izmir-antalya-en-ucuz-gunler/sec_4.webp?v=6ca9e18b5e</image:loc>
+      <image:title>Antalya varış sonrası yerel Türk mutfağı ve lezzetler</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://ucuzakal.pages.dev/blog/hotel-antalya-4-gunluk-gezi-plani/</loc>

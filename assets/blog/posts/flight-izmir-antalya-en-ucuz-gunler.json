@@ -1,0 +1,439 @@
+{
+  "slug": "flight-izmir-antalya-en-ucuz-gunler",
+  "category": "flight",
+  "clusterAngle": "cheapest_dates",
+  "marketBrainCycle": 4,
+  "templateType": "flight_blog",
+  "originalLanguage": "tr",
+  "status": "published",
+  "publishedAt": "2026-11-30T07:03:23.319105+00:00",
+  "updatedAt": "2026-11-30T07:03:23.319105+00:00",
+  "city": "Antalya",
+  "cityEn": "Antalya",
+  "cities": {
+    "tr": "Antalya",
+    "ar": "أنطاليا",
+    "ru": "Анталья",
+    "en": "Antalya"
+  },
+  "wordCountTr": 958,
+  "wordCounts": {
+    "tr": 958,
+    "ar": 1116,
+    "ru": 746,
+    "en": 810
+  },
+  "readingTimeMin": 8,
+  "externalAiPct": 14.0,
+  "heroImage": {
+    "publicUrl": "https://ucuzakal.pages.dev/assets/blog/images/flight-izmir-antalya-en-ucuz-gunler/hero.webp?v=2351590538",
+    "localPath": "assets/blog/images/flight-izmir-antalya-en-ucuz-gunler/hero.webp",
+    "hash": "2351590538",
+    "width": 1280,
+    "height": 720,
+    "aspect": "16:9",
+    "source": "UcuzaKal Curated Library",
+    "credit": "UcuzaKal",
+    "alt": "Antalya Turkey Luxury Travel Guide",
+    "alts": {
+      "tr": "İzmir ➔ Antalya En Ucuz Uçak Bileti Günleri (2026): $26'dan Başlayan %14 Fırsat",
+      "ar": "أرخص أيام وشهور حجز طيران إزمير ← أنطاليا (2026): أسعار حية من $26 وتوفير 14%",
+      "ru": "Самые дешевые дни для перелета Измир ➔ Анталья (2026): билеты от $26 (-14%)",
+      "en": "Cheapest Days to Book Izmir ➔ Antalya Flights (2026): Live Fares from $26"
+    }
+  },
+  "sectionImages": [
+    {
+      "publicUrl": "https://ucuzakal.pages.dev/assets/blog/images/flight-izmir-antalya-en-ucuz-gunler/sec_1.webp?v=ceb387184b",
+      "localPath": "assets/blog/images/flight-izmir-antalya-en-ucuz-gunler/sec_1.webp",
+      "hash": "ceb387184b",
+      "width": 1200,
+      "height": 675,
+      "aspect": "16:9",
+      "source": "UcuzaKal Curated Library",
+      "credit": "UcuzaKal",
+      "alt": "Antalya uçuş ve havalimanı terminali rehberi",
+      "alts": {
+        "tr": "Antalya uçuş ve havalimanı terminali rehberi",
+        "ar": "دليل صالات المطار والرحلات الجوية نحو أنطاليا",
+        "ru": "Терминал аэропорта и авиарейсы в Анталью",
+        "en": "Airport terminal and flight guide for Antalya"
+      },
+      "captions": {
+        "tr": "Antalya uçuş ve havalimanı terminali rehberi",
+        "ar": "دليل صالات المطار والرحلات الجوية نحو أنطاليا",
+        "ru": "Терминал аэропорта и авиарейсы в Анталью",
+        "en": "Airport terminal and flight guide for Antalya"
+      }
+    },
+    {
+      "publicUrl": "https://ucuzakal.pages.dev/assets/blog/images/flight-izmir-antalya-en-ucuz-gunler/sec_2.webp?v=195533bde0",
+      "localPath": "assets/blog/images/flight-izmir-antalya-en-ucuz-gunler/sec_2.webp",
+      "hash": "195533bde0",
+      "width": 1200,
+      "height": 675,
+      "aspect": "16:9",
+      "source": "UcuzaKal Curated Library",
+      "credit": "UcuzaKal",
+      "alt": "Antalya varış sonrası şehir merkezi ve ulaşım",
+      "alts": {
+        "tr": "Antalya varış sonrası şehir merkezi ve ulaşım",
+        "ar": "معالم أنطاليا والمواصلات السريعة من المطار",
+        "ru": "Центр города Анталья и транспорт после прилета",
+        "en": "Antalya city center highlights and airport transfers"
+      },
+      "captions": {
+        "tr": "Antalya varış sonrası şehir merkezi ve ulaşım",
+        "ar": "معالم أنطاليا والمواصلات السريعة من المطار",
+        "ru": "Центр города Анталья и транспорт после прилета",
+        "en": "Antalya city center highlights and airport transfers"
+      }
+    },
+    {
+      "publicUrl": "https://ucuzakal.pages.dev/assets/blog/images/flight-izmir-antalya-en-ucuz-gunler/sec_3.webp?v=a26f883833",
+      "localPath": "assets/blog/images/flight-izmir-antalya-en-ucuz-gunler/sec_3.webp",
+      "hash": "a26f883833",
+      "width": 1200,
+      "height": 675,
+      "aspect": "16:9",
+      "source": "UcuzaKal Curated Library",
+      "credit": "UcuzaKal",
+      "alt": "Antalya gezi rotası ve en güzel manzaralar",
+      "alts": {
+        "tr": "Antalya gezi rotası ve en güzel manzaralar",
+        "ar": "أجمل الإطلالات والمعالم السياحية في أنطاليا",
+        "ru": "Панорамные виды и лучшие маршруты в городе Анталья",
+        "en": "Scenic landmarks and itinerary in Antalya"
+      },
+      "captions": {
+        "tr": "Antalya gezi rotası ve en güzel manzaralar",
+        "ar": "أجمل الإطلالات والمعالم السياحية في أنطاليا",
+        "ru": "Панорамные виды и лучшие маршруты в городе Анталья",
+        "en": "Scenic landmarks and itinerary in Antalya"
+      }
+    },
+    {
+      "publicUrl": "https://ucuzakal.pages.dev/assets/blog/images/flight-izmir-antalya-en-ucuz-gunler/sec_4.webp?v=6ca9e18b5e",
+      "localPath": "assets/blog/images/flight-izmir-antalya-en-ucuz-gunler/sec_4.webp",
+      "hash": "6ca9e18b5e",
+      "width": 1200,
+      "height": 675,
+      "aspect": "16:9",
+      "source": "UcuzaKal Curated Library",
+      "credit": "UcuzaKal",
+      "alt": "Antalya varış sonrası yerel Türk mutfağı ve lezzetler",
+      "alts": {
+        "tr": "Antalya varış sonrası yerel Türk mutfağı ve lezzetler",
+        "ar": "تجربة المطبخ والحلويات التركية فور الوصول إلى أنطاليا",
+        "ru": "Турецкая кухня и сладости в городе Анталья",
+        "en": "Local Turkish food and sweets to try in Antalya"
+      },
+      "captions": {
+        "tr": "Antalya varış sonrası yerel Türk mutfağı ve lezzetler",
+        "ar": "تجربة المطبخ والحلويات التركية فور الوصول إلى أنطاليا",
+        "ru": "Турецкая кухня и сладости в городе Анталья",
+        "en": "Local Turkish food and sweets to try in Antalya"
+      }
+    }
+  ],
+  "deal": {
+    "price": "$26",
+    "savingsPct": 14,
+    "affiliateUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FADB2112AYT1",
+    "partner": "UcuzaKal",
+    "routeLabel": "İzmir ➔ Antalya"
+  },
+  "keywords": [
+    "izmir antalya uçak bileti",
+    "izmir antalya uçak bileti fiyatları",
+    "Antalya ucuz uçak bileti",
+    "Antalya direkt uçuşlar",
+    "Antalya Havalimanı transfer",
+    "ucuz Akdeniz uçuş fırsatları",
+    "أرخص تذاكر طيران إلى أنطاليا",
+    "رحلات مباشرة إلى مطار أنطاليا",
+    "عروض طيران أنطاليا رخيصة",
+    "التوصيل من مطار أنطاليا",
+    "cheapest day to fly to antalya",
+    "which airlines fly direct to antalya",
+    "what is the cheapest month to fly to turkey",
+    "cheapest month to fly to antalya",
+    "дешевые авиабилеты в Анталью",
+    "прямые рейсы в Анталью",
+    "трансфер из аэропорта Антальи"
+  ],
+  "keywordsByLang": {
+    "tr": [
+      "izmir antalya uçak bileti",
+      "izmir antalya uçak bileti fiyatları",
+      "Antalya ucuz uçak bileti",
+      "Antalya direkt uçuşlar",
+      "Antalya Havalimanı transfer",
+      "ucuz Akdeniz uçuş fırsatları",
+      "İzmir ➔ Antalya 2026",
+      "Antalya uçuş rehberi 2026",
+      "UcuzaKal Türkiye",
+      "ekim",
+      "tatil",
+      "planı",
+      "rehberi"
+    ],
+    "ar": [
+      "أرخص تذاكر طيران إلى أنطاليا",
+      "رحلات مباشرة إلى مطار أنطاليا",
+      "عروض طيران أنطاليا رخيصة",
+      "التوصيل من مطار أنطاليا",
+      "إزمير ← أنطاليا 2026",
+      "عروض طيران إزمير ← أنطاليا 2026",
+      "السياحة في تركيا",
+      "UcuzaKal"
+    ],
+    "ru": [
+      "дешевые авиабилеты в Анталью",
+      "прямые рейсы в Анталью",
+      "трансфер из аэропорта Антальи",
+      "Измир ➔ Анталья 2026",
+      "авиабилеты Измир ➔ Анталья 2026",
+      "Турция",
+      "UcuzaKal"
+    ],
+    "en": [
+      "cheapest day to fly to antalya",
+      "which airlines fly direct to antalya",
+      "what is the cheapest month to fly to turkey",
+      "cheapest month to fly to antalya",
+      "can you fly direct to antalya",
+      "cheap flights to Antalya",
+      "direct flights to Antalya Turkey",
+      "Antalya Airport transfer options",
+      "Izmir ➔ Antalya 2026",
+      "Antalya flight guide 2026",
+      "Turkey travel deals",
+      "UcuzaKal"
+    ]
+  },
+  "hreflang": {
+    "tr": "https://ucuzakal.pages.dev/blog/flight-izmir-antalya-en-ucuz-gunler/?lang=tr",
+    "ar": "https://ucuzakal.pages.dev/blog/flight-izmir-antalya-en-ucuz-gunler/?lang=ar",
+    "ru": "https://ucuzakal.pages.dev/blog/flight-izmir-antalya-en-ucuz-gunler/?lang=ru",
+    "en": "https://ucuzakal.pages.dev/blog/flight-izmir-antalya-en-ucuz-gunler/?lang=en",
+    "x-default": "https://ucuzakal.pages.dev/blog/flight-izmir-antalya-en-ucuz-gunler/"
+  },
+  "schemas": {
+    "article": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "İzmir ➔ Antalya En Ucuz Uçak Bileti Günleri (2026): $26'dan Başlayan %14 Fırsat",
+      "description": "İzmir ➔ Antalya En Ucuz Uçak Bileti Günleri (2026): $26'dan Başlayan %14 Fırsat — UcuzaKal 2026 rehberi: canlı $26 fırsatı ve analiz.",
+      "articleSection": "Uçuş Rehberi",
+      "keywords": "izmir antalya uçak bileti, izmir antalya uçak bileti fiyatları, Antalya ucuz uçak bileti, Antalya direkt uçuşlar, Antalya Havalimanı transfer, ucuz Akdeniz uçuş fırsatları, İzmir ➔ Antalya 2026, Antalya uçuş rehberi 2026, UcuzaKal Türkiye, ekim, tatil, planı",
+      "wordCount": 958,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://ucuzakal.pages.dev/assets/blog/images/flight-izmir-antalya-en-ucuz-gunler/hero.webp?v=2351590538",
+          "width": 1280,
+          "height": 720,
+          "caption": "İzmir ➔ Antalya En Ucuz Uçak Bileti Günleri (2026): $26'dan Başlayan %14 Fırsat"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://ucuzakal.pages.dev/assets/blog/images/flight-izmir-antalya-en-ucuz-gunler/sec_1.webp?v=ceb387184b",
+          "width": 1200,
+          "height": 675,
+          "caption": "Antalya uçuş ve havalimanı terminali rehberi"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://ucuzakal.pages.dev/assets/blog/images/flight-izmir-antalya-en-ucuz-gunler/sec_2.webp?v=195533bde0",
+          "width": 1200,
+          "height": 675,
+          "caption": "Antalya varış sonrası şehir merkezi ve ulaşım"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://ucuzakal.pages.dev/assets/blog/images/flight-izmir-antalya-en-ucuz-gunler/sec_3.webp?v=a26f883833",
+          "width": 1200,
+          "height": 675,
+          "caption": "Antalya gezi rotası ve en güzel manzaralar"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://ucuzakal.pages.dev/assets/blog/images/flight-izmir-antalya-en-ucuz-gunler/sec_4.webp?v=6ca9e18b5e",
+          "width": 1200,
+          "height": 675,
+          "caption": "Antalya varış sonrası yerel Türk mutfağı ve lezzetler"
+        }
+      ],
+      "datePublished": "2026-11-30T07:03:23.319105+00:00",
+      "dateModified": "2026-11-30T07:03:34.890073+00:00",
+      "inLanguage": "tr-TR",
+      "author": {
+        "@type": "Organization",
+        "name": "UcuzaKal Türkiye Editorial",
+        "url": "https://ucuzakal.pages.dev"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "UcuzaKal Türkiye",
+        "url": "https://ucuzakal.pages.dev"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://ucuzakal.pages.dev/blog/flight-izmir-antalya-en-ucuz-gunler/"
+      }
+    },
+    "faq": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "İzmir ➔ Antalya hattında en ucuz uçak bileti hangi günlerde bulunur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "İzmir ➔ Antalya uçuşlarında Salı, Çarşamba ve Cumartesi kalkışları Cuma ve Pazar uçuşlarına göre ortalama %18–%32 daha ekonomiktir. Güncel $26 seviyesindeki fırsatları yakalamak için 21–45 gün önceden takip önerilir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "İzmir ➔ Antalya uçuşlarında direkt uçuş mu aktarmalı uçuş mu daha mantıklıdır?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Direkt uçuşlar yolculuğu 3–6 saat kısaltır ve bagaj riskini sıfırlar. Aktarmalı bilet yalnızca en az $45–$60 net fiyat farkı varsa avantajlıdır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "SunExpress • XQ7293 ve diğer havayollarında bagaj kuralları nasıldır?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ekonomik (Light/Basic) paketlerde genellikle 8 kg kabin bagajı dahildir. 20–30 kg kayıtlı bagajı online biletleme aşamasında eklemek %50'ye yakın tasarruf sağlar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Antalya havalimanından merkeze en ekonomik ulaşım nasıl yapılır?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Antalya Uluslararası Havalimanı (AYT) varışlı seyahatlerde AntRay tramvay hattı, Havaş servisleri, 600 numaralı ekspres hat ve sabit fiyatlı özel resort transferleri en ekonomik ve dakik seçeneklerdir. Şehir içinde Antalyakart %35 avantaj sağlar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "UcuzaKal üzerindeki $26 fiyatlı biletin güncelliğini nasıl teyit ederim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "UcuzaKal bağlantıları doğrudan canlı rezervasyon ekranını açar; vergiler dahil güncel fiyatı ve müsaitliği anında görürsünüz."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kartla ödeme yaparken hangi para birimini seçmeliyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Türkiye içi harcamalarda ve bilet/otel ödemelerinde daima yerel para birimi (TRY) seçeneğini tercih ederek gizli kur komisyonlarından kaçınabilirsiniz."
+          }
+        }
+      ]
+    },
+    "breadcrumb": {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "UcuzaKal",
+          "item": "https://ucuzakal.pages.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Uçuş Rehberi",
+          "item": "https://ucuzakal.pages.dev/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "İzmir ➔ Antalya En Ucuz Uçak Bileti Günleri (2026): $26'dan Başlayan %14 Fırsat",
+          "item": "https://ucuzakal.pages.dev/blog/flight-izmir-antalya-en-ucuz-gunler/"
+        }
+      ]
+    }
+  },
+  "i18n": {
+    "tr": {
+      "title": "İzmir ➔ Antalya En Ucuz Uçak Bileti Günleri (2026): $26'dan Başlayan %14 Fırsat",
+      "metaDesc": "İzmir ➔ Antalya En Ucuz Uçak Bileti Günleri (2026): $26'dan Başlayan %14 Fırsat — UcuzaKal 2026 rehberi: canlı $26 fırsatı ve analiz.",
+      "excerpt": "Haftanın en ucuz kalkış günleri, 21–45 gün erken rezervasyon penceresi ve fiyat dalgalanma analizi. Bu güncel 2026 İzmir ➔ Antalya rehberinde $26 başlangıçlı canlı fırsatla %14 tasarruf etmenin ve izmir antalya uçak bileti odaklı doğru seçimi yapmanın net adımlarını topladık.",
+      "keywords": [
+        "izmir antalya uçak bileti",
+        "izmir antalya uçak bileti fiyatları",
+        "Antalya ucuz uçak bileti",
+        "Antalya direkt uçuşlar",
+        "Antalya Havalimanı transfer",
+        "ucuz Akdeniz uçuş fırsatları",
+        "İzmir ➔ Antalya 2026",
+        "Antalya uçuş rehberi 2026",
+        "UcuzaKal Türkiye",
+        "ekim",
+        "tatil",
+        "planı",
+        "rehberi"
+      ],
+      "html": "<div class=\"uk-takeaways\" style=\"background:rgba(232,197,90,0.08);border:1px solid rgba(232,197,90,0.35);border-radius:16px;padding:18px 22px;margin:0 0 24px;\">\n          <strong style=\"color:#f5d678;display:block;margin-bottom:10px;font-size:1.05rem;\">✨ Hızlı Karar Özeti (2026)</strong>\n          <p style=\"margin:0 0 12px;line-height:1.75;\"><strong>Hızlı karar: İzmir ➔ Antalya hattında canlı biletler $26 seviyesinden başlıyor (%14 avantaj). Salı–Çarşamba uçuşları ve online bagaj paketi toplam maliyeti en alta çeker.</strong></p>\n          <ul style=\"margin:0;padding-inline-start:20px;line-height:1.8;\">\n            <li><strong>Günün Doğrulanmış Fırsatı:</strong> <strong>$26</strong> başlangıç fiyatıyla yaklaşık <strong>%14 tasarruf</strong>.</li>\n            <li><strong>Ana Havalimanları:</strong> Antalya Uluslararası Havalimanı (AYT).</li>\n            <li><strong>Önerilen Şehir Kartı:</strong> Antalyakart.</li>\n            <li><strong>Günlük Kişi Başı Bütçe:</strong> $60–$90 (Ekonomik) | $125–$220 (Orta-Üst) | $300+ (Lüks).</li>\n          </ul>\n        </div>\n<p class=\"uk-lead\" style=\"font-size:1.12rem;line-height:1.85;font-weight:500;\">Haftanın en ucuz kalkış günleri, 21–45 gün erken rezervasyon penceresi ve fiyat dalgalanma analizi. Bu güncel 2026 İzmir ➔ Antalya rehberinde $26 başlangıçlı canlı fırsatla %14 tasarruf etmenin ve izmir antalya uçak bileti odaklı doğru seçimi yapmanın net adımlarını topladık.</p>\n<div class=\"uk-fit-verdict\" style=\"background:rgba(15,23,42,0.55);border:1px solid rgba(148,163,184,0.28);border-radius:14px;padding:16px 20px;margin:20px 0;line-height:1.75;\"><p style=\"margin:0 0 10px;\"><strong style=\"color:#4ade80;\">✅ Kimler İçin İdeal?</strong> ±2 gün tarih esnekliği olan, hafta sonu zammından kaçıp ekonomik ve hızlı ulaşım arayan yolcular için ideal.</p><p style=\"margin:0;\"><strong style=\"color:#f5d678;\">⚠️ Kimler Dikkat Etmeli / Kaçınmalı?</strong> 20 kg valizle seyahat ediyorsanız sadece kabin bagajlı Light tarifeyi seçmeyin; havalimanı bagaj ücreti bilet avantajını sıfırlar.</p></div>\n<h2>📅 İzmir ➔ Antalya Hattında En Ucuz Uçuş Günleri ve Takvim Stratejisi</h2><p>Salı, Çarşamba ve Cumartesi kalkışları hafta sonu zirvesine kıyasla ortalama %18–%30 daha ekonomiktir; canlı <strong>$26</strong> bandındaki fırsatları yakalamak için ±2 gün esneklik büyük fark yaratır.</p>\n<aside class=\"uk-deal-box\" data-mode=\"flight\" style=\"border:1px solid rgba(232,197,90,0.48);background:linear-gradient(135deg,#0f172a,#1e293b);color:#f8fafc;padding:22px;border-radius:16px;margin:26px 0;\"><div class=\"uk-deal-badge\" style=\"color:#e8c55a;font-weight:800;font-size:0.95rem;margin-bottom:6px;\">🔥 UcuzaKal Doğrulanmış Uçuş Fırsatı (%14 Avantaj)</div><div class=\"uk-deal-title\" style=\"font-size:1.18rem;font-weight:800;margin-bottom:8px;\">İzmir ➔ Antalya</div><p style=\"margin:0 0 16px;opacity:0.94;line-height:1.7;\">Canlı Başlangıç Fiyatı: <strong>$26</strong> — Anında onaylı, güncel müsaitlikli ve komisyonsuz doğrudan rezervasyon.</p><a href=\"https://tp.media/r?campaign_id=100&amp;marker=798779&amp;p=4114&amp;trs=597953&amp;u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FADB2112AYT1\" target=\"_blank\" rel=\"nofollow sponsored noopener\" class=\"uk-deal-cta\" style=\"display:inline-block;background:#e8c55a;color:#0b1120;font-weight:800;padding:12px 24px;border-radius:10px;text-decoration:none;\">Canlı Fiyatı Gör ve Rezerve Et ➔</a></aside>\n<h2 id=\"bolum-1\">1. Antalya Seyahat Stratejisi, Mevsimsellik ve 2026 Fiyat Dinamikleri</h2>\n        <p>Mayıs–Haziran ve Eylül–Ekim ayları 26–30°C deniz suyu sıcaklığı ile yaz zirvesine göre %30&#x27;a varan tasarruf sağlar. Kışın ısıtmalı havuzlu spa ve golf resortları öne çıkar. 4 ila 8 hafta öncesinden esnek iptalli fiyat sabitlemek gecelik $40–$90 arasında doğrudan tasarruf sağlar.</p>\n        <p><strong>UcuzaKal Editör Notu:</strong> Antalya seyahatinde profesyoneller yalnızca ilk ekrandaki fiyata değil; ulaşım, konum, bagaj ve sezon dengesine bakarak toplam maliyette gerçek avantaj yakalar.</p>\n<figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/flight-izmir-antalya-en-ucuz-gunler/sec_1.webp?v=ceb387184b\" alt=\"Antalya uçuş ve havalimanı terminali rehberi\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>Antalya uçuş ve havalimanı terminali rehberi</figcaption></figure>\n<h2 id=\"bolum-2\">2. İzmir ➔ Antalya Hattında Havayolu, Bagaj ve Direkt/Aktarmalı Uçuş Karşılaştırması</h2>\n        <p>İzmir ➔ Antalya güzergâhında bilet satın alırken yalnızca ilk ekrandaki baz fiyata bakmak yerine bagaj hakkı, iniş saati ve transfer maliyetini birlikte değerlendirmek gerekir. Güncel <strong>$26</strong> başlangıçlı (<strong>%14</strong> avantajlı) <strong>SunExpress • XQ7293</strong> fırsatı toplam maliyet dengesiyle öne çıkar:</p>\n        <div class=\"table-wrap\" style=\"overflow-x:auto;\">\n        <table class=\"uk-compare-table\">\n          <thead><tr><th>Uçuş Kategorisi</th><th>Tipik Fiyat Aralığı</th><th>Bagaj &amp; Esneklik</th><th>Hangi Yolcu İçin İdeal?</th></tr></thead>\n          <tbody>\n            <tr><td><strong>Doğrudan Ekonomik (Light/Eco)</strong></td><td>$26 – $115</td><td>8 kg kabin bagajı dahil, hızlı varış</td><td>3–5 günlük şehir ve hafta sonu gezginleri</td></tr>\n            <tr><td><strong>Standart Tam Hizmet (Bagajlı)</strong></td><td>$95 – $215</td><td>20–30 kg kayıtlı bagaj + ikram</td><td>Aileler ve 7+ günlük tatiller</td></tr>\n            <tr><td><strong>Tek Aktarmalı Alternatifler</strong></td><td>$85 – $180</td><td>Uzun seyahat süresi, sezonluk avantaj</td><td>Zamanı esnek bütçe odaklı yolcular</td></tr>\n            <tr><td><strong>Esnek Değişiklik (Flex)</strong></td><td>$135 – $290</td><td>Cezasız tarih değişikliği ve öncelik</td><td>İş seyahati ve esnek planlar</td></tr>\n          </tbody>\n        </table>\n        </div>\n        \n<h2 id=\"bolum-3\">3. Gerçekçi 2026 Antalya Bütçe Tablosu ve Tasarruf Formülleri</h2>\n        <div class=\"table-wrap\" style=\"overflow-x:auto;\">\n        <table class=\"uk-compare-table\">\n          <thead><tr><th>Harcama Kalemi</th><th>Ekonomik Plan ($60–$90)</th><th>Konforlu Plan ($125–$220)</th><th>VIP &amp; Lüks Plan ($300+)</th></tr></thead>\n          <tbody>\n            <tr><td><strong>Konaklama (Kişi Başı)</strong></td><td>$28 – $45</td><td>$55 – $95</td><td>$150+</td></tr>\n            <tr><td><strong>Yeme &amp; İçme</strong></td><td>$18 – $28</td><td>$38 – $65</td><td>$95+</td></tr>\n            <tr><td><strong>Şehir İçi Ulaşım</strong></td><td>$4 – $7 (Antalyakart)</td><td>$12 – $22</td><td>$45+</td></tr>\n            <tr><td><strong>Kültür ve Aktiviteler</strong></td><td>$12 – $18</td><td>$25 – $40</td><td>$70+</td></tr>\n          </tbody>\n        </table>\n        </div>\n        <ol>\n          <li><strong>Yerel Para Birimiyle (TRY) Ödeme:</strong> POS ve ATM'lerde DCC çevirimini reddederek %6–%11 gizli masraftan kurtulun.</li>\n          <li><strong>±2 Gün Esneklik:</strong> Hafta içi giriş/kalkış günleri toplam faturayı belirgin şekilde düşürür.</li>\n          <li><strong>Resmi Şehir Kartı:</strong> Antalyakart ile ulaşım giderinizi üçte bir oranında azaltın.</li>\n          <li><strong>İniş Öncesi eSIM:</strong> Havalimanındaki yüksek turist paketleri yerine yola çıkmadan internetinizi hazırlayın.</li>\n        </ol>\n<figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/flight-izmir-antalya-en-ucuz-gunler/sec_2.webp?v=195533bde0\" alt=\"Antalya varış sonrası şehir merkezi ve ulaşım\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>Antalya varış sonrası şehir merkezi ve ulaşım</figcaption></figure>\n<h2 id=\"bolum-4\">4. Havalimanı Transferi ve Mutlaka Görülmesi Gereken Duraklar</h2>\n        <p>Antalya varışlarında <strong>Antalya Uluslararası Havalimanı (AYT)</strong> üzerinden <strong>AntRay tramvay hattı, Havaş servisleri, 600 numaralı ekspres hat ve sabit fiyatlı özel resort transferleri</strong> ile merkeze kolayca ulaşabilirsiniz.</p>\n        <ul><li><strong>Kaleiçi ve Hadrian Kapısı</strong></li><li><strong>Düden ve Kurşunlu Şelaleleri</strong></li><li><strong>Aspendos Antik Tiyatrosu</strong></li><li><strong>Olympos Teleferik (Tahtalı Dağı)</strong></li><li><strong>Konyaaltı Sahil Yaşam Parkı</strong></li><li><strong>Perge Antik Kenti</strong></li></ul>\n<figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/flight-izmir-antalya-en-ucuz-gunler/sec_3.webp?v=a26f883833\" alt=\"Antalya gezi rotası ve en güzel manzaralar\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>Antalya gezi rotası ve en güzel manzaralar</figcaption></figure>\n<h2 id=\"bolum-5\">5. Antalya Gastronomi Rehberi ve Yerel Lezzetler</h2>\n        <ul><li>Tahinli Antalya piyazı ve şiş köfte</li><li>Akdeniz taze lagos ve ızgara kalamar</li><li>Serpme Yörük kahvaltısı ve turunç reçeli</li><li>Yanık dondurma ve tahinli kabak tatlısı</li></ul>\n<figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/flight-izmir-antalya-en-ucuz-gunler/sec_4.webp?v=6ca9e18b5e\" alt=\"Antalya varış sonrası yerel Türk mutfağı ve lezzetler\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>Antalya varış sonrası yerel Türk mutfağı ve lezzetler</figcaption></figure>\n<h2 id=\"bolum-6\">6. Sıkça Sorulan Sorular (SSS — Antalya 2026)</h2>\n        <div class=\"uk-faq-wrap\"><div class=\"uk-faq-item\"><h3>İzmir ➔ Antalya hattında en ucuz uçak bileti hangi günlerde bulunur?</h3><p>İzmir ➔ Antalya uçuşlarında Salı, Çarşamba ve Cumartesi kalkışları Cuma ve Pazar uçuşlarına göre ortalama %18–%32 daha ekonomiktir. Güncel $26 seviyesindeki fırsatları yakalamak için 21–45 gün önceden takip önerilir.</p></div><div class=\"uk-faq-item\"><h3>İzmir ➔ Antalya uçuşlarında direkt uçuş mu aktarmalı uçuş mu daha mantıklıdır?</h3><p>Direkt uçuşlar yolculuğu 3–6 saat kısaltır ve bagaj riskini sıfırlar. Aktarmalı bilet yalnızca en az $45–$60 net fiyat farkı varsa avantajlıdır.</p></div><div class=\"uk-faq-item\"><h3>SunExpress • XQ7293 ve diğer havayollarında bagaj kuralları nasıldır?</h3><p>Ekonomik (Light/Basic) paketlerde genellikle 8 kg kabin bagajı dahildir. 20–30 kg kayıtlı bagajı online biletleme aşamasında eklemek %50&#x27;ye yakın tasarruf sağlar.</p></div><div class=\"uk-faq-item\"><h3>Antalya havalimanından merkeze en ekonomik ulaşım nasıl yapılır?</h3><p>Antalya Uluslararası Havalimanı (AYT) varışlı seyahatlerde AntRay tramvay hattı, Havaş servisleri, 600 numaralı ekspres hat ve sabit fiyatlı özel resort transferleri en ekonomik ve dakik seçeneklerdir. Şehir içinde Antalyakart %35 avantaj sağlar.</p></div><div class=\"uk-faq-item\"><h3>UcuzaKal üzerindeki $26 fiyatlı biletin güncelliğini nasıl teyit ederim?</h3><p>UcuzaKal bağlantıları doğrudan canlı rezervasyon ekranını açar; vergiler dahil güncel fiyatı ve müsaitliği anında görürsünüz.</p></div><div class=\"uk-faq-item\"><h3>Kartla ödeme yaparken hangi para birimini seçmeliyim?</h3><p>Türkiye içi harcamalarda ve bilet/otel ödemelerinde daima yerel para birimi (TRY) seçeneğini tercih ederek gizli kur komisyonlarından kaçınabilirsiniz.</p></div></div>\n<aside class=\"uk-deal-box\" data-mode=\"flight\" style=\"border:1px solid rgba(232,197,90,0.48);background:linear-gradient(135deg,#0f172a,#1e293b);color:#f8fafc;padding:22px;border-radius:16px;margin:26px 0;\"><div class=\"uk-deal-badge\" style=\"color:#e8c55a;font-weight:800;font-size:0.95rem;margin-bottom:6px;\">🔥 UcuzaKal Doğrulanmış Uçuş Fırsatı (%14 Avantaj)</div><div class=\"uk-deal-title\" style=\"font-size:1.18rem;font-weight:800;margin-bottom:8px;\">İzmir ➔ Antalya</div><p style=\"margin:0 0 16px;opacity:0.94;line-height:1.7;\">Canlı Başlangıç Fiyatı: <strong>$26</strong> — Anında onaylı, güncel müsaitlikli ve komisyonsuz doğrudan rezervasyon.</p><a href=\"https://tp.media/r?campaign_id=100&amp;marker=798779&amp;p=4114&amp;trs=597953&amp;u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FADB2112AYT1\" target=\"_blank\" rel=\"nofollow sponsored noopener\" class=\"uk-deal-cta\" style=\"display:inline-block;background:#e8c55a;color:#0b1120;font-weight:800;padding:12px 24px;border-radius:10px;text-decoration:none;\">Güncel Müsaitliği Kontrol Et ➔</a></aside>\n<section class=\"uk-internal-links\"><h3>Bu Konuyla İlgili Diğer Türkiye Rehberleri</h3><ul><li><a href=\"https://ucuzakal.pages.dev/blog/hotel-antalya-4-gunluk-gezi-plani/\" style=\"color:#e8c55a;text-decoration:underline;\">Antalya 4 Günlük Altın Gezi Planı ve Otel Önerileri (2026): $52&#x27;dan Başlayan Fiyatlar</a></li><li><a href=\"https://ucuzakal.pages.dev/blog/hotel-antalya-ucuz-donem-butce-ucuz-donem-butce-20261126/\" style=\"color:#e8c55a;text-decoration:underline;\">Antalya En Ucuz Tatil Zamanı ve Bütçe Planı (2026): $52 ile %19 Tasarruf</a></li><li><a href=\"https://ucuzakal.pages.dev/blog/flight-antalya-istanbul-antalya-20261123/\" style=\"color:#e8c55a;text-decoration:underline;\">İstanbul ➔ Antalya En Ucuz Uçak Bileti Günleri (2026): $23&#x27;dan Başlayan %14 Fırsat</a></li><li><a href=\"https://ucuzakal.pages.dev/blog/flight-kazan-istanbul-en-ucuz-gunler/\" style=\"color:#e8c55a;text-decoration:underline;\">Kazan ➔ İstanbul En Ucuz Uçak Bileti Günleri (2026): $60&#x27;dan Başlayan %14 Fırsat</a></li></ul></section>\n<section class=\"uk-seo-tags\" style=\"margin-top:26px;padding-top:18px;border-top:1px solid rgba(148,163,184,0.18);\"><strong style=\"display:block;font-size:0.9rem;color:#94a3b8;margin-bottom:8px;\">Popüler Arama Konuları</strong><div><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#izmir antalya uçak bileti</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#izmir antalya uçak bileti fiyatları</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#Antalya ucuz uçak bileti</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#Antalya direkt uçuşlar</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#Antalya Havalimanı transfer</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#ucuz Akdeniz uçuş fırsatları</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#İzmir ➔ Antalya 2026</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#Antalya uçuş rehberi 2026</span></div></section>"
+    },
+    "ar": {
+      "title": "أرخص أيام وشهور حجز طيران إزمير ← أنطاليا (2026): أسعار حية من $26 وتوفير 14%",
+      "metaDesc": "أرخص أيام وشهور حجز طيران إزمير ← أنطاليا (2026): أسعار حية من $26 وتوفير 14% — دليل UcuzaKal الشامل مع مقارنة ميدانية وأسعار حية.",
+      "excerpt": "تحليل أرخص أيام الأسبوع للطيران، نافذة الحجز الذهبية قبل 3–6 أسابيع، وكيفية اقتناص المقاعد المخفّضة. في هذا الدليل الميداني لعام 2026 حول إزمير ← أنطاليا، نضع بين يديك بيانات حية تبدأ من $26 وتوفير يصل إلى 14% حول أرخص تذاكر طيران إلى أنطاليا.",
+      "keywords": [
+        "أرخص تذاكر طيران إلى أنطاليا",
+        "رحلات مباشرة إلى مطار أنطاليا",
+        "عروض طيران أنطاليا رخيصة",
+        "التوصيل من مطار أنطاليا",
+        "إزمير ← أنطاليا 2026",
+        "عروض طيران إزمير ← أنطاليا 2026",
+        "السياحة في تركيا",
+        "UcuzaKal"
+      ],
+      "html": "\n        <div dir=\"rtl\" class=\"uk-rtl-article\">\n          <div class=\"uk-takeaways\" style=\"background:rgba(232,197,90,0.08);border:1px solid rgba(232,197,90,0.35);border-radius:16px;padding:18px 22px;margin:0 0 24px;\">\n            <strong style=\"color:#f5d678;display:block;margin-bottom:10px;font-size:1.05rem;\">✨ ملخص القرار السريع قبل الحجز (2026)</strong>\n            <p style=\"margin:0 0 12px;line-height:1.8;\"><strong>الخلاصة المباشرة: تبدأ تذاكر إزمير ← أنطاليا الحية من $26 (توفير 14%)؛ احجز قبل 3–5 أسابيع واختر تذكرة شاملة الأمتعة إذا كنت مسافراً مع عائلتك لتفادي رسوم المطار المضاعفة.</strong></p>\n            <ul style=\"margin:0;padding-inline-start:20px;line-height:1.85;\">\n              <li><strong>أفضل سعر حي موثّق اليوم:</strong> يبدأ من <strong>$26</strong> بنسبة توفير تقارب <strong>14%</strong>.</li>\n              <li><strong>المطارات الرئيسية:</strong> مطار أنطاليا الدولي (AYT).</li>\n              <li><strong>بطاقة المواصلات الموصى بها:</strong> بطاقة أنطاليا كارت (Antalyakart).</li>\n              <li><strong>الميزانية اليومية للفرد:</strong> $60–$90 (اقتصادي) | $125–$220 (مريح) | $300+ (فاخر).</li>\n            </ul>\n          </div>\n\n          <p class=\"uk-lead\" style=\"font-size:1.12rem;line-height:1.95;font-weight:500;\">تحليل أرخص أيام الأسبوع للطيران، نافذة الحجز الذهبية قبل 3–6 أسابيع، وكيفية اقتناص المقاعد المخفّضة. في هذا الدليل الميداني لعام 2026 حول إزمير ← أنطاليا، نضع بين يديك بيانات حية تبدأ من $26 وتوفير يصل إلى 14% حول أرخص تذاكر طيران إلى أنطاليا.</p>\n\n          <div class=\"uk-fit-verdict\" style=\"background:rgba(15,23,42,0.55);border:1px solid rgba(148,163,184,0.28);border-radius:14px;padding:16px 20px;margin:20px 0;line-height:1.75;\"><p style=\"margin:0 0 10px;\"><strong style=\"color:#4ade80;\">✅ لمن يناسب هذا الخيار؟</strong> مناسب للمسافرين والعائلات الباحثين عن رحلة مباشرة أو سريعة على خط إزمير ← أنطاليا مع مرونة ± يومين لاقتناص السعر الحي.</p><p style=\"margin:0;\"><strong style=\"color:#f5d678;\">⚠️ لمن لا يناسب (تنبيه صريح قبل الحجز)؟</strong> لا تحجز التذكرة الاقتصادية الخفيفة (Light) إذا كان لديك أكثر من حقيبة مقصورة 8 كغ أو وصول بعد منتصف الليل دون حساب تكلفة التوصيل.</p></div>\n          <h2>📅 تحليل أرخص أيام الأسبوع لحجز مسار إزمير ← أنطاليا</h2><p>تُظهر بيانات الطيران أن رحلات منتصف الأسبوع (الثلاثاء والأربعاء والسبت) على خط <strong>إزمير ← أنطاليا</strong> تنخفض عادةً بنسبة 18%–30% عن يومي الجمعة والأحد، ما يقرّبك من اقتناص تذاكر تبدأ من <strong>$26</strong>.</p>\n          <aside class=\"uk-deal-box\" data-mode=\"flight\" style=\"border:1px solid rgba(232,197,90,0.48);background:linear-gradient(135deg,#0f172a,#1e293b);color:#f8fafc;padding:22px;border-radius:16px;margin:26px 0;\"><div class=\"uk-deal-badge\" style=\"color:#e8c55a;font-weight:800;font-size:0.95rem;margin-bottom:6px;\">🔥 عرض UcuzaKal الموثّق (تذاكر الطيران) — توفير 14%</div><div class=\"uk-deal-title\" style=\"font-size:1.18rem;font-weight:800;margin-bottom:8px;\">إزمير ← أنطاليا</div><p style=\"margin:0 0 16px;opacity:0.94;line-height:1.7;\">السعر الحي يبدأ من: <strong>$26</strong> — حجز مباشر وسريع بتأكيد فوري وأفضل سعر متاح بدون أي رسوم إضافية.</p><a href=\"https://tp.media/r?campaign_id=100&amp;marker=798779&amp;p=4114&amp;trs=597953&amp;u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FADB2112AYT1\" target=\"_blank\" rel=\"nofollow sponsored noopener\" class=\"uk-deal-cta\" style=\"display:inline-block;background:#e8c55a;color:#0b1120;font-weight:800;padding:12px 24px;border-radius:10px;text-decoration:none;\">اعرض السعر الحي واحجز الآن ←</a></aside>\n\n          <h2 id=\"sec-1\">1. استراتيجية السفر إلى أنطاليا وأفضل توقيت في 2026</h2>\n          <p>تجمع أشهر مايو–يونيو وسبتمبر–أكتوبر بين مياه البحر الدافئة (26–30 درجة) وتوفير يصل إلى 30% مقارنة بذروة يوليو وأغسطس، بينما تتألق منتجعات السبا والمسابح المدفأة طوال الشتاء.</p>\n          <p><strong>رؤية محرري UcuzaKal:</strong> السر الذي يميّز المسافر الخبير في أنطاليا هو حساب التكلفة الكاملة من باب المنزل حتى الفندق (السعر + المواصلات + الأمتعة + صرف العملة) بدلاً من السعر المبدئي وحده.</p>\n\n          <figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/flight-izmir-antalya-en-ucuz-gunler/sec_1.webp?v=ceb387184b\" alt=\"دليل صالات المطار والرحلات الجوية نحو أنطاليا\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>دليل صالات المطار والرحلات الجوية نحو أنطاليا</figcaption></figure>\n\n          <h2 id=\"sec-2\">2. تحليل مسار الطيران إزمير ← أنطاليا ومقارنة التذاكر</h2>\n          \n            <p>عند مقارنة تذاكر مسار <strong>إزمير ← أنطاليا</strong>، لا يكفي النظر إلى السعر المبدئي الظاهر أولاً؛ فالفارق الحقيقي يظهر عند جمع رسوم الأمتعة المشحونة، توقيت الوصول للمطار، وتكلفة المواصلات الليلية:</p>\n            <div class=\"table-wrap\" style=\"overflow-x:auto;\">\n            <table class=\"uk-compare-table\">\n              <thead><tr><th>فئة التذكرة</th><th>متوسط السعر</th><th>الأمتعة والمرونة</th><th>لمن تناسب؟</th></tr></thead>\n              <tbody>\n                <tr><td><strong>رحلة مباشرة اقتصادية</strong></td><td>$26 – $115</td><td>حقيبة مقصورة 8 كغ، وصول سريع ومباشر</td><td>الرحلات القصيرة وعطلات نهاية الأسبوع</td></tr>\n                <tr><td><strong>تذكرة قياسية مع أمتعة</strong></td><td>$95 – $215</td><td>حقيبة مشحونة 20–30 كغ + وجبة</td><td>العائلات والرحلات الأطول من 5 أيام</td></tr>\n                <tr><td><strong>رحلة بتوقف واحد (ترانزيت)</strong></td><td>$85 – $180</td><td>مدة سفر أطول مع مرونة أسعار موسمية</td><td>المسافرون ذوو الجدول المرن</td></tr>\n                <tr><td><strong>الفئة المرنة (Flex)</strong></td><td>$135 – $290</td><td>تعديل الموعد بدون غرامة وأولوية صعود</td><td>رحلات العمل والمواعيد غير المؤكدة</td></tr>\n              </tbody>\n            </table>\n            </div>\n            \n\n          <h2 id=\"sec-3\">3. جدول الميزانية اليومية الحقيقية و6 أسرار لتوفير 35%</h2>\n          <div class=\"table-wrap\" style=\"overflow-x:auto;\">\n          <table class=\"uk-compare-table\">\n            <thead><tr><th>بند المصروف</th><th>الخطة الاقتصادية ($60–$90)</th><th>الخطة المتوسطة ($125–$220)</th><th>التجربة الفاخرة ($300+)</th></tr></thead>\n            <tbody>\n              <tr><td><strong>الإقامة (حصة الفرد)</strong></td><td>$28 – $45</td><td>$55 – $95</td><td>$150+</td></tr>\n              <tr><td><strong>الطعام والمقاهي</strong></td><td>$18 – $28</td><td>$38 – $65</td><td>$95+</td></tr>\n              <tr><td><strong>المواصلات اليومية</strong></td><td>$4 – $7</td><td>$12 – $22</td><td>$45+</td></tr>\n              <tr><td><strong>الأنشطة والمعالم</strong></td><td>$12 – $18</td><td>$25 – $40</td><td>$70+</td></tr>\n            </tbody>\n          </table>\n          </div>\n          <ol>\n            <li><strong>ادفع دائماً بالليرة التركية (TRY):</strong> ارفض التحويل الفوري لعملة بلدك لتفادي خسارة 6%–11%.</li>\n            <li><strong>تجنّب صرافة المطار لمبالغ كبيرة:</strong> اصرف مبلغاً بسيطاً للمواصلات فقط.</li>\n            <li><strong>استفد من مرونة ± يومين:</strong> تحريك الموعد 48 ساعة قد يمنحك توفيراً يصل إلى <strong>14%</strong>.</li>\n            <li><strong>استخرج بطاقة أنطاليا كارت (Antalyakart) فور الوصول:</strong> تقلل مصروف التنقل اليومي بأكثر من الثلث.</li>\n            <li><strong>فعّل شريحة eSIM قبل الإقلاع:</strong> أوفر بكثير من أسعار شرائح المطارات.</li>\n            <li><strong>قارن العروض المحدّثة كل 72 ساعة:</strong> تضمن لك اقتناص أفضل سعر حي في السوق.</li>\n          </ol>\n\n          <figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/flight-izmir-antalya-en-ucuz-gunler/sec_2.webp?v=195533bde0\" alt=\"معالم أنطاليا والمواصلات السريعة من المطار\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>معالم أنطاليا والمواصلات السريعة من المطار</figcaption></figure>\n\n          <h2 id=\"sec-4\">4. المواصلات من المطار وأبرز المعالم في أنطاليا</h2>\n          <p>تبدأ رحلتك بسلاسة عبر <strong>مطار أنطاليا الدولي (AYT)</strong>، مع خيارات موثوقة تشمل <strong>ترام أنتراي (AntRay)، حافلات هافاش (Havaş)، خط 600 السريع، والتوصيل الخاص المباشر إلى المنتجعات</strong>. وللمسافرين مع عائلة وحقائب كبيرة، فإن التوصيل الخاص بسعر ثابت يختصر الوقت والجهد.</p>\n          <ul><li><strong>البلدة القديمة كاليتشي وبوابة هادريان</strong></li><li><strong>شلالات دودن وكورشونلو الطبيعية</strong></li><li><strong>مسرح أسبندوس الروماني التاريخي</strong></li><li><strong>تلفريك أوليمبوس نحو قمة جبل تهتلي</strong></li><li><strong>متنزه وشاطئ كونيالتي الساحلي</strong></li><li><strong>مدينة بيرجي الأثرية العريقة</strong></li></ul>\n\n          <figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/flight-izmir-antalya-en-ucuz-gunler/sec_3.webp?v=a26f883833\" alt=\"أجمل الإطلالات والمعالم السياحية في أنطاليا\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>أجمل الإطلالات والمعالم السياحية في أنطاليا</figcaption></figure>\n\n          <h2 id=\"sec-5\">5. المطبخ المحلي وأشهر الأطباق والحلويات التي لا تُفوّت</h2>\n          <ul><li>سلطة البياز الأنطالية بالطحينة مع الكفتة المشوية على الفحم</li><li>الأسماك المتوسطية الطازجة والمأكولات البحرية على الميناء</li><li>الفطور الريفي التركي مع مربى النارنج المحلي</li><li>حلوى اليقطين بالطحينة والجوز والمثلجات التركية المميزة</li></ul>\n\n          <figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/flight-izmir-antalya-en-ucuz-gunler/sec_4.webp?v=6ca9e18b5e\" alt=\"تجربة المطبخ والحلويات التركية فور الوصول إلى أنطاليا\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>تجربة المطبخ والحلويات التركية فور الوصول إلى أنطاليا</figcaption></figure>\n\n          <h2 id=\"sec-6\">6. الأسئلة الشائعة حول إزمير ← أنطاليا (2026)</h2>\n          <div class=\"uk-faq-wrap\"><div class=\"uk-faq-item\"><h3>ما هو أفضل وقت لحجز تذاكر طيران إزمير ← أنطاليا في 2026؟</h3><p>للحصول على أفضل توازن بين الطقس والأسعار المخفّضة، يُنصح بالحجز قبل السفر بـ 3 إلى 6 أسابيع واستهداف أشهر الربيع والخريف؛ حيث تتيح لك هذه الفترات اقتناص عروض تبدأ من $26 وتوفير يصل إلى 14%.</p></div><div class=\"uk-faq-item\"><h3>كيف أتنقّل من المطار إلى وسط أنطاليا بأوفر وأسرع طريقة؟</h3><p>تخدم المدينة عبر مطار أنطاليا الدولي (AYT)، وأكثر وسائل النقل توفيراً ودقة هي ترام أنتراي (AntRay)، حافلات هافاش (Havaş)، خط 600 السريع، والتوصيل الخاص المباشر إلى المنتجعات. داخل المدينة، تمنحك بطاقة أنطاليا كارت (Antalyakart) خصماً ملموساً مقارنة بالتذاكر الفردية.</p></div><div class=\"uk-faq-item\"><h3>ما هو أفضل حي للسكن في أنطاليا للعائلات العربية؟</h3><p>إذا كانت أولويتك القرب من المعالم التاريخية فإن لارا وكوندو مثالي، بينما تتفوق كونيالتي في الشقق الفندقية الواسعة والمناسبة للعائلات، وتبقى بيليك الخيار الأول للإقامة الفاخرة.</p></div><div class=\"uk-faq-item\"><h3>هل الشقق الفندقية أم الفنادق أم المنتجعات أوفر في أنطاليا؟</h3><p>للمسافرين الأفراد والأزواج لرحلات قصيرة (2–4 ليالٍ) توفر الفنادق المركزية قيمة ممتازة، أما للعائلات من 4 أفراد فأكثر فتوفر الشقق الفندقية المزوّدة بمطبخ حتى 40% من مصروف الطعام والإقامة، فيما تتفوق المنتجعات الشاملة في عطلات الاستجمام.</p></div><div class=\"uk-faq-item\"><h3>كم تبلغ الميزانية اليومية الحقيقية للشخص في أنطاليا لعام 2026؟</h3><p>تبلغ الميزانية الاقتصادية نحو $60–$90 يومياً، والمتوسطة المريحة نحو $125–$220، أما تجربة الفنادق الفاخرة والمطاعم الراقية فتبدأ من $300+ يومياً.</p></div><div class=\"uk-faq-item\"><h3>ما هي أفضل طريقة للدفع وتصريف العملات في تركيا بدون خسارة؟</h3><p>تجنّب تصريف كامل المبلغ داخل المطار، وعند الدفع بالبطاقة البنكية أو السحب من الصراف اختر دائماً السحب بالليرة التركية (TRY) وارفض التحويل الفوري لعملة بلدك لتفادي عمولة خفية تتراوح بين 6% و11%.</p></div><div class=\"uk-faq-item\"><h3>كيف أتحقق من السعر الحي لعرض $26 داخل هذا الدليل؟</h3><p>جميع روابط الحجز في UcuzaKal تنقلك مباشرة إلى صفحة الحجز الحية لعرض السعر المحدث والتوافر الفوري دون أي وسطاء أو رسوم إضافية.</p></div></div>\n\n          <aside class=\"uk-deal-box\" data-mode=\"flight\" style=\"border:1px solid rgba(232,197,90,0.48);background:linear-gradient(135deg,#0f172a,#1e293b);color:#f8fafc;padding:22px;border-radius:16px;margin:26px 0;\"><div class=\"uk-deal-badge\" style=\"color:#e8c55a;font-weight:800;font-size:0.95rem;margin-bottom:6px;\">🔥 عرض UcuzaKal الموثّق (تذاكر الطيران) — توفير 14%</div><div class=\"uk-deal-title\" style=\"font-size:1.18rem;font-weight:800;margin-bottom:8px;\">إزمير ← أنطاليا</div><p style=\"margin:0 0 16px;opacity:0.94;line-height:1.7;\">السعر الحي يبدأ من: <strong>$26</strong> — حجز مباشر وسريع بتأكيد فوري وأفضل سعر متاح بدون أي رسوم إضافية.</p><a href=\"https://tp.media/r?campaign_id=100&amp;marker=798779&amp;p=4114&amp;trs=597953&amp;u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FADB2112AYT1\" target=\"_blank\" rel=\"nofollow sponsored noopener\" class=\"uk-deal-cta\" style=\"display:inline-block;background:#e8c55a;color:#0b1120;font-weight:800;padding:12px 24px;border-radius:10px;text-decoration:none;\">تحقق من التوافر والسعر المباشر ←</a></aside>\n          <section class=\"uk-internal-links\"><h3>أدلة ومقالات مرتبطة بهذه الوجهة في تركيا</h3><ul><li><a href=\"https://ucuzakal.pages.dev/blog/hotel-antalya-4-gunluk-gezi-plani/?lang=ar\" style=\"color:#e8c55a;text-decoration:underline;\">أفضل جدول سياحي في أنطاليا لمدة 4 أيام (2026): المعالم والمواصلات والفنادق من $52</a></li><li><a href=\"https://ucuzakal.pages.dev/blog/hotel-antalya-ucuz-donem-butce-ucuz-donem-butce-20261126/?lang=ar\" style=\"color:#e8c55a;text-decoration:underline;\">أرخص شهور السفر إلى أنطاليا وجدول الميزانية اليومية (2026): وفر 19% ابتداءً من $52</a></li><li><a href=\"https://ucuzakal.pages.dev/blog/flight-antalya-istanbul-antalya-20261123/?lang=ar\" style=\"color:#e8c55a;text-decoration:underline;\">أرخص أيام وشهور حجز طيران إسطنبول ← أنطاليا (2026): أسعار حية من $23 وتوفير 14%</a></li><li><a href=\"https://ucuzakal.pages.dev/blog/flight-kazan-istanbul-en-ucuz-gunler/?lang=ar\" style=\"color:#e8c55a;text-decoration:underline;\">أرخص أيام وشهور حجز طيران قازان ← إسطنبول (2026): أسعار حية من $60 وتوفير 14%</a></li></ul></section>\n          <section class=\"uk-seo-tags\" style=\"margin-top:26px;padding-top:18px;border-top:1px solid rgba(148,163,184,0.18);\"><strong style=\"display:block;font-size:0.9rem;color:#94a3b8;margin-bottom:8px;\">أبرز مواضيع البحث المرتبطة بهذا الدليل</strong><div><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#أرخص تذاكر طيران إلى أنطاليا</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#رحلات مباشرة إلى مطار أنطاليا</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#عروض طيران أنطاليا رخيصة</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#التوصيل من مطار أنطاليا</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#إزمير ← أنطاليا 2026</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#عروض طيران إزمير ← أنطاليا 2026</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#السياحة في تركيا</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#UcuzaKal</span></div></section>\n        </div>\n        "
+    },
+    "ru": {
+      "title": "Самые дешевые дни для перелета Измир ➔ Анталья (2026): билеты от $26 (-14%)",
+      "metaDesc": "Самые дешевые дни для перелета Измир ➔ Анталья (2026): билеты от $26 (-14%) — проверенный гид UcuzaKal с ценами от $26 и советами.",
+      "excerpt": "Анализ лучших дней недели для вылета и оптимального окна покупки за 3–6 недель. В этом практическом гиде 2026 года по направлению Измир ➔ Анталья собраны живые тарифы от $26, экономия до 14% и разбор темы «дешевые авиабилеты в Анталью».",
+      "keywords": [
+        "дешевые авиабилеты в Анталью",
+        "прямые рейсы в Анталью",
+        "трансфер из аэропорта Антальи",
+        "Измир ➔ Анталья 2026",
+        "авиабилеты Измир ➔ Анталья 2026",
+        "Турция",
+        "UcuzaKal"
+      ],
+      "html": "\n        <div class=\"uk-takeaways\" style=\"background:rgba(232,197,90,0.08);border:1px solid rgba(232,197,90,0.35);border-radius:16px;padding:18px 22px;margin:0 0 24px;\">\n          <strong style=\"color:#f5d678;display:block;margin-bottom:10px;font-size:1.05rem;\">✨ Главное перед бронированием (2026)</strong>\n          <p style=\"margin:0 0 12px;line-height:1.75;\"><strong>Главный вывод: живые тарифы Измир ➔ Анталья стартуют от $26 (-14%). Бронируйте за 3–5 недель и заранее добавляйте багаж онлайн, чтобы не переплачивать у стойки регистрации.</strong></p>\n          <ul style=\"margin:0;padding-inline-start:20px;line-height:1.8;\">\n            <li><strong>Лучшая проверенная цена дня:</strong> от <strong>$26</strong> (выгода около <strong>14%</strong>).</li>\n            <li><strong>Аэропорты:</strong> Международный аэропорт Антальи (AYT).</li>\n            <li><strong>Транспортная карта:</strong> карта Antalyakart.</li>\n            <li><strong>Дневной бюджет:</strong> $60–$90 | $125–$220 | $300+.</li>\n          </ul>\n        </div>\n        <p class=\"uk-lead\" style=\"font-size:1.12rem;line-height:1.85;font-weight:500;\">Анализ лучших дней недели для вылета и оптимального окна покупки за 3–6 недель. В этом практическом гиде 2026 года по направлению Измир ➔ Анталья собраны живые тарифы от $26, экономия до 14% и разбор темы «дешевые авиабилеты в Анталью».</p>\n        <div class=\"uk-fit-verdict\" style=\"background:rgba(15,23,42,0.55);border:1px solid rgba(148,163,184,0.28);border-radius:14px;padding:16px 20px;margin:20px 0;line-height:1.75;\"><p style=\"margin:0 0 10px;\"><strong style=\"color:#4ade80;\">✅ Кому подходит этот вариант?</strong> Подходит для самостоятельных путешественников и семей с гибкостью ±2 дня, желающих зафиксировать честную цену без переплаты туроператору.</p><p style=\"margin:0;\"><strong style=\"color:#f5d678;\">⚠️ На что обратить внимание перед бронью?</strong> Избегайте тарифов без багажа на рейсах лоукостеров, если везете чемодан от 15 кг, и заранее продумайте оплату в Турции (наличные доллары/евро или карта UnionPay).</p></div>\n        <h2>📅 Лучшие дни недели для покупки билетов Измир ➔ Анталья</h2><p>Вылеты во вторник, среду и субботу в среднем на 18–30% дешевле пятницы и воскресенья, открывая живые тарифы от <strong>$26</strong>.</p>\n        <aside class=\"uk-deal-box\" data-mode=\"flight\" style=\"border:1px solid rgba(232,197,90,0.48);background:linear-gradient(135deg,#0f172a,#1e293b);color:#f8fafc;padding:22px;border-radius:16px;margin:26px 0;\"><div class=\"uk-deal-badge\" style=\"color:#e8c55a;font-weight:800;font-size:0.95rem;margin-bottom:6px;\">🔥 Проверенное предложение UcuzaKal (Авиабилет) — выгода 14%</div><div class=\"uk-deal-title\" style=\"font-size:1.18rem;font-weight:800;margin-bottom:8px;\">Измир ➔ Анталья</div><p style=\"margin:0 0 16px;opacity:0.94;line-height:1.7;\">Актуальная цена от <strong>$26</strong> — мгновенное прямое бронирование с подтверждением без скрытых наценок.</p><a href=\"https://tp.media/r?campaign_id=100&amp;marker=798779&amp;p=4114&amp;trs=597953&amp;u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FADB2112AYT1\" target=\"_blank\" rel=\"nofollow sponsored noopener\" class=\"uk-deal-cta\" style=\"display:inline-block;background:#e8c55a;color:#0b1120;font-weight:800;padding:12px 24px;border-radius:10px;text-decoration:none;\">Смотреть живую цену и бронировать ➔</a></aside>\n        <h2 id=\"sec-1\">1. Сезонность и умная стратегия поездки в Анталью</h2>\n        <p>Май–июнь и сентябрь–октябрь радуют теплым морем (+26–30°C) и ценами до 30% ниже пика июля–августа. Зимой популярны отели с подогреваемыми бассейнами и СПА.</p>\n        <p><strong>Инсайт редакции UcuzaKal:</strong> Опытные туристы в Анталье всегда сравнивают итоговую стоимость с учетом трансфера, багажа и способа оплаты на месте, чтобы избежать скрытых трат.</p>\n        <figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/flight-izmir-antalya-en-ucuz-gunler/sec_1.webp?v=ceb387184b\" alt=\"Терминал аэропорта и авиарейсы в Анталью\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>Терминал аэропорта и авиарейсы в Анталью</figcaption></figure>\n        <h2 id=\"sec-2\">2. Анализ маршрута Измир ➔ Анталья</h2>\n        \n            <div class=\"table-wrap\" style=\"overflow-x:auto;\">\n            <table class=\"uk-compare-table\">\n              <thead><tr><th>Тип тарифа</th><th>Ориентир цены</th><th>Багаж и условия</th><th>Кому подходит</th></tr></thead>\n              <tbody>\n                <tr><td><strong>Прямой эконом (Light)</strong></td><td>$26 – $115</td><td>Ручная кладь 8 кг, быстрый перелет</td><td>Короткие поездки на 3–5 дней</td></tr>\n                <tr><td><strong>Стандарт с багажом</strong></td><td>$95 – $215</td><td>Багаж 20–30 кг + питание</td><td>Семьи и отдых от 7 дней</td></tr>\n                <tr><td><strong>С 1 пересадкой</strong></td><td>$85 – $180</td><td>Гибкая сезонная цена</td><td>Путешественники без жестких рамок</td></tr>\n                <tr><td><strong>Гибкий (Flex)</strong></td><td>$135 – $290</td><td>Обмен дат без штрафов</td><td>Деловые поездки</td></tr>\n              </tbody>\n            </table>\n            </div>\n            \n        <h2 id=\"sec-3\">3. Реальный бюджет 2026 и главные локации</h2>\n        <p>По прилету в <strong>Международный аэропорт Антальи (AYT)</strong> удобнее всего использовать <strong>трамвай AntRay, автобусы Havaş, экспресс №600 и прямые индивидуальные трансферы до курортов</strong>.</p>\n        <ul><li><strong>Старый город Калеичи и Ворота Адриана</strong></li><li><strong>Водопады Дюден и Куршунлу</strong></li><li><strong>Античный театр Аспендос</strong></li><li><strong>Канатная дорога Olympos Teleferik на гору Тахталы</strong></li><li><strong>Набережная и пляжный парк Коньяалты</strong></li><li><strong>Древний город Перге</strong></li></ul>\n        <figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/flight-izmir-antalya-en-ucuz-gunler/sec_2.webp?v=195533bde0\" alt=\"Центр города Анталья и транспорт после прилета\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>Центр города Анталья и транспорт после прилета</figcaption></figure>\n        <h2 id=\"sec-4\">4. Местная кухня и гастрономия города Анталья</h2>\n        <ul><li>Анталийский пияз с тахини и фирменные мясные кёфте</li><li>Свежие средиземноморские морепродукты на гриле</li><li>Деревенский турецкий завтрак с цитрусовым вареньем</li><li>Десерт из тыквы с тахини и грецкими орехами</li></ul>\n        <figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/flight-izmir-antalya-en-ucuz-gunler/sec_3.webp?v=a26f883833\" alt=\"Панорамные виды и лучшие маршруты в городе Анталья\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>Панорамные виды и лучшие маршруты в городе Анталья</figcaption></figure>\n        <figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/flight-izmir-antalya-en-ucuz-gunler/sec_4.webp?v=6ca9e18b5e\" alt=\"Турецкая кухня и сладости в городе Анталья\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>Турецкая кухня и сладости в городе Анталья</figcaption></figure>\n        <h2 id=\"sec-5\">5. Частые вопросы о направлении Измир ➔ Анталья (2026)</h2>\n        <div class=\"uk-faq-wrap\"><div class=\"uk-faq-item\"><h3>Когда выгоднее всего бронировать поездку в Анталью в 2026 году?</h3><p>Оптимальное окно бронирования — за 3–6 недель до вылета, особенно в апреле–июне и сентябре–ноябре: экономия достигает 14%, а актуальные цены начинаются от $26.</p></div><div class=\"uk-faq-item\"><h3>Как удобнее и дешевле добраться из аэропорта в центр города Анталья?</h3><p>Город обслуживают Международный аэропорт Антальи (AYT). Самые надежные способы: трамвай AntRay, автобусы Havaş, экспресс №600 и прямые индивидуальные трансферы до курортов. Для поездок по городу оформите карта Antalyakart.</p></div><div class=\"uk-faq-item\"><h3>Какой район в Анталье лучше выбрать для проживания?</h3><p>Для экскурсий и первого визита идеально подходит Лара и Кунду, для семей и апартаментов — Коньяалты, а для премиального отдыха — Белек.</p></div><div class=\"uk-faq-item\"><h3>Какой реальный дневной бюджет нужен в Анталье?</h3><p>Эконом-формат составляет около $60–$90 в день, комфортный средний уровень — $125–$220, а премиум-отдых — от $300+ на человека.</p></div><div class=\"uk-faq-item\"><h3>В какой валюте выгоднее расплачиваться в Турции?</h3><p>Имейте при себе наличные доллары/евро или поддерживаемую карту и всегда выбирайте списание в турецких лирах (TRY), отказываясь от конвертации терминала — это экономит 6%–11%.</p></div><div class=\"uk-faq-item\"><h3>Как проверить актуальность предложения от $26?</h3><p>Кнопки UcuzaKal ведут напрямую на страницу живого бронирования без скрытых наценок, где вы видите финальную цену в реальном времени.</p></div></div>\n        <aside class=\"uk-deal-box\" data-mode=\"flight\" style=\"border:1px solid rgba(232,197,90,0.48);background:linear-gradient(135deg,#0f172a,#1e293b);color:#f8fafc;padding:22px;border-radius:16px;margin:26px 0;\"><div class=\"uk-deal-badge\" style=\"color:#e8c55a;font-weight:800;font-size:0.95rem;margin-bottom:6px;\">🔥 Проверенное предложение UcuzaKal (Авиабилет) — выгода 14%</div><div class=\"uk-deal-title\" style=\"font-size:1.18rem;font-weight:800;margin-bottom:8px;\">Измир ➔ Анталья</div><p style=\"margin:0 0 16px;opacity:0.94;line-height:1.7;\">Актуальная цена от <strong>$26</strong> — мгновенное прямое бронирование с подтверждением без скрытых наценок.</p><a href=\"https://tp.media/r?campaign_id=100&amp;marker=798779&amp;p=4114&amp;trs=597953&amp;u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FADB2112AYT1\" target=\"_blank\" rel=\"nofollow sponsored noopener\" class=\"uk-deal-cta\" style=\"display:inline-block;background:#e8c55a;color:#0b1120;font-weight:800;padding:12px 24px;border-radius:10px;text-decoration:none;\">Проверить наличие мест сейчас ➔</a></aside>\n        <section class=\"uk-internal-links\"><h3>Другие полезные гиды по Турции на UcuzaKal</h3><ul><li><a href=\"https://ucuzakal.pages.dev/blog/hotel-antalya-4-gunluk-gezi-plani/?lang=ru\" style=\"color:#e8c55a;text-decoration:underline;\">Идеальный маршрут по Анталье на 4 дня (2026): локации, транспорт и отели от $52</a></li><li><a href=\"https://ucuzakal.pages.dev/blog/hotel-antalya-ucuz-donem-butce-ucuz-donem-butce-20261126/?lang=ru\" style=\"color:#e8c55a;text-decoration:underline;\">Когда дешевле ехать в Анталью (2026): реальный бюджет и экономия 19% от $52</a></li><li><a href=\"https://ucuzakal.pages.dev/blog/flight-antalya-istanbul-antalya-20261123/?lang=ru\" style=\"color:#e8c55a;text-decoration:underline;\">Самые дешевые дни для перелета Стамбул ➔ Анталья (2026): билеты от $23 (-14%)</a></li><li><a href=\"https://ucuzakal.pages.dev/blog/flight-kazan-istanbul-en-ucuz-gunler/?lang=ru\" style=\"color:#e8c55a;text-decoration:underline;\">Самые дешевые дни для перелета Казань ➔ Стамбул (2026): билеты от $60 (-14%)</a></li></ul></section>\n        <section class=\"uk-seo-tags\" style=\"margin-top:26px;padding-top:18px;border-top:1px solid rgba(148,163,184,0.18);\"><strong style=\"display:block;font-size:0.9rem;color:#94a3b8;margin-bottom:8px;\">Популярные темы поиска</strong><div><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#дешевые авиабилеты в Анталью</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#прямые рейсы в Анталью</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#трансфер из аэропорта Антальи</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#Измир ➔ Анталья 2026</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#авиабилеты Измир ➔ Анталья 2026</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#Турция</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#UcuzaKal</span></div></section>\n        "
+    },
+    "en": {
+      "title": "Cheapest Days to Book Izmir ➔ Antalya Flights (2026): Live Fares from $26",
+      "metaDesc": "Cheapest Days to Book Izmir ➔ Antalya Flights (2026): Live Fares from $26 — Verified UcuzaKal guide with live rates from $26.",
+      "excerpt": "Weekly fare-drop patterns, 21–45 day booking windows, and single-seat pricing tactics. In this 2026 guide to Izmir ➔ Antalya, we break down live pricing from $26 (up to 14% savings) and actionable insights on cheapest day to fly to antalya.",
+      "keywords": [
+        "cheapest day to fly to antalya",
+        "which airlines fly direct to antalya",
+        "what is the cheapest month to fly to turkey",
+        "cheapest month to fly to antalya",
+        "can you fly direct to antalya",
+        "cheap flights to Antalya",
+        "direct flights to Antalya Turkey",
+        "Antalya Airport transfer options",
+        "Izmir ➔ Antalya 2026",
+        "Antalya flight guide 2026",
+        "Turkey travel deals",
+        "UcuzaKal"
+      ],
+      "html": "\n        <div class=\"uk-takeaways\" style=\"background:rgba(232,197,90,0.08);border:1px solid rgba(232,197,90,0.35);border-radius:16px;padding:18px 22px;margin:0 0 24px;\">\n          <strong style=\"color:#f5d678;display:block;margin-bottom:10px;font-size:1.05rem;\">✨ Quick Travel Decision Snapshot (2026)</strong>\n          <p style=\"margin:0 0 12px;line-height:1.75;\"><strong>Quick verdict: verified Izmir ➔ Antalya fares start around $26 (up to 14% off). Compare cabin-only vs. checked-bag bundles upfront and avoid late-night arrivals with costly transfers.</strong></p>\n          <ul style=\"margin:0;padding-inline-start:20px;line-height:1.8;\">\n            <li><strong>Verified Live Starting Deal:</strong> from <strong>$26</strong> (approx. <strong>14% savings</strong>).</li>\n            <li><strong>Primary Airports:</strong> Antalya International Airport (AYT).</li>\n            <li><strong>Local Transit Pass:</strong> Antalyakart.</li>\n            <li><strong>Daily Budget Range:</strong> $60–$90 | $125–$220 | $300+.</li>\n          </ul>\n        </div>\n        <p class=\"uk-lead\" style=\"font-size:1.12rem;line-height:1.85;font-weight:500;\">Weekly fare-drop patterns, 21–45 day booking windows, and single-seat pricing tactics. In this 2026 guide to Izmir ➔ Antalya, we break down live pricing from $26 (up to 14% savings) and actionable insights on cheapest day to fly to antalya.</p>\n        <div class=\"uk-fit-verdict\" style=\"background:rgba(15,23,42,0.55);border:1px solid rgba(148,163,184,0.28);border-radius:14px;padding:16px 20px;margin:20px 0;line-height:1.75;\"><p style=\"margin:0 0 10px;\"><strong style=\"color:#4ade80;\">✅ Best Suited For</strong> Best for flexible travelers flying midweek (Tue/Wed/Sat) who want fast door-to-hotel transit.</p><p style=\"margin:0;\"><strong style=\"color:#f5d678;\">⚠️ Honest Heads-Up (Who Should Skip)</strong> Skip bare-bones Light fares if carrying a 20 kg suitcase—airport bag fees routinely erase the upfront ticket savings.</p></div>\n        <h2>📅 Lowest-Fare Departure Days on Izmir ➔ Antalya</h2><p>Tuesday, Wednesday, and Saturday departures regularly undercut weekend fares by 18–30%, unlocking live offers starting around <strong>$26</strong>.</p>\n        <aside class=\"uk-deal-box\" data-mode=\"flight\" style=\"border:1px solid rgba(232,197,90,0.48);background:linear-gradient(135deg,#0f172a,#1e293b);color:#f8fafc;padding:22px;border-radius:16px;margin:26px 0;\"><div class=\"uk-deal-badge\" style=\"color:#e8c55a;font-weight:800;font-size:0.95rem;margin-bottom:6px;\">🔥 UcuzaKal Verified Live Flight Offer (Save 14%)</div><div class=\"uk-deal-title\" style=\"font-size:1.18rem;font-weight:800;margin-bottom:8px;\">Izmir ➔ Antalya</div><p style=\"margin:0 0 16px;opacity:0.94;line-height:1.7;\">Live starting price: <strong>$26</strong> — instant direct booking with real-time availability and zero hidden fees.</p><a href=\"https://tp.media/r?campaign_id=100&amp;marker=798779&amp;p=4114&amp;trs=597953&amp;u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FADB2112AYT1\" target=\"_blank\" rel=\"nofollow sponsored noopener\" class=\"uk-deal-cta\" style=\"display:inline-block;background:#e8c55a;color:#0b1120;font-weight:800;padding:12px 24px;border-radius:10px;text-decoration:none;\">View Live Price & Book Direct ➔</a></aside>\n        <h2 id=\"sec-1\">1. Timing Strategy &amp; 2026 Price Dynamics in Antalya</h2>\n        <p>May–June and September–October deliver 26–30°C sea temperatures with up to 30% savings versus peak summer, while winter shines for heated-pool spa and golf resorts.</p>\n        <p><strong>UcuzaKal Editorial Insight:</strong> Smart travelers visiting Antalya evaluate total door-to-hotel value—balancing transit access, neighborhood character, and seasonal drops rather than headline rates alone.</p>\n        <figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/flight-izmir-antalya-en-ucuz-gunler/sec_1.webp?v=ceb387184b\" alt=\"Airport terminal and flight guide for Antalya\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>Airport terminal and flight guide for Antalya</figcaption></figure>\n        <h2 id=\"sec-2\">2. Airline & Fare Comparison for Izmir ➔ Antalya</h2>\n        \n            <div class=\"table-wrap\" style=\"overflow-x:auto;\">\n            <table class=\"uk-compare-table\">\n              <thead><tr><th>Fare Tier</th><th>Typical Range</th><th>Baggage &amp; Flexibility</th><th>Best Suited For</th></tr></thead>\n              <tbody>\n                <tr><td><strong>Direct Economy (Light)</strong></td><td>$26 – $115</td><td>8 kg cabin bag, fastest transit</td><td>3–5 day city breaks</td></tr>\n                <tr><td><strong>Standard Checked-Bag</strong></td><td>$95 – $215</td><td>20–30 kg luggage + refreshments</td><td>Families &amp; 7+ day trips</td></tr>\n                <tr><td><strong>1-Stop Alternative</strong></td><td>$85 – $180</td><td>Longer travel, seasonal value</td><td>Flexible budget flyers</td></tr>\n                <tr><td><strong>Flexible Ticket (Flex)</strong></td><td>$135 – $290</td><td>Penalty-free date changes</td><td>Business &amp; shifting plans</td></tr>\n              </tbody>\n            </table>\n            </div>\n            \n        <h2 id=\"sec-3\">3. Airport Transfers &amp; Top Sights in Antalya</h2>\n        <p>Landing via <strong>Antalya International Airport (AYT)</strong> links smoothly with <strong>the AntRay light rail, Havaş airport buses, express bus 600, and pre-booked fixed-rate resort transfers</strong>.</p>\n        <ul><li><strong>Kaleiçi Old Town &amp; Hadrian&#x27;s Gate</strong></li><li><strong>Düden &amp; Kurşunlu Waterfalls</strong></li><li><strong>Aspendos Ancient Theater</strong></li><li><strong>Olympos Cable Car (Mount Tahtalı)</strong></li><li><strong>Konyaaltı Beach Park Promenade</strong></li><li><strong>Perge Ancient Ruins</strong></li></ul>\n        <figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/flight-izmir-antalya-en-ucuz-gunler/sec_2.webp?v=195533bde0\" alt=\"Antalya city center highlights and airport transfers\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>Antalya city center highlights and airport transfers</figcaption></figure>\n        <h2 id=\"sec-4\">4. Authentic Local Turkish Food &amp; Must-Try Flavors</h2>\n        <ul><li>Antalya-style tahini piyaz with charcoal-grilled şiş köfte</li><li>Fresh Mediterranean sea bass and grilled calamari</li><li>Traditional Yörük village breakfast with bitter orange jam</li><li>Caramelized pumpkin dessert with tahini and walnuts</li></ul>\n        <figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/flight-izmir-antalya-en-ucuz-gunler/sec_3.webp?v=a26f883833\" alt=\"Scenic landmarks and itinerary in Antalya\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>Scenic landmarks and itinerary in Antalya</figcaption></figure>\n        <figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/flight-izmir-antalya-en-ucuz-gunler/sec_4.webp?v=6ca9e18b5e\" alt=\"Local Turkish food and sweets to try in Antalya\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>Local Turkish food and sweets to try in Antalya</figcaption></figure>\n        <h2 id=\"sec-5\">5. Frequently Asked Questions (2026)</h2>\n        <div class=\"uk-faq-wrap\"><div class=\"uk-faq-item\"><h3>When is the best time to book Izmir ➔ Antalya in 2026?</h3><p>Booking 3 to 6 weeks ahead during shoulder months (April–June or September–November) pairs ideal weather with up to 14% savings and live rates from $26.</p></div><div class=\"uk-faq-item\"><h3>What is the smartest airport transfer into Antalya?</h3><p>Arrivals via Antalya International Airport (AYT) connect efficiently through the AntRay light rail, Havaş airport buses, express bus 600, and pre-booked fixed-rate resort transfers. Using Antalyakart cuts daily city transit expenses by roughly 35%.</p></div><div class=\"uk-faq-item\"><h3>Which neighborhood is best to stay in Antalya?</h3><p>Pick Lara &amp; Kundu for landmarks and first-time visits, Konyaaltı for spacious family apartments, or Belek for flagship luxury stays.</p></div><div class=\"uk-faq-item\"><h3>How much does a realistic daily travel budget in Antalya cost?</h3><p>Plan around $60–$90 per day for budget travel, $125–$220 for mid-range comfort, and $300+ for 5-star luxury experiences.</p></div><div class=\"uk-faq-item\"><h3>Should I pay in Turkish Lira (TRY) or my home currency by card?</h3><p>Always choose Turkish Lira (TRY) on card terminals and ATMs. Declining Dynamic Currency Conversion avoids a hidden 6%–11% markup.</p></div><div class=\"uk-faq-item\"><h3>How do I check live availability for the $26 offer?</h3><p>Every booking button on UcuzaKal opens real-time availability and instant confirmation with zero hidden markups.</p></div></div>\n        <aside class=\"uk-deal-box\" data-mode=\"flight\" style=\"border:1px solid rgba(232,197,90,0.48);background:linear-gradient(135deg,#0f172a,#1e293b);color:#f8fafc;padding:22px;border-radius:16px;margin:26px 0;\"><div class=\"uk-deal-badge\" style=\"color:#e8c55a;font-weight:800;font-size:0.95rem;margin-bottom:6px;\">🔥 UcuzaKal Verified Live Flight Offer (Save 14%)</div><div class=\"uk-deal-title\" style=\"font-size:1.18rem;font-weight:800;margin-bottom:8px;\">Izmir ➔ Antalya</div><p style=\"margin:0 0 16px;opacity:0.94;line-height:1.7;\">Live starting price: <strong>$26</strong> — instant direct booking with real-time availability and zero hidden fees.</p><a href=\"https://tp.media/r?campaign_id=100&amp;marker=798779&amp;p=4114&amp;trs=597953&amp;u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FADB2112AYT1\" target=\"_blank\" rel=\"nofollow sponsored noopener\" class=\"uk-deal-cta\" style=\"display:inline-block;background:#e8c55a;color:#0b1120;font-weight:800;padding:12px 24px;border-radius:10px;text-decoration:none;\">Check Live Availability Now ➔</a></aside>\n        <section class=\"uk-internal-links\"><h3>Related In-Depth Türkiye Travel Guides</h3><ul><li><a href=\"https://ucuzakal.pages.dev/blog/hotel-antalya-4-gunluk-gezi-plani/?lang=en\" style=\"color:#e8c55a;text-decoration:underline;\">Perfect 4-Day Antalya Itinerary &amp; Hotel Base (2026): Live Stays from $52</a></li><li><a href=\"https://ucuzakal.pages.dev/blog/hotel-antalya-ucuz-donem-butce-ucuz-donem-butce-20261126/?lang=en\" style=\"color:#e8c55a;text-decoration:underline;\">Cheapest Time to Visit Antalya &amp; Daily Budget (2026): Save 19% from $52</a></li><li><a href=\"https://ucuzakal.pages.dev/blog/flight-antalya-istanbul-antalya-20261123/?lang=en\" style=\"color:#e8c55a;text-decoration:underline;\">Cheapest Days to Book Istanbul ➔ Antalya Flights (2026): Live Fares from $23</a></li><li><a href=\"https://ucuzakal.pages.dev/blog/flight-kazan-istanbul-en-ucuz-gunler/?lang=en\" style=\"color:#e8c55a;text-decoration:underline;\">Cheapest Days to Book Kazan ➔ Istanbul Flights (2026): Live Fares from $60</a></li></ul></section>\n        <section class=\"uk-seo-tags\" style=\"margin-top:26px;padding-top:18px;border-top:1px solid rgba(148,163,184,0.18);\"><strong style=\"display:block;font-size:0.9rem;color:#94a3b8;margin-bottom:8px;\">Popular Search Topics</strong><div><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#cheapest day to fly to antalya</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#which airlines fly direct to antalya</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#what is the cheapest month to fly to turkey</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#cheapest month to fly to antalya</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#can you fly direct to antalya</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#cheap flights to Antalya</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#direct flights to Antalya Turkey</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#Antalya Airport transfer options</span></div></section>\n        "
+    }
+  }
+}
