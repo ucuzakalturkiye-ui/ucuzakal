@@ -1,7 +1,7 @@
 {
   "version": "7.0-72h-verified",
-  "updatedAt": "2026-11-28T05:01:45.839930+00:00",
-  "activeSeason": "autumn",
+  "updatedAt": "2026-12-01T06:16:32.572561+00:00",
+  "activeSeason": "winter",
   "partnerWeights": {},
   "persuasionTaglines": {
     "tr": "Akıllı Seyahat Paketiniz Hazır — Havalimanından otele sabit fiyatlı transfer, anında 5G internet ve sıra beklemeden keşifle tatilinizi ilk dakikadan güvenceye alın.",
@@ -28,51 +28,51 @@
   "mainHotels": [
     {
       "id": "hotel_deal_1",
-      "dealId": "H-20261128-ANTALYA",
+      "dealId": "H-20261201-ANTALYA",
       "type": "hotel",
       "stayType": "hotel",
       "partner": "klook",
       "discoverySource": "klook_proven_city_hotels",
-      "brainGuided": false,
+      "brainGuided": true,
       "city": "Antalya",
       "cityEn": "Antalya",
-      "season": "autumn",
+      "season": "winter",
       "title": "Antalya (Kaleiçi) — Seçkin Otel %19 Tasarruf",
       "name": "Antalya (Kaleiçi) — Seçkin Otel %19 Tasarruf",
-      "description": "Antalya Kaleiçi bölgesinde yüksek talep gören seçkin seçkin otel fırsatı. $52/gece başlangıç fiyatıyla anında güvenli rezervasyon.",
-      "price": "$52",
-      "priceUsd": 52,
+      "description": "Antalya Kaleiçi bölgesinde yüksek talep gören seçkin seçkin otel fırsatı. $50/gece başlangıç fiyatıyla anında güvenli rezervasyon.",
+      "price": "$50",
+      "priceUsd": 50,
       "savingsPct": 19,
-      "dealScore": 92,
-      "marketDemandScore": 46,
-      "image": "https://ucuzakal.pages.dev/assets/deals/H-20261128-ANTALYA_card.webp?v=15688e0024",
-      "localImage": "assets/deals/H-20261128-ANTALYA_card.webp",
+      "dealScore": 94,
+      "marketDemandScore": 64,
+      "image": "https://ucuzakal.pages.dev/assets/deals/H-20261201-ANTALYA_card.webp?v=15688e0024",
+      "localImage": "assets/deals/H-20261201-ANTALYA_card.webp",
       "affiliateUrl": "https://tp.media/r?campaign_id=137&marker=798779&p=4110&trs=597953&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DAntalya%2520Turkey%2520hotel%26type%3Dhotel",
       "isDirectProduct": false,
       "i18n": {
         "tr": {
           "title": "Antalya (Kaleiçi) — Seçkin Otel %19 Tasarruf",
-          "desc": "Antalya Kaleiçi bölgesinde yüksek talep gören seçkin seçkin otel fırsatı. $52/gece başlangıç fiyatıyla anında güvenli rezervasyon."
+          "desc": "Antalya Kaleiçi bölgesinde yüksek talep gören seçkin seçkin otel fırsatı. $50/gece başlangıç fiyatıyla anında güvenli rezervasyon."
         },
         "ar": {
           "title": "فندق مختار في أنطاليا (كاليتشي) — وفر 19%",
-          "desc": "من أكثر خيارات الإقامة طلباً ورواجاً في أنطاليا (كاليتشي) الآن، بسعر يبدأ من $52 لليلة مع تحويل مباشر لصفحة الحجز وتأكيد فوري."
+          "desc": "من أكثر خيارات الإقامة طلباً ورواجاً في أنطاليا (كاليتشي) الآن، بسعر يبدأ من $50 لليلة مع تحويل مباشر لصفحة الحجز وتأكيد فوري."
         },
         "en": {
           "title": "Antalya (Kaleici) Curated Hotel — Save 19%",
-          "desc": "High-demand curated curated hotel stay in Antalya (Kaleici) starting from $52/night with instant direct booking."
+          "desc": "High-demand curated curated hotel stay in Antalya (Kaleici) starting from $50/night with instant direct booking."
         },
         "ru": {
           "title": "Анталья (Калеичи): Избранный отель со скидкой 19%",
-          "desc": "Востребованное размещение (избранный отель) в районе Калеичи, Анталья — от $52/ночь с мгновенным прямым бронированием."
+          "desc": "Востребованное размещение (избранный отель) в районе Калеичи, Анталья — от $50/ночь с мгновенным прямым бронированием."
         }
       },
-      "updatedAt": "2026-11-28T04:59:53.074726+00:00",
-      "createdTs": 1795841993
+      "updatedAt": "2026-12-01T06:14:55.085799+00:00",
+      "createdTs": 1796105695
     },
     {
       "id": "hotel_deal_2",
-      "dealId": "H-20261128-ISTANBUL",
+      "dealId": "H-20261201-ISTANBUL",
       "type": "hotel",
       "stayType": "hotel",
       "partner": "klook",
@@ -80,131 +80,131 @@
       "brainGuided": true,
       "city": "İstanbul",
       "cityEn": "Istanbul",
-      "season": "autumn",
+      "season": "winter",
       "title": "İstanbul (Sultanahmet) — Seçkin Otel %22 Tasarruf",
       "name": "İstanbul (Sultanahmet) — Seçkin Otel %22 Tasarruf",
-      "description": "İstanbul Sultanahmet bölgesinde yüksek talep gören seçkin seçkin otel fırsatı. $61/gece başlangıç fiyatıyla anında güvenli rezervasyon.",
-      "price": "$61",
-      "priceUsd": 61,
+      "description": "İstanbul Sultanahmet bölgesinde yüksek talep gören seçkin seçkin otel fırsatı. $59/gece başlangıç fiyatıyla anında güvenli rezervasyon.",
+      "price": "$59",
+      "priceUsd": 59,
       "savingsPct": 22,
       "dealScore": 94,
       "marketDemandScore": 69,
-      "image": "https://ucuzakal.pages.dev/assets/deals/H-20261128-ISTANBUL_card.webp?v=1eac3c89fe",
-      "localImage": "assets/deals/H-20261128-ISTANBUL_card.webp",
+      "image": "https://ucuzakal.pages.dev/assets/deals/H-20261201-ISTANBUL_card.webp?v=1eac3c89fe",
+      "localImage": "assets/deals/H-20261201-ISTANBUL_card.webp",
       "affiliateUrl": "https://tp.media/r?campaign_id=137&marker=798779&p=4110&trs=597953&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DIstanbul%2520Turkey%2520hotel%26type%3Dhotel",
       "isDirectProduct": false,
       "i18n": {
         "tr": {
           "title": "İstanbul (Sultanahmet) — Seçkin Otel %22 Tasarruf",
-          "desc": "İstanbul Sultanahmet bölgesinde yüksek talep gören seçkin seçkin otel fırsatı. $61/gece başlangıç fiyatıyla anında güvenli rezervasyon."
+          "desc": "İstanbul Sultanahmet bölgesinde yüksek talep gören seçkin seçkin otel fırsatı. $59/gece başlangıç fiyatıyla anında güvenli rezervasyon."
         },
         "ar": {
           "title": "فندق مختار في إسطنبول (السلطان أحمد) — وفر 22%",
-          "desc": "من أكثر خيارات الإقامة طلباً ورواجاً في إسطنبول (السلطان أحمد) الآن، بسعر يبدأ من $61 لليلة مع تحويل مباشر لصفحة الحجز وتأكيد فوري."
+          "desc": "من أكثر خيارات الإقامة طلباً ورواجاً في إسطنبول (السلطان أحمد) الآن، بسعر يبدأ من $59 لليلة مع تحويل مباشر لصفحة الحجز وتأكيد فوري."
         },
         "en": {
           "title": "Istanbul (Sultanahmet) Curated Hotel — Save 22%",
-          "desc": "High-demand curated curated hotel stay in Istanbul (Sultanahmet) starting from $61/night with instant direct booking."
+          "desc": "High-demand curated curated hotel stay in Istanbul (Sultanahmet) starting from $59/night with instant direct booking."
         },
         "ru": {
           "title": "Стамбул (Султанахмет): Избранный отель со скидкой 22%",
-          "desc": "Востребованное размещение (избранный отель) в районе Султанахмет, Стамбул — от $61/ночь с мгновенным прямым бронированием."
+          "desc": "Востребованное размещение (избранный отель) в районе Султанахмет, Стамбул — от $59/ночь с мгновенным прямым бронированием."
         }
       },
-      "updatedAt": "2026-11-28T04:59:53.074726+00:00",
-      "createdTs": 1795841993
+      "updatedAt": "2026-12-01T06:14:55.085799+00:00",
+      "createdTs": 1796105695
     },
     {
       "id": "hotel_deal_3",
-      "dealId": "H-20261128-IZMIR",
-      "type": "hotel",
-      "stayType": "hotel",
-      "partner": "klook",
-      "discoverySource": "klook_proven_city_hotels",
-      "brainGuided": false,
-      "city": "İzmir",
-      "cityEn": "Izmir",
-      "season": "autumn",
-      "title": "İzmir (Alaçatı) — Seçkin Otel %21 Tasarruf",
-      "name": "İzmir (Alaçatı) — Seçkin Otel %21 Tasarruf",
-      "description": "İzmir Alaçatı bölgesinde yüksek talep gören seçkin seçkin otel fırsatı. $67/gece başlangıç fiyatıyla anında güvenli rezervasyon.",
-      "price": "$67",
-      "priceUsd": 67,
-      "savingsPct": 21,
-      "dealScore": 89,
-      "marketDemandScore": 30,
-      "image": "https://ucuzakal.pages.dev/assets/deals/H-20261128-IZMIR_card.webp?v=99b06b8255",
-      "localImage": "assets/deals/H-20261128-IZMIR_card.webp",
-      "affiliateUrl": "https://tp.media/r?campaign_id=137&marker=798779&p=4110&trs=597953&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DIzmir%2520Turkey%2520hotel%26type%3Dhotel",
-      "isDirectProduct": false,
-      "i18n": {
-        "tr": {
-          "title": "İzmir (Alaçatı) — Seçkin Otel %21 Tasarruf",
-          "desc": "İzmir Alaçatı bölgesinde yüksek talep gören seçkin seçkin otel fırsatı. $67/gece başlangıç fiyatıyla anında güvenli rezervasyon."
-        },
-        "ar": {
-          "title": "فندق مختار في إزمير (ألاتشاتي) — وفر 21%",
-          "desc": "من أكثر خيارات الإقامة طلباً ورواجاً في إزمير (ألاتشاتي) الآن، بسعر يبدأ من $67 لليلة مع تحويل مباشر لصفحة الحجز وتأكيد فوري."
-        },
-        "en": {
-          "title": "Izmir (Alacati) Curated Hotel — Save 21%",
-          "desc": "High-demand curated curated hotel stay in Izmir (Alacati) starting from $67/night with instant direct booking."
-        },
-        "ru": {
-          "title": "Измир (Алачаты): Избранный отель со скидкой 21%",
-          "desc": "Востребованное размещение (избранный отель) в районе Алачаты, Измир — от $67/ночь с мгновенным прямым бронированием."
-        }
-      },
-      "updatedAt": "2026-11-28T04:59:53.074726+00:00",
-      "createdTs": 1795841993
-    },
-    {
-      "id": "hotel_deal_4",
-      "dealId": "H-20261128-BURSA",
+      "dealId": "H-20261201-IZMIR",
       "type": "hotel",
       "stayType": "hotel",
       "partner": "klook",
       "discoverySource": "klook_proven_city_hotels",
       "brainGuided": true,
+      "city": "İzmir",
+      "cityEn": "Izmir",
+      "season": "winter",
+      "title": "İzmir (Alaçatı) — Seçkin Otel %21 Tasarruf",
+      "name": "İzmir (Alaçatı) — Seçkin Otel %21 Tasarruf",
+      "description": "İzmir Alaçatı bölgesinde yüksek talep gören seçkin seçkin otel fırsatı. $64/gece başlangıç fiyatıyla anında güvenli rezervasyon.",
+      "price": "$64",
+      "priceUsd": 64,
+      "savingsPct": 21,
+      "dealScore": 90,
+      "marketDemandScore": 39,
+      "image": "https://ucuzakal.pages.dev/assets/deals/H-20261201-IZMIR_card.webp?v=99b06b8255",
+      "localImage": "assets/deals/H-20261201-IZMIR_card.webp",
+      "affiliateUrl": "https://tp.media/r?campaign_id=137&marker=798779&p=4110&trs=597953&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DIzmir%2520Turkey%2520hotel%26type%3Dhotel",
+      "isDirectProduct": false,
+      "i18n": {
+        "tr": {
+          "title": "İzmir (Alaçatı) — Seçkin Otel %21 Tasarruf",
+          "desc": "İzmir Alaçatı bölgesinde yüksek talep gören seçkin seçkin otel fırsatı. $64/gece başlangıç fiyatıyla anında güvenli rezervasyon."
+        },
+        "ar": {
+          "title": "فندق مختار في إزمير (ألاتشاتي) — وفر 21%",
+          "desc": "من أكثر خيارات الإقامة طلباً ورواجاً في إزمير (ألاتشاتي) الآن، بسعر يبدأ من $64 لليلة مع تحويل مباشر لصفحة الحجز وتأكيد فوري."
+        },
+        "en": {
+          "title": "Izmir (Alacati) Curated Hotel — Save 21%",
+          "desc": "High-demand curated curated hotel stay in Izmir (Alacati) starting from $64/night with instant direct booking."
+        },
+        "ru": {
+          "title": "Измир (Алачаты): Избранный отель со скидкой 21%",
+          "desc": "Востребованное размещение (избранный отель) в районе Алачаты, Измир — от $64/ночь с мгновенным прямым бронированием."
+        }
+      },
+      "updatedAt": "2026-12-01T06:14:55.085799+00:00",
+      "createdTs": 1796105695
+    },
+    {
+      "id": "hotel_deal_4",
+      "dealId": "H-20261201-BURSA",
+      "type": "hotel",
+      "stayType": "hotel",
+      "partner": "klook",
+      "discoverySource": "klook_proven_city_hotels",
+      "brainGuided": false,
       "city": "Bursa",
       "cityEn": "Bursa",
-      "season": "autumn",
+      "season": "winter",
       "title": "Bursa (Osmangazi Merkez) — Seçkin Otel %21 Tasarruf",
       "name": "Bursa (Osmangazi Merkez) — Seçkin Otel %21 Tasarruf",
-      "description": "Bursa Osmangazi Merkez bölgesinde yüksek talep gören seçkin seçkin otel fırsatı. $58/gece başlangıç fiyatıyla anında güvenli rezervasyon.",
-      "price": "$58",
-      "priceUsd": 58,
+      "description": "Bursa Osmangazi Merkez bölgesinde yüksek talep gören seçkin seçkin otel fırsatı. $55/gece başlangıç fiyatıyla anında güvenli rezervasyon.",
+      "price": "$55",
+      "priceUsd": 55,
       "savingsPct": 21,
       "dealScore": 94,
       "marketDemandScore": 82,
-      "image": "https://ucuzakal.pages.dev/assets/deals/H-20261128-BURSA_card.webp?v=07f6555b48",
-      "localImage": "assets/deals/H-20261128-BURSA_card.webp",
+      "image": "https://ucuzakal.pages.dev/assets/deals/H-20261201-BURSA_card.webp?v=07f6555b48",
+      "localImage": "assets/deals/H-20261201-BURSA_card.webp",
       "affiliateUrl": "https://tp.media/r?campaign_id=137&marker=798779&p=4110&trs=597953&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DBursa%2520Turkey%2520hotel%26type%3Dhotel",
       "isDirectProduct": false,
       "i18n": {
         "tr": {
           "title": "Bursa (Osmangazi Merkez) — Seçkin Otel %21 Tasarruf",
-          "desc": "Bursa Osmangazi Merkez bölgesinde yüksek talep gören seçkin seçkin otel fırsatı. $58/gece başlangıç fiyatıyla anında güvenli rezervasyon."
+          "desc": "Bursa Osmangazi Merkez bölgesinde yüksek talep gören seçkin seçkin otel fırsatı. $55/gece başlangıç fiyatıyla anında güvenli rezervasyon."
         },
         "ar": {
           "title": "فندق مختار في بورصة (وسط بورصة) — وفر 21%",
-          "desc": "من أكثر خيارات الإقامة طلباً ورواجاً في بورصة (وسط بورصة) الآن، بسعر يبدأ من $58 لليلة مع تحويل مباشر لصفحة الحجز وتأكيد فوري."
+          "desc": "من أكثر خيارات الإقامة طلباً ورواجاً في بورصة (وسط بورصة) الآن، بسعر يبدأ من $55 لليلة مع تحويل مباشر لصفحة الحجز وتأكيد فوري."
         },
         "en": {
           "title": "Bursa (Osmangazi) Curated Hotel — Save 21%",
-          "desc": "High-demand curated curated hotel stay in Bursa (Osmangazi) starting from $58/night with instant direct booking."
+          "desc": "High-demand curated curated hotel stay in Bursa (Osmangazi) starting from $55/night with instant direct booking."
         },
         "ru": {
           "title": "Бурса (центр Бурсы): Избранный отель со скидкой 21%",
-          "desc": "Востребованное размещение (избранный отель) в районе центр Бурсы, Бурса — от $58/ночь с мгновенным прямым бронированием."
+          "desc": "Востребованное размещение (избранный отель) в районе центр Бурсы, Бурса — от $55/ночь с мгновенным прямым бронированием."
         }
       },
-      "updatedAt": "2026-11-28T04:59:53.074726+00:00",
-      "createdTs": 1795841993
+      "updatedAt": "2026-12-01T06:14:55.085799+00:00",
+      "createdTs": 1796105695
     },
     {
       "id": "hotel_deal_5",
-      "dealId": "H-20261128-TRABZON",
+      "dealId": "H-20261201-TRABZON",
       "type": "hotel",
       "stayType": "hotel",
       "partner": "klook",
@@ -212,385 +212,385 @@
       "brainGuided": false,
       "city": "Trabzon",
       "cityEn": "Trabzon",
-      "season": "autumn",
+      "season": "winter",
       "title": "Trabzon (Yomra Sahil) — Seçkin Otel %21 Tasarruf",
       "name": "Trabzon (Yomra Sahil) — Seçkin Otel %21 Tasarruf",
-      "description": "Trabzon Yomra Sahil bölgesinde yüksek talep gören seçkin seçkin otel fırsatı. $58/gece başlangıç fiyatıyla anında güvenli rezervasyon.",
-      "price": "$58",
-      "priceUsd": 58,
+      "description": "Trabzon Yomra Sahil bölgesinde yüksek talep gören seçkin seçkin otel fırsatı. $55/gece başlangıç fiyatıyla anında güvenli rezervasyon.",
+      "price": "$55",
+      "priceUsd": 55,
       "savingsPct": 21,
       "dealScore": 87,
       "marketDemandScore": 20,
-      "image": "https://ucuzakal.pages.dev/assets/deals/H-20261128-TRABZON_card.webp?v=b129531e1f",
-      "localImage": "assets/deals/H-20261128-TRABZON_card.webp",
+      "image": "https://ucuzakal.pages.dev/assets/deals/H-20261201-TRABZON_card.webp?v=b129531e1f",
+      "localImage": "assets/deals/H-20261201-TRABZON_card.webp",
       "affiliateUrl": "https://tp.media/r?campaign_id=137&marker=798779&p=4110&trs=597953&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DTrabzon%2520Turkey%2520hotel%26type%3Dhotel",
       "isDirectProduct": false,
       "i18n": {
         "tr": {
           "title": "Trabzon (Yomra Sahil) — Seçkin Otel %21 Tasarruf",
-          "desc": "Trabzon Yomra Sahil bölgesinde yüksek talep gören seçkin seçkin otel fırsatı. $58/gece başlangıç fiyatıyla anında güvenli rezervasyon."
+          "desc": "Trabzon Yomra Sahil bölgesinde yüksek talep gören seçkin seçkin otel fırsatı. $55/gece başlangıç fiyatıyla anında güvenli rezervasyon."
         },
         "ar": {
           "title": "فندق مختار في طرابزون (ساحل يومرا) — وفر 21%",
-          "desc": "من أكثر خيارات الإقامة طلباً ورواجاً في طرابزون (ساحل يومرا) الآن، بسعر يبدأ من $58 لليلة مع تحويل مباشر لصفحة الحجز وتأكيد فوري."
+          "desc": "من أكثر خيارات الإقامة طلباً ورواجاً في طرابزون (ساحل يومرا) الآن، بسعر يبدأ من $55 لليلة مع تحويل مباشر لصفحة الحجز وتأكيد فوري."
         },
         "en": {
           "title": "Trabzon (Yomra) Curated Hotel — Save 21%",
-          "desc": "High-demand curated curated hotel stay in Trabzon (Yomra) starting from $58/night with instant direct booking."
+          "desc": "High-demand curated curated hotel stay in Trabzon (Yomra) starting from $55/night with instant direct booking."
         },
         "ru": {
           "title": "Трабзон (Йомра): Избранный отель со скидкой 21%",
-          "desc": "Востребованное размещение (избранный отель) в районе Йомра, Трабзон — от $58/ночь с мгновенным прямым бронированием."
+          "desc": "Востребованное размещение (избранный отель) в районе Йомра, Трабзон — от $55/ночь с мгновенным прямым бронированием."
         }
       },
-      "updatedAt": "2026-11-28T04:59:53.074726+00:00",
-      "createdTs": 1795841993
+      "updatedAt": "2026-12-01T06:14:55.085799+00:00",
+      "createdTs": 1796105695
     },
     {
       "id": "hotel_deal_6",
-      "dealId": "H-20261128-ANKARA",
+      "dealId": "H-20261201-ANKARA",
       "type": "hotel",
       "stayType": "hotel",
       "partner": "klook",
       "discoverySource": "klook_proven_city_hotels",
-      "brainGuided": true,
+      "brainGuided": false,
       "city": "Ankara",
       "cityEn": "Ankara",
-      "season": "autumn",
+      "season": "winter",
       "title": "Ankara (Çankaya) — Seçkin Otel %22 Tasarruf",
       "name": "Ankara (Çankaya) — Seçkin Otel %22 Tasarruf",
-      "description": "Ankara Çankaya bölgesinde yüksek talep gören seçkin seçkin otel fırsatı. $60/gece başlangıç fiyatıyla anında güvenli rezervasyon.",
-      "price": "$60",
-      "priceUsd": 60,
+      "description": "Ankara Çankaya bölgesinde yüksek talep gören seçkin seçkin otel fırsatı. $57/gece başlangıç fiyatıyla anında güvenli rezervasyon.",
+      "price": "$57",
+      "priceUsd": 57,
       "savingsPct": 22,
-      "dealScore": 90,
-      "marketDemandScore": 36,
-      "image": "https://ucuzakal.pages.dev/assets/deals/H-20261128-ANKARA_card.webp?v=7787f4c991",
-      "localImage": "assets/deals/H-20261128-ANKARA_card.webp",
+      "dealScore": 87,
+      "marketDemandScore": 20,
+      "image": "https://ucuzakal.pages.dev/assets/deals/H-20261201-ANKARA_card.webp?v=7787f4c991",
+      "localImage": "assets/deals/H-20261201-ANKARA_card.webp",
       "affiliateUrl": "https://tp.media/r?campaign_id=137&marker=798779&p=4110&trs=597953&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DAnkara%2520Turkey%2520hotel%26type%3Dhotel",
       "isDirectProduct": false,
       "i18n": {
         "tr": {
           "title": "Ankara (Çankaya) — Seçkin Otel %22 Tasarruf",
-          "desc": "Ankara Çankaya bölgesinde yüksek talep gören seçkin seçkin otel fırsatı. $60/gece başlangıç fiyatıyla anında güvenli rezervasyon."
+          "desc": "Ankara Çankaya bölgesinde yüksek talep gören seçkin seçkin otel fırsatı. $57/gece başlangıç fiyatıyla anında güvenli rezervasyon."
         },
         "ar": {
           "title": "فندق مختار في أنقرة (تشانكايا) — وفر 22%",
-          "desc": "من أكثر خيارات الإقامة طلباً ورواجاً في أنقرة (تشانكايا) الآن، بسعر يبدأ من $60 لليلة مع تحويل مباشر لصفحة الحجز وتأكيد فوري."
+          "desc": "من أكثر خيارات الإقامة طلباً ورواجاً في أنقرة (تشانكايا) الآن، بسعر يبدأ من $57 لليلة مع تحويل مباشر لصفحة الحجز وتأكيد فوري."
         },
         "en": {
           "title": "Ankara (Cankaya) Curated Hotel — Save 22%",
-          "desc": "High-demand curated curated hotel stay in Ankara (Cankaya) starting from $60/night with instant direct booking."
+          "desc": "High-demand curated curated hotel stay in Ankara (Cankaya) starting from $57/night with instant direct booking."
         },
         "ru": {
           "title": "Анкара (Чанкая): Избранный отель со скидкой 22%",
-          "desc": "Востребованное размещение (избранный отель) в районе Чанкая, Анкара — от $60/ночь с мгновенным прямым бронированием."
+          "desc": "Востребованное размещение (избранный отель) в районе Чанкая, Анкара — от $57/ночь с мгновенным прямым бронированием."
         }
       },
-      "updatedAt": "2026-11-28T04:59:53.074726+00:00",
-      "createdTs": 1795841993
+      "updatedAt": "2026-12-01T06:14:55.085799+00:00",
+      "createdTs": 1796105695
     }
   ],
   "mainFlights": [
     {
       "id": "flight_deal_1",
-      "dealId": "F-20261128-SAW-AYT",
+      "dealId": "F-20261201-ADB-SAW",
       "type": "flight",
       "partner": "aviasales",
       "apiSource": "aviasales_v3",
       "segment": "domestic_tr",
-      "routeKey": "SAW_AYT",
-      "originIata": "SAW",
-      "destIata": "AYT",
-      "departure": "İstanbul",
-      "destination": "Antalya",
-      "destCityEn": "Antalya",
-      "route": "İstanbul (SAW) ✈️ Antalya (AYT)",
-      "title": "İstanbul (SAW) ✈️ Antalya (AYT)",
-      "airline": "Pegasus Airlines • PC2016",
+      "routeKey": "ADB_SAW",
+      "originIata": "ADB",
+      "destIata": "SAW",
+      "departure": "İzmir",
+      "destination": "İstanbul",
+      "destCityEn": "Istanbul",
+      "route": "İzmir (ADB) ✈️ İstanbul (SAW)",
+      "title": "İzmir (ADB) ✈️ İstanbul (SAW)",
+      "airline": "Pegasus Airlines • PC2183",
       "transfers": 0,
-      "departureDate": "2027-03-03",
-      "price": "$23",
-      "priceUsd": 23,
+      "departureDate": "2027-01-18",
+      "price": "$26",
+      "priceUsd": 26,
       "avgMarketUsd": 27,
-      "savingsPct": 14,
+      "savingsPct": 46,
       "googleMomentum": 36,
-      "brainRecommended": true,
-      "dealScore": 99,
-      "description": "2027-03-03 tarihli Pegasus Airlines (Direkt Uçuş) — piyasa ortalamasından %14 daha avantajlı, birebir aynı rota için resmi rezervasyon.",
-      "image": "https://ucuzakal.pages.dev/assets/deals/F-20261128-SAW-AYT_card.webp?v=734b5720e2",
-      "localImage": "assets/deals/F-20261128-SAW-AYT_card.webp",
-      "affiliateUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FSAW0303AYT1",
+      "brainRecommended": false,
+      "dealScore": 90,
+      "description": "2027-01-18 tarihli Pegasus Airlines (Direkt Uçuş) — piyasa ortalamasından %46 daha avantajlı, birebir aynı rota için resmi rezervasyon.",
+      "image": "https://ucuzakal.pages.dev/assets/deals/F-20261201-ADB-SAW_card.webp?v=6909c73c27",
+      "localImage": "assets/deals/F-20261201-ADB-SAW_card.webp",
+      "affiliateUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FADB1801SAW1",
       "i18n": {
         "tr": {
-          "title": "İstanbul (SAW) ✈️ Antalya (AYT)",
-          "desc": "2027-03-03 tarihli Pegasus Airlines (Direkt Uçuş) — piyasa ortalamasından %14 daha avantajlı, birebir aynı rota için resmi rezervasyon."
+          "title": "İzmir (ADB) ✈️ İstanbul (SAW)",
+          "desc": "2027-01-18 tarihli Pegasus Airlines (Direkt Uçuş) — piyasa ortalamasından %46 daha avantajlı, birebir aynı rota için resmi rezervasyon."
         },
         "ar": {
-          "title": "إسطنبول (SAW) ✈️ أنطاليا (AYT)",
-          "desc": "رحلة Pegasus Airlines (رحلة مباشرة) بتاريخ 2027-03-03 — وفر 14% عن متوسط السوق مع تحويل مباشر لنفس المسار على صفحة الحجز الرسمية."
+          "title": "إزمير (ADB) ✈️ إسطنبول (SAW)",
+          "desc": "رحلة Pegasus Airlines (رحلة مباشرة) بتاريخ 2027-01-18 — وفر 46% عن متوسط السوق مع تحويل مباشر لنفس المسار على صفحة الحجز الرسمية."
         },
         "en": {
-          "title": "Istanbul (SAW) ✈️ Antalya (AYT)",
-          "desc": "Pegasus Airlines (Direct Flight) on 2027-03-03 — save 14% below average route fare with direct exact-route official booking."
+          "title": "Izmir (ADB) ✈️ Istanbul (SAW)",
+          "desc": "Pegasus Airlines (Direct Flight) on 2027-01-18 — save 46% below average route fare with direct exact-route official booking."
         },
         "ru": {
-          "title": "Стамбул (SAW) ✈️ Анталья (AYT)",
-          "desc": "Рейс Pegasus Airlines (Прямой рейс) 2027-03-03 — скидка 14% от средней цены, прямой переход на официальную страницу бронирования."
+          "title": "Измир (ADB) ✈️ Стамбул (SAW)",
+          "desc": "Рейс Pegasus Airlines (Прямой рейс) 2027-01-18 — скидка 46% от средней цены, прямой переход на официальную страницу бронирования."
         }
       },
-      "updatedAt": "2026-11-28T05:01:37.946111+00:00",
-      "createdTs": 1795842097
+      "updatedAt": "2026-12-01T06:16:27.300679+00:00",
+      "createdTs": 1796105787
     },
     {
       "id": "flight_deal_2",
-      "dealId": "F-20261128-ADB-AYT",
+      "dealId": "F-20261201-BJV-SAW",
       "type": "flight",
       "partner": "aviasales",
       "apiSource": "aviasales_v3",
       "segment": "domestic_tr",
-      "routeKey": "ADB_AYT",
-      "originIata": "ADB",
-      "destIata": "AYT",
-      "departure": "İzmir",
-      "destination": "Antalya",
-      "destCityEn": "Antalya",
-      "route": "İzmir (ADB) ✈️ Antalya (AYT)",
-      "title": "İzmir (ADB) ✈️ Antalya (AYT)",
-      "airline": "SunExpress • XQ7293",
+      "routeKey": "BJV_SAW",
+      "originIata": "BJV",
+      "destIata": "SAW",
+      "departure": "Bodrum",
+      "destination": "İstanbul",
+      "destCityEn": "Istanbul",
+      "route": "Bodrum (BJV) ✈️ İstanbul (SAW)",
+      "title": "Bodrum (BJV) ✈️ İstanbul (SAW)",
+      "airline": "Pegasus Airlines • PC2243",
       "transfers": 0,
-      "departureDate": "2026-12-16",
+      "departureDate": "2026-12-14",
       "price": "$26",
       "priceUsd": 26,
-      "avgMarketUsd": 30,
-      "savingsPct": 14,
-      "googleMomentum": 25,
-      "brainRecommended": true,
-      "dealScore": 97,
-      "description": "2026-12-16 tarihli SunExpress (Direkt Uçuş) — piyasa ortalamasından %14 daha avantajlı, birebir aynı rota için resmi rezervasyon.",
-      "image": "https://ucuzakal.pages.dev/assets/deals/F-20261128-ADB-AYT_card.webp?v=8599338d99",
-      "localImage": "assets/deals/F-20261128-ADB-AYT_card.webp",
-      "affiliateUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FADB1612AYT1%3Ft%3DXQ17974584001797462300000065ADBAYT_15731f41ad1ea9bf2a43afab0fa2dfca_2098%26search_date%3D27112026%26expected_price_uuid%3D01a21e93-98fa-8040-ab95-5a98ca45699f%26static_fare_key%3DTY%257CP0%257CH1%257CL1_1_15%257CCH0%257CR0%257CTBC1%26itinerary_key%3DksbialGNaG7DvjGsLugqEA%26origin_airports%3D0%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D26",
+      "avgMarketUsd": 27,
+      "savingsPct": 46,
+      "googleMomentum": 34,
+      "brainRecommended": false,
+      "dealScore": 89,
+      "description": "2026-12-14 tarihli Pegasus Airlines (Direkt Uçuş) — piyasa ortalamasından %46 daha avantajlı, birebir aynı rota için resmi rezervasyon.",
+      "image": "https://ucuzakal.pages.dev/assets/deals/F-20261201-BJV-SAW_card.webp?v=0b406767f2",
+      "localImage": "assets/deals/F-20261201-BJV-SAW_card.webp",
+      "affiliateUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FBJV1412SAW1",
       "i18n": {
         "tr": {
-          "title": "İzmir (ADB) ✈️ Antalya (AYT)",
-          "desc": "2026-12-16 tarihli SunExpress (Direkt Uçuş) — piyasa ortalamasından %14 daha avantajlı, birebir aynı rota için resmi rezervasyon."
+          "title": "Bodrum (BJV) ✈️ İstanbul (SAW)",
+          "desc": "2026-12-14 tarihli Pegasus Airlines (Direkt Uçuş) — piyasa ortalamasından %46 daha avantajlı, birebir aynı rota için resmi rezervasyon."
         },
         "ar": {
-          "title": "إزمير (ADB) ✈️ أنطاليا (AYT)",
-          "desc": "رحلة SunExpress (رحلة مباشرة) بتاريخ 2026-12-16 — وفر 14% عن متوسط السوق مع تحويل مباشر لنفس المسار على صفحة الحجز الرسمية."
+          "title": "بودروم (BJV) ✈️ إسطنبول (SAW)",
+          "desc": "رحلة Pegasus Airlines (رحلة مباشرة) بتاريخ 2026-12-14 — وفر 46% عن متوسط السوق مع تحويل مباشر لنفس المسار على صفحة الحجز الرسمية."
         },
         "en": {
-          "title": "Izmir (ADB) ✈️ Antalya (AYT)",
-          "desc": "SunExpress (Direct Flight) on 2026-12-16 — save 14% below average route fare with direct exact-route official booking."
+          "title": "Bodrum (BJV) ✈️ Istanbul (SAW)",
+          "desc": "Pegasus Airlines (Direct Flight) on 2026-12-14 — save 46% below average route fare with direct exact-route official booking."
         },
         "ru": {
-          "title": "Измир (ADB) ✈️ Анталья (AYT)",
-          "desc": "Рейс SunExpress (Прямой рейс) 2026-12-16 — скидка 14% от средней цены, прямой переход на официальную страницу бронирования."
+          "title": "Бодрум (BJV) ✈️ Стамбул (SAW)",
+          "desc": "Рейс Pegasus Airlines (Прямой рейс) 2026-12-14 — скидка 46% от средней цены, прямой переход на официальную страницу бронирования."
         }
       },
-      "updatedAt": "2026-11-28T05:01:37.946111+00:00",
-      "createdTs": 1795842097
+      "updatedAt": "2026-12-01T06:16:27.300679+00:00",
+      "createdTs": 1796105787
     },
     {
       "id": "flight_deal_3",
-      "dealId": "F-20261128-KZN-IST",
+      "dealId": "F-20261201-AYT-DME",
       "type": "flight",
       "partner": "aviasales",
       "apiSource": "aviasales_v3",
       "segment": "russia_tr",
-      "routeKey": "KZN_IST",
-      "originIata": "KZN",
-      "destIata": "IST",
-      "departure": "Kazan",
-      "destination": "İstanbul",
-      "destCityEn": "Istanbul",
-      "route": "Kazan (KZN) ✈️ İstanbul (IST)",
-      "title": "Kazan (KZN) ✈️ İstanbul (IST)",
-      "airline": "Nordwind Airlines • N41015",
+      "routeKey": "AYT_DME",
+      "originIata": "AYT",
+      "destIata": "DME",
+      "departure": "Antalya",
+      "destination": "Moskova",
+      "destCityEn": "Moscow",
+      "route": "Antalya (AYT) ✈️ Moskova (DME)",
+      "title": "Antalya (AYT) ✈️ Moskova (DME)",
+      "airline": "Ural Airlines • U63556",
       "transfers": 0,
-      "departureDate": "2026-11-30",
-      "price": "$60",
-      "priceUsd": 60,
-      "avgMarketUsd": 70,
-      "savingsPct": 14,
-      "googleMomentum": 26,
-      "brainRecommended": true,
-      "dealScore": 97,
-      "description": "2026-11-30 tarihli Nordwind Airlines (Direkt Uçuş) — piyasa ortalamasından %14 daha avantajlı, birebir aynı rota için resmi rezervasyon.",
-      "image": "https://ucuzakal.pages.dev/assets/deals/F-20261128-KZN-IST_card.webp?v=528c4b9a8e",
-      "localImage": "assets/deals/F-20261128-KZN-IST_card.webp",
-      "affiliateUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FKZN3011IST1%3Ft%3DN417960370001796055300000305KZNIST_b11ca85d1e074cfc0378b99b389038ce_4947%26search_date%3D28112026%26expected_price_uuid%3D01a22086-9d28-8030-6bb8-f132da9c41e4%26static_fare_key%3DTY%257CP1%257CH1%257CL0%257CCH1%257CR0%257CTBC0%26itinerary_key%3DqV10Zx1lZ6kbUDRK0hBsNQ%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D60",
+      "departureDate": "2026-12-31",
+      "price": "$78",
+      "priceUsd": 78,
+      "avgMarketUsd": 265,
+      "savingsPct": 46,
+      "googleMomentum": 34,
+      "brainRecommended": false,
+      "dealScore": 99,
+      "description": "2026-12-31 tarihli Ural Airlines (Direkt Uçuş) — piyasa ortalamasından %46 daha avantajlı, birebir aynı rota için resmi rezervasyon.",
+      "image": "https://ucuzakal.pages.dev/assets/deals/F-20261201-AYT-DME_card.webp?v=47a6e4c4bc",
+      "localImage": "assets/deals/F-20261201-AYT-DME_card.webp",
+      "affiliateUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FAYT3112DME1",
       "i18n": {
         "tr": {
-          "title": "Kazan (KZN) ✈️ İstanbul (IST)",
-          "desc": "2026-11-30 tarihli Nordwind Airlines (Direkt Uçuş) — piyasa ortalamasından %14 daha avantajlı, birebir aynı rota için resmi rezervasyon."
+          "title": "Antalya (AYT) ✈️ Moskova (DME)",
+          "desc": "2026-12-31 tarihli Ural Airlines (Direkt Uçuş) — piyasa ortalamasından %46 daha avantajlı, birebir aynı rota için resmi rezervasyon."
         },
         "ar": {
-          "title": "كازان (KZN) ✈️ إسطنبول (IST)",
-          "desc": "رحلة Nordwind Airlines (رحلة مباشرة) بتاريخ 2026-11-30 — وفر 14% عن متوسط السوق مع تحويل مباشر لنفس المسار على صفحة الحجز الرسمية."
+          "title": "أنطاليا (AYT) ✈️ موسكو (DME)",
+          "desc": "رحلة Ural Airlines (رحلة مباشرة) بتاريخ 2026-12-31 — وفر 46% عن متوسط السوق مع تحويل مباشر لنفس المسار على صفحة الحجز الرسمية."
         },
         "en": {
-          "title": "Kazan (KZN) ✈️ Istanbul (IST)",
-          "desc": "Nordwind Airlines (Direct Flight) on 2026-11-30 — save 14% below average route fare with direct exact-route official booking."
+          "title": "Antalya (AYT) ✈️ Moscow (DME)",
+          "desc": "Ural Airlines (Direct Flight) on 2026-12-31 — save 46% below average route fare with direct exact-route official booking."
         },
         "ru": {
-          "title": "Казань (KZN) ✈️ Стамбул (IST)",
-          "desc": "Рейс Nordwind Airlines (Прямой рейс) 2026-11-30 — скидка 14% от средней цены, прямой переход на официальную страницу бронирования."
+          "title": "Анталья (AYT) ✈️ Москва (DME)",
+          "desc": "Рейс Ural Airlines (Прямой рейс) 2026-12-31 — скидка 46% от средней цены, прямой переход на официальную страницу бронирования."
         }
       },
-      "updatedAt": "2026-11-28T05:01:37.946111+00:00",
-      "createdTs": 1795842097
+      "updatedAt": "2026-12-01T06:16:27.300679+00:00",
+      "createdTs": 1796105787
     },
     {
       "id": "flight_deal_4",
-      "dealId": "F-20261128-KWI-SAW",
+      "dealId": "F-20261201-BAH-SAW",
       "type": "flight",
       "partner": "aviasales",
       "apiSource": "aviasales_v3",
       "segment": "arab_tr",
-      "routeKey": "KWI_SAW",
-      "originIata": "KWI",
+      "routeKey": "BAH_SAW",
+      "originIata": "BAH",
       "destIata": "SAW",
-      "departure": "Kuveyt",
+      "departure": "Bahreyn",
       "destination": "İstanbul",
       "destCityEn": "Istanbul",
-      "route": "Kuveyt (KWI) ✈️ İstanbul (SAW)",
-      "title": "Kuveyt (KWI) ✈️ İstanbul (SAW)",
-      "airline": "Pegasus Airlines • PC861",
+      "route": "Bahreyn (BAH) ✈️ İstanbul (SAW)",
+      "title": "Bahreyn (BAH) ✈️ İstanbul (SAW)",
+      "airline": "Pegasus Airlines • PC825",
       "transfers": 0,
-      "departureDate": "2027-09-17",
-      "price": "$70",
-      "priceUsd": 70,
-      "avgMarketUsd": 77,
-      "savingsPct": 10,
+      "departureDate": "2027-01-27",
+      "price": "$107",
+      "priceUsd": 107,
+      "avgMarketUsd": 113,
+      "savingsPct": 46,
       "googleMomentum": 40,
       "brainRecommended": true,
       "dealScore": 99,
-      "description": "2027-09-17 tarihli Pegasus Airlines (Direkt Uçuş) — piyasa ortalamasından %10 daha avantajlı, birebir aynı rota için resmi rezervasyon.",
-      "image": "https://ucuzakal.pages.dev/assets/deals/F-20261128-KWI-SAW_card.webp?v=90d186e5f3",
-      "localImage": "assets/deals/F-20261128-KWI-SAW_card.webp",
-      "affiliateUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FKWI1709SAW1",
+      "description": "2027-01-27 tarihli Pegasus Airlines (Direkt Uçuş) — piyasa ortalamasından %46 daha avantajlı, birebir aynı rota için resmi rezervasyon.",
+      "image": "https://ucuzakal.pages.dev/assets/deals/F-20261201-BAH-SAW_card.webp?v=0d37b5cb0c",
+      "localImage": "assets/deals/F-20261201-BAH-SAW_card.webp",
+      "affiliateUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FBAH2701SAW1",
       "i18n": {
         "tr": {
-          "title": "Kuveyt (KWI) ✈️ İstanbul (SAW)",
-          "desc": "2027-09-17 tarihli Pegasus Airlines (Direkt Uçuş) — piyasa ortalamasından %10 daha avantajlı, birebir aynı rota için resmi rezervasyon."
+          "title": "Bahreyn (BAH) ✈️ İstanbul (SAW)",
+          "desc": "2027-01-27 tarihli Pegasus Airlines (Direkt Uçuş) — piyasa ortalamasından %46 daha avantajlı, birebir aynı rota için resmi rezervasyon."
         },
         "ar": {
-          "title": "الكويت (KWI) ✈️ إسطنبول (SAW)",
-          "desc": "رحلة Pegasus Airlines (رحلة مباشرة) بتاريخ 2027-09-17 — وفر 10% عن متوسط السوق مع تحويل مباشر لنفس المسار على صفحة الحجز الرسمية."
+          "title": "البحرين (BAH) ✈️ إسطنبول (SAW)",
+          "desc": "رحلة Pegasus Airlines (رحلة مباشرة) بتاريخ 2027-01-27 — وفر 46% عن متوسط السوق مع تحويل مباشر لنفس المسار على صفحة الحجز الرسمية."
         },
         "en": {
-          "title": "Kuwait (KWI) ✈️ Istanbul (SAW)",
-          "desc": "Pegasus Airlines (Direct Flight) on 2027-09-17 — save 10% below average route fare with direct exact-route official booking."
+          "title": "Bahrain (BAH) ✈️ Istanbul (SAW)",
+          "desc": "Pegasus Airlines (Direct Flight) on 2027-01-27 — save 46% below average route fare with direct exact-route official booking."
         },
         "ru": {
-          "title": "Кувейт (KWI) ✈️ Стамбул (SAW)",
-          "desc": "Рейс Pegasus Airlines (Прямой рейс) 2027-09-17 — скидка 10% от средней цены, прямой переход на официальную страницу бронирования."
+          "title": "Бахрейн (BAH) ✈️ Стамбул (SAW)",
+          "desc": "Рейс Pegasus Airlines (Прямой рейс) 2027-01-27 — скидка 46% от средней цены, прямой переход на официальную страницу бронирования."
         }
       },
-      "updatedAt": "2026-11-28T05:01:37.946111+00:00",
-      "createdTs": 1795842097
+      "updatedAt": "2026-12-01T06:16:27.300679+00:00",
+      "createdTs": 1796105787
     },
     {
       "id": "flight_deal_5",
-      "dealId": "F-20261128-SAW-DXB",
+      "dealId": "F-20261201-DXB-SAW",
       "type": "flight",
       "partner": "aviasales",
       "apiSource": "aviasales_v3",
       "segment": "arab_tr",
-      "routeKey": "SAW_DXB",
-      "originIata": "SAW",
-      "destIata": "DXB",
-      "departure": "İstanbul",
-      "destination": "Dubai",
-      "destCityEn": "Dubai",
-      "route": "İstanbul (SAW) ✈️ Dubai (DXB)",
-      "title": "İstanbul (SAW) ✈️ Dubai (DXB)",
-      "airline": "AJet • VF143",
+      "routeKey": "DXB_SAW",
+      "originIata": "DXB",
+      "destIata": "SAW",
+      "departure": "Dubai",
+      "destination": "İstanbul",
+      "destCityEn": "Istanbul",
+      "route": "Dubai (DXB) ✈️ İstanbul (SAW)",
+      "title": "Dubai (DXB) ✈️ İstanbul (SAW)",
+      "airline": "AJet • VF144",
       "transfers": 0,
-      "departureDate": "2027-02-10",
-      "price": "$108",
-      "priceUsd": 108,
-      "avgMarketUsd": 129,
-      "savingsPct": 16,
+      "departureDate": "2027-02-09",
+      "price": "$131",
+      "priceUsd": 131,
+      "avgMarketUsd": 132,
+      "savingsPct": 39,
       "googleMomentum": 40,
-      "brainRecommended": false,
-      "dealScore": 98,
-      "description": "2027-02-10 tarihli AJet (Direkt Uçuş) — piyasa ortalamasından %16 daha avantajlı, birebir aynı rota için resmi rezervasyon.",
-      "image": "https://ucuzakal.pages.dev/assets/deals/F-20261128-SAW-DXB_card.webp?v=0750224ea4",
-      "localImage": "assets/deals/F-20261128-SAW-DXB_card.webp",
-      "affiliateUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FSAW1002DXB1",
+      "brainRecommended": true,
+      "dealScore": 99,
+      "description": "2027-02-09 tarihli AJet (Direkt Uçuş) — piyasa ortalamasından %39 daha avantajlı, birebir aynı rota için resmi rezervasyon.",
+      "image": "https://ucuzakal.pages.dev/assets/deals/F-20261201-DXB-SAW_card.webp?v=d01793b55a",
+      "localImage": "assets/deals/F-20261201-DXB-SAW_card.webp",
+      "affiliateUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FDXB0902SAW1",
       "i18n": {
         "tr": {
-          "title": "İstanbul (SAW) ✈️ Dubai (DXB)",
-          "desc": "2027-02-10 tarihli AJet (Direkt Uçuş) — piyasa ortalamasından %16 daha avantajlı, birebir aynı rota için resmi rezervasyon."
+          "title": "Dubai (DXB) ✈️ İstanbul (SAW)",
+          "desc": "2027-02-09 tarihli AJet (Direkt Uçuş) — piyasa ortalamasından %39 daha avantajlı, birebir aynı rota için resmi rezervasyon."
         },
         "ar": {
-          "title": "إسطنبول (SAW) ✈️ دبي (DXB)",
-          "desc": "رحلة AJet (رحلة مباشرة) بتاريخ 2027-02-10 — وفر 16% عن متوسط السوق مع تحويل مباشر لنفس المسار على صفحة الحجز الرسمية."
+          "title": "دبي (DXB) ✈️ إسطنبول (SAW)",
+          "desc": "رحلة AJet (رحلة مباشرة) بتاريخ 2027-02-09 — وفر 39% عن متوسط السوق مع تحويل مباشر لنفس المسار على صفحة الحجز الرسمية."
         },
         "en": {
-          "title": "Istanbul (SAW) ✈️ Dubai (DXB)",
-          "desc": "AJet (Direct Flight) on 2027-02-10 — save 16% below average route fare with direct exact-route official booking."
+          "title": "Dubai (DXB) ✈️ Istanbul (SAW)",
+          "desc": "AJet (Direct Flight) on 2027-02-09 — save 39% below average route fare with direct exact-route official booking."
         },
         "ru": {
-          "title": "Стамбул (SAW) ✈️ Дубай (DXB)",
-          "desc": "Рейс AJet (Прямой рейс) 2027-02-10 — скидка 16% от средней цены, прямой переход на официальную страницу бронирования."
+          "title": "Дубай (DXB) ✈️ Стамбул (SAW)",
+          "desc": "Рейс AJet (Прямой рейс) 2027-02-09 — скидка 39% от средней цены, прямой переход на официальную страницу бронирования."
         }
       },
-      "updatedAt": "2026-11-28T05:01:37.946111+00:00",
-      "createdTs": 1795842097
+      "updatedAt": "2026-12-01T06:16:27.300679+00:00",
+      "createdTs": 1796105787
     },
     {
       "id": "flight_deal_6",
-      "dealId": "F-20261128-CAI-SAW",
+      "dealId": "F-20261201-BEY-SAW",
       "type": "flight",
       "partner": "aviasales",
       "apiSource": "aviasales_v3",
       "segment": "arab_tr",
-      "routeKey": "CAI_SAW",
-      "originIata": "CAI",
+      "routeKey": "BEY_SAW",
+      "originIata": "BEY",
       "destIata": "SAW",
-      "departure": "Kahire",
+      "departure": "Beyrut",
       "destination": "İstanbul",
       "destCityEn": "Istanbul",
-      "route": "Kahire (CAI) ✈️ İstanbul (SAW)",
-      "title": "Kahire (CAI) ✈️ İstanbul (SAW)",
-      "airline": "AJet • VF248",
+      "route": "Beyrut (BEY) ✈️ İstanbul (SAW)",
+      "title": "Beyrut (BEY) ✈️ İstanbul (SAW)",
+      "airline": "AJet • VF260",
       "transfers": 0,
-      "departureDate": "2026-12-15",
-      "price": "$75",
-      "priceUsd": 75,
-      "avgMarketUsd": 85,
-      "savingsPct": 12,
+      "departureDate": "2026-12-14",
+      "price": "$68",
+      "priceUsd": 68,
+      "avgMarketUsd": 75,
+      "savingsPct": 10,
       "googleMomentum": 40,
       "brainRecommended": false,
-      "dealScore": 97,
-      "description": "2026-12-15 tarihli AJet (Direkt Uçuş) — piyasa ortalamasından %12 daha avantajlı, birebir aynı rota için resmi rezervasyon.",
-      "image": "https://ucuzakal.pages.dev/assets/deals/F-20261128-CAI-SAW_card.webp?v=87156b16ac",
-      "localImage": "assets/deals/F-20261128-CAI-SAW_card.webp",
-      "affiliateUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FCAI1512SAW1",
+      "dealScore": 96,
+      "description": "2026-12-14 tarihli AJet (Direkt Uçuş) — piyasa ortalamasından %10 daha avantajlı, birebir aynı rota için resmi rezervasyon.",
+      "image": "https://ucuzakal.pages.dev/assets/deals/F-20261201-BEY-SAW_card.webp?v=ac4763a182",
+      "localImage": "assets/deals/F-20261201-BEY-SAW_card.webp",
+      "affiliateUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FBEY1412SAW1",
       "i18n": {
         "tr": {
-          "title": "Kahire (CAI) ✈️ İstanbul (SAW)",
-          "desc": "2026-12-15 tarihli AJet (Direkt Uçuş) — piyasa ortalamasından %12 daha avantajlı, birebir aynı rota için resmi rezervasyon."
+          "title": "Beyrut (BEY) ✈️ İstanbul (SAW)",
+          "desc": "2026-12-14 tarihli AJet (Direkt Uçuş) — piyasa ortalamasından %10 daha avantajlı, birebir aynı rota için resmi rezervasyon."
         },
         "ar": {
-          "title": "القاهرة (CAI) ✈️ إسطنبول (SAW)",
-          "desc": "رحلة AJet (رحلة مباشرة) بتاريخ 2026-12-15 — وفر 12% عن متوسط السوق مع تحويل مباشر لنفس المسار على صفحة الحجز الرسمية."
+          "title": "بيروت (BEY) ✈️ إسطنبول (SAW)",
+          "desc": "رحلة AJet (رحلة مباشرة) بتاريخ 2026-12-14 — وفر 10% عن متوسط السوق مع تحويل مباشر لنفس المسار على صفحة الحجز الرسمية."
         },
         "en": {
-          "title": "Cairo (CAI) ✈️ Istanbul (SAW)",
-          "desc": "AJet (Direct Flight) on 2026-12-15 — save 12% below average route fare with direct exact-route official booking."
+          "title": "Beirut (BEY) ✈️ Istanbul (SAW)",
+          "desc": "AJet (Direct Flight) on 2026-12-14 — save 10% below average route fare with direct exact-route official booking."
         },
         "ru": {
-          "title": "Каир (CAI) ✈️ Стамбул (SAW)",
-          "desc": "Рейс AJet (Прямой рейс) 2026-12-15 — скидка 12% от средней цены, прямой переход на официальную страницу бронирования."
+          "title": "Бейрут (BEY) ✈️ Стамбул (SAW)",
+          "desc": "Рейс AJet (Прямой рейс) 2026-12-14 — скидка 10% от средней цены, прямой переход на официальную страницу бронирования."
         }
       },
-      "updatedAt": "2026-11-28T05:01:37.946111+00:00",
-      "createdTs": 1795842097
+      "updatedAt": "2026-12-01T06:16:27.300679+00:00",
+      "createdTs": 1796105787
     }
   ],
   "conciergeHotels": {
@@ -1535,8 +1535,8 @@
         "partner": "kiwitaxi",
         "name": "Private Airport Transfer (TZX ➔ Trabzon)",
         "title": "Private Airport Transfer (TZX ➔ Trabzon)",
-        "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
-        "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
+        "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
+        "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
         "score": 0.833
       },
       "car": {
@@ -1621,8 +1621,8 @@
           "partner": "kiwitaxi",
           "name": "Private Airport Transfer (TZX ➔ Trabzon)",
           "title": "Private Airport Transfer (TZX ➔ Trabzon)",
-          "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
-          "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
+          "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
+          "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
           "score": 0.833
         },
         "activityOffer": null,
@@ -1697,8 +1697,8 @@
           "partner": "kiwitaxi",
           "name": "Private Airport Transfer (TZX ➔ Trabzon)",
           "title": "Private Airport Transfer (TZX ➔ Trabzon)",
-          "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
-          "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
+          "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
+          "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
           "score": 0.833
         },
         "activityOffer": null,
@@ -1773,8 +1773,8 @@
           "partner": "kiwitaxi",
           "name": "Private Airport Transfer (TZX ➔ Trabzon)",
           "title": "Private Airport Transfer (TZX ➔ Trabzon)",
-          "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
-          "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
+          "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
+          "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
           "score": 0.833
         },
         "activityOffer": null,
@@ -2173,8 +2173,8 @@
         "partner": "kiwitaxi",
         "name": "Private Airport Transfer (YEI ➔ Bursa)",
         "title": "Private Airport Transfer (YEI ➔ Bursa)",
-        "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
-        "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
+        "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
+        "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
         "score": 0.833
       },
       "car": {
@@ -2248,8 +2248,8 @@
           "partner": "kiwitaxi",
           "name": "Private Airport Transfer (YEI ➔ Bursa)",
           "title": "Private Airport Transfer (YEI ➔ Bursa)",
-          "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
-          "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
+          "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
+          "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
           "score": 0.833
         },
         "activityOffer": null,
@@ -2313,8 +2313,8 @@
           "partner": "kiwitaxi",
           "name": "Private Airport Transfer (YEI ➔ Bursa)",
           "title": "Private Airport Transfer (YEI ➔ Bursa)",
-          "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
-          "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
+          "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
+          "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
           "score": 0.833
         },
         "activityOffer": null,
@@ -2378,8 +2378,8 @@
           "partner": "kiwitaxi",
           "name": "Private Airport Transfer (YEI ➔ Bursa)",
           "title": "Private Airport Transfer (YEI ➔ Bursa)",
-          "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
-          "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
+          "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
+          "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
           "score": 0.833
         },
         "activityOffer": null,
@@ -2421,8 +2421,8 @@
         "partner": "kiwitaxi",
         "name": "Private Airport Transfer (ESB ➔ Ankara)",
         "title": "Private Airport Transfer (ESB ➔ Ankara)",
-        "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
-        "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
+        "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
+        "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
         "score": 0.833
       },
       "car": {
@@ -2496,8 +2496,8 @@
           "partner": "kiwitaxi",
           "name": "Private Airport Transfer (ESB ➔ Ankara)",
           "title": "Private Airport Transfer (ESB ➔ Ankara)",
-          "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
-          "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
+          "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
+          "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
           "score": 0.833
         },
         "activityOffer": null,
@@ -2550,8 +2550,8 @@
           "partner": "kiwitaxi",
           "name": "Private Airport Transfer (ESB ➔ Ankara)",
           "title": "Private Airport Transfer (ESB ➔ Ankara)",
-          "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
-          "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
+          "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
+          "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
           "score": 0.833
         },
         "activityOffer": null,
@@ -2604,8 +2604,8 @@
           "partner": "kiwitaxi",
           "name": "Private Airport Transfer (ESB ➔ Ankara)",
           "title": "Private Airport Transfer (ESB ➔ Ankara)",
-          "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
-          "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
+          "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
+          "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
           "score": 0.833
         },
         "activityOffer": null,
@@ -2982,8 +2982,8 @@
         "partner": "kiwitaxi",
         "name": "Private Airport Transfer (NAV ➔ Cappadocia)",
         "title": "Private Airport Transfer (NAV ➔ Cappadocia)",
-        "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
-        "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
+        "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
+        "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
         "score": 0.833
       },
       "car": {
@@ -3076,8 +3076,8 @@
           "partner": "kiwitaxi",
           "name": "Private Airport Transfer (NAV ➔ Cappadocia)",
           "title": "Private Airport Transfer (NAV ➔ Cappadocia)",
-          "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
-          "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
+          "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
+          "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
           "score": 0.833
         },
         "activityOffer": {
@@ -3160,8 +3160,8 @@
           "partner": "kiwitaxi",
           "name": "Private Airport Transfer (NAV ➔ Cappadocia)",
           "title": "Private Airport Transfer (NAV ➔ Cappadocia)",
-          "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
-          "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
+          "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
+          "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
           "score": 0.833
         },
         "activityOffer": {
@@ -3244,8 +3244,8 @@
           "partner": "kiwitaxi",
           "name": "Private Airport Transfer (NAV ➔ Cappadocia)",
           "title": "Private Airport Transfer (NAV ➔ Cappadocia)",
-          "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
-          "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
+          "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
+          "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
           "score": 0.833
         },
         "activityOffer": {
@@ -3303,30 +3303,30 @@
       "destIata": "IST",
       "flightTiers": [
         {
-          "priceUsd": 27,
-          "airlineCode": "VF",
-          "airlineName": "AJet",
-          "flightNumber": "VF3031",
-          "departureDate": "2027-02-18",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FAYT1802IST1%3Ft%3DVF18029487001802954100000090AYTSAW_f7d6fcbdd3067ec3056cb12abb92be45_2233%26search_date%3D23112026%26expected_price_uuid%3D01a20879-a4a4-8031-6230-76bdd3f465cf%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DkBFxXWnDSFxfdTiIWaPZBA%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D27",
-          "isRealApi": true
-        },
-        {
-          "priceUsd": 27,
-          "airlineCode": "VF",
-          "airlineName": "AJet",
-          "flightNumber": "VF3031",
-          "departureDate": "2027-02-03",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FAYT0302IST1%3Ft%3DVF18016527001801658100000090AYTSAW_38d20546da1cf7f674e133064a457bdc_2235%26search_date%3D22112026%26expected_price_uuid%3D01a20334-86a8-8030-6593-d034e4dba1ae%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DkBFxXWnDSFxfdTiIWaPZBA%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D27",
-          "isRealApi": true
-        },
-        {
-          "priceUsd": 28,
+          "priceUsd": 25,
           "airlineCode": "PC",
           "airlineName": "Pegasus Airlines",
-          "flightNumber": "PC2023",
-          "departureDate": "2026-12-25",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FAYT2512IST1%3Ft%3DPC17981769001798181700000080AYTSAW_a059d965f9666a8abfdeae4bdee6f650_2273%26search_date%3D27112026%26expected_price_uuid%3D01a21dca-d82b-8030-a1d3-20e7d4ecfe8c%26static_fare_key%3DTY%257CP0%257CH1%257CL1_1_15%257CCH1%257CR0%257CTBC1%26itinerary_key%3DWSBRkp6EG83Kmf9psGvfag%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D28",
+          "flightNumber": "PC2015",
+          "departureDate": "2026-12-14",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FAYT1412IST1%3Ft%3DPC17972772001797282000000080AYTSAW_b13a142b4b25c27e22a988062c7cf80e_2077%26search_date%3D01122026%26expected_price_uuid%3D01a23013-0688-8031-216e-27861c44a61d%26static_fare_key%3DTY%257CP0%257CH1%257CL1_1_15%257CCH1%257CR0%257CTBC1%26itinerary_key%3DikRlSGq7R2svHSraTuXvCQ%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D25",
+          "isRealApi": true
+        },
+        {
+          "priceUsd": 26,
+          "airlineCode": "PC",
+          "airlineName": "Pegasus Airlines",
+          "flightNumber": "PC2005",
+          "departureDate": "2026-12-12",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FAYT1212IST1%3Ft%3DPC17970738001797078600000080AYTSAW_d70059932034cb109d8c174925bb067f_2110%26search_date%3D01122026%26expected_price_uuid%3D01a23034-71b4-8030-2f87-93ba76742183%26static_fare_key%3DTY%257CP0%257CH1%257CL1_1_15%257CCH1%257CR0%257CTBC1%26itinerary_key%3DHaczym3-ohPRt-1rr7fPMw%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D26",
+          "isRealApi": true
+        },
+        {
+          "priceUsd": 26,
+          "airlineCode": "PC",
+          "airlineName": "Pegasus Airlines",
+          "flightNumber": "PC2019",
+          "departureDate": "2026-12-17",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FAYT1712IST1%3Ft%3DPC17975511001797555900000080AYTSAW_01b7b5491512378f47f533c64707a9eb_2112%26search_date%3D01122026%26expected_price_uuid%3D01a2301e-2aaa-8031-21d7-165acd0e9f5a%26static_fare_key%3DTY%257CP0%257CH1%257CL1_1_15%257CCH1%257CR0%257CTBC1%26itinerary_key%3DZ7VZme_KAOTVmb6b1OJo5Q%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D26",
           "isRealApi": true
         }
       ],
@@ -3402,30 +3402,30 @@
       "destIata": "AYT",
       "flightTiers": [
         {
-          "priceUsd": 23,
+          "priceUsd": 25,
           "airlineCode": "PC",
           "airlineName": "Pegasus Airlines",
-          "flightNumber": "PC2016",
-          "departureDate": "2027-03-03",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FIST0303AYT1%3Ft%3DPC18040998001804104000000070SAWAYT_312420296029e84acdcd01c5e7a6fc3d_1903%26search_date%3D26112026%26expected_price_uuid%3D01a21722-ea55-8030-6c2a-8ebbeb4a63d3%26static_fare_key%3DTY%257CP0%257CH1%257CL1_1_15%257CCH1%257CR0%257CTBC1%26itinerary_key%3D0A8-tANfH1aWgacWtQ1g9g%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D23",
+          "flightNumber": "PC2004",
+          "departureDate": "2026-12-28",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FIST2812AYT1%3Ft%3DPC17984487001798452900000070SAWAYT_6a6256ed0100ddea08de65a6031bcd5d_2067%26search_date%3D01122026%26expected_price_uuid%3D01a23033-2f7d-8030-e573-25f7ff3a8032%26static_fare_key%3DTY%257CP0%257CH1%257CL1_1_15%257CCH1%257CR0%257CTBC1%26itinerary_key%3DkS5tdyiwxV6ArMeH-_oF0g%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D25",
           "isRealApi": true
         },
         {
-          "priceUsd": 27,
+          "priceUsd": 26,
           "airlineCode": "PC",
           "airlineName": "Pegasus Airlines",
-          "flightNumber": "PC2022",
-          "departureDate": "2027-01-11",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FIST1101AYT1%3Ft%3DPC17996262001799630400000070SAWAYT_c2e38cd2a9377a3c8733fba5c4a82bd3_2183%26search_date%3D26112026%26expected_price_uuid%3D01a217e5-e779-8030-a399-eadd1d2f48f1%26static_fare_key%3DTY%257CP0%257CH1%257CL1_1_15%257CCH1%257CR0%257CTBC1%26itinerary_key%3Drqs-bbfeX5a5YfNzLVaFNA%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D27",
+          "flightNumber": "PC2026",
+          "departureDate": "2026-12-12",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FIST1212AYT1%3Ft%3DPC17971194001797123600000070SAWAYT_713a7ed909d478adfabb88a5061c78e8_2120%26search_date%3D01122026%26expected_price_uuid%3D01a23035-5552-8030-6ba2-9510c3f76ad3%26static_fare_key%3DTY%257CP0%257CH1%257CL1_1_15%257CCH1%257CR0%257CTBC1%26itinerary_key%3DvEehlvZvCgl5vjQCM2YUWA%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D26",
           "isRealApi": true
         },
         {
-          "priceUsd": 27,
+          "priceUsd": 26,
           "airlineCode": "PC",
           "airlineName": "Pegasus Airlines",
-          "flightNumber": "PC4410",
-          "departureDate": "2026-12-25",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FIST2512AYT1%3Ft%3DPC17981757001798179900000070SAWAYT_9ac76b678694fec1ad5ad8bcd71773dd_2234%26search_date%3D27112026%26expected_price_uuid%3D01a21ce3-369e-8030-a807-27464ef784db%26static_fare_key%3DTY%257CP0%257CH1%257CL1_1_15%257CCH1%257CR0%257CTBC1%26itinerary_key%3Do4Xt7su0wgqm74GBHlYNrQ%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D27",
+          "flightNumber": "PC2024",
+          "departureDate": "2026-12-08",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FIST0812AYT1%3Ft%3DPC17967720001796776200000070SAWAYT_45ab18aec1cd46f6435a1c6cae3a785c_2128%26search_date%3D01122026%26expected_price_uuid%3D01a23000-29cf-8030-2280-fa296994651a%26static_fare_key%3DTY%257CP0%257CH0%257CL1_1_15%257CCH0%257CR0%257CTBC1%26itinerary_key%3DHg2Eh1oBn4hubLuJ_rtWog%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D26",
           "isRealApi": true
         }
       ],
@@ -3502,29 +3502,29 @@
       "flightTiers": [
         {
           "priceUsd": 30,
-          "airlineCode": "VF",
-          "airlineName": "AJet",
-          "flightNumber": "VF3333",
-          "departureDate": "2027-01-06",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FTZX0601IST1%3Ft%3DVF17992194001799226600000120TZXSAW_8745484e81a366b077beadc172faea0e_2458%26search_date%3D24112026%26expected_price_uuid%3D01a20ae3-7117-8030-25e6-0efda976e4ba%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH1%257CR0%257CTBC0%26itinerary_key%3DCi5YqFzfPPidJKsKiylDwg%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D30",
+          "airlineCode": "TK",
+          "airlineName": "Turkish Airlines",
+          "flightNumber": "TK3333",
+          "departureDate": "2026-12-26",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FTZX2612IST1%3Ft%3DVF17982567001798263900000120TZXSAW_586bd338454de67a77adce29fa12d969_2464%26search_date%3D28112026%26expected_price_uuid%3D01a22207-39d7-8030-6f16-3499a1c874b8%26static_fare_key%3DTY%257CP1%257CH0%257CL1_1_15%257CCH1%257CR0%257CTBC1%26itinerary_key%3D9_vTydaJwh6ybkDHIstqWg%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D30",
           "isRealApi": true
         },
         {
           "priceUsd": 30,
-          "airlineCode": "PC",
-          "airlineName": "Pegasus Airlines",
-          "flightNumber": "PC2827",
-          "departureDate": "2026-12-15",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FTZX1512IST1%3Ft%3DPC17973702001797377100000115TZXSAW_d9311ad86ba1b20bdbac458a63aab837_2458%26search_date%3D23112026%26expected_price_uuid%3D01a209c3-a23e-8031-6e10-966bd398c469%26static_fare_key%3DTY%257CP0%257CH0%257CL1_1_15%257CCH1%257CR0%257CTBC1%26itinerary_key%3DxN20cIOulo8SMoVwUV74HA%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D30",
+          "airlineCode": "TK",
+          "airlineName": "Turkish Airlines",
+          "flightNumber": "TK3331",
+          "departureDate": "2026-12-16",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FTZX1612IST1%3Ft%3DVF17974617001797468900000120TZXSAW_b213cb313f8975b0a72468ad682165d9_2451%26search_date%3D28112026%26expected_price_uuid%3D01a2224a-5188-8030-6e14-cb7e1c4d98f2%26static_fare_key%3DTY%257CP1%257CH0%257CL1_1_15%257CCH1%257CR0%257CTBC1%26itinerary_key%3Dgar9vN2j-V361871FpXG_g%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D30",
           "isRealApi": true
         },
         {
           "priceUsd": 31,
-          "airlineCode": "PC",
-          "airlineName": "Pegasus Airlines",
-          "flightNumber": "PC2825",
-          "departureDate": "2026-12-06",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FTZX0612IST1%3Ft%3DPC17965335001796540400000115TZXSAW_aef6cb47cab1589b965b11baec35fba9_2520%26search_date%3D25112026%26expected_price_uuid%3D01a21274-5de3-8030-28a4-09a1c8e7961d%26static_fare_key%3DTY%257CP0%257CH0%257CL1_1_15%257CCH1%257CR0%257CTBC1%26itinerary_key%3Dpcd7Y3NM-MHNVYQNMVJGGg%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D31",
+          "airlineCode": "VF",
+          "airlineName": "AJet",
+          "flightNumber": "VF3331",
+          "departureDate": "2026-12-10",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FTZX1012IST1%3Ft%3DVF17969433001796950500000120TZXSAW_bd762b9e716793f72a04e23517ee778f_2519%26search_date%3D30112026%26expected_price_uuid%3D01a22de8-9c19-8030-aba4-09f0c7189737%26static_fare_key%3DTY%257CP1%257CH0%257CL1_1_15%257CCH1%257CR0%257CTBC1%26itinerary_key%3Dgar9vN2j-V361871FpXG_g%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D31",
           "isRealApi": true
         }
       ],
@@ -3600,30 +3600,30 @@
       "destIata": "TZX",
       "flightTiers": [
         {
-          "priceUsd": 28,
+          "priceUsd": 30,
+          "airlineCode": "PC",
+          "airlineName": "Pegasus Airlines",
+          "flightNumber": "PC4940",
+          "departureDate": "2026-12-04",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FIST0412TZX1%3Ft%3DPC17963811001796387100000100SAWTZX_00e5854ab585a5b1642743f2e8751fa8_2467%26search_date%3D30112026%26expected_price_uuid%3D01a22cb6-34e6-8031-2265-467d9e4d71e0%26static_fare_key%3DTY%257CP0%257CH1%257CL1_1_15%257CCH1%257CR0%257CTBC1%26itinerary_key%3D32uHQuGEXqxJYZsD4Z3VbA%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D30",
+          "isRealApi": true
+        },
+        {
+          "priceUsd": 31,
           "airlineCode": "PC",
           "airlineName": "Pegasus Airlines",
           "flightNumber": "PC2810",
-          "departureDate": "2026-12-01",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FIST0112TZX1%3Ft%3DPC17961048001796110500000095SAWTZX_f7792d93227594de7a5a4f8b2acc8006_2262%26search_date%3D27112026%26expected_price_uuid%3D01a21d8a-2b15-8031-64f0-b3bf821602b8%26static_fare_key%3DTY%257CP0%257CH1%257CL1_1_15%257CCH1%257CR0%257CTBC1%26itinerary_key%3DrIiv__tk8sdNOfc4cenw7Q%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D28",
+          "departureDate": "2026-12-03",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FIST0312TZX1%3Ft%3DPC17962788001796284500000095SAWTZX_98dbec1a31be0aae17aec00f5da789e0_2541%26search_date%3D29112026%26expected_price_uuid%3D01a226c4-150e-8031-65b7-7bc304f6c1d5%26static_fare_key%3DTY%257CP0%257CH1%257CL1_1_15%257CCH1%257CR0%257CTBC1%26itinerary_key%3Dx2XyYzRBaNqkIFnPUEu_NQ%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D31",
           "isRealApi": true
         },
         {
-          "priceUsd": 30,
-          "airlineCode": "VF",
-          "airlineName": "AJet",
-          "flightNumber": "VF3328",
-          "departureDate": "2026-12-28",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FIST2812TZX1%3Ft%3DVF17984643001798470600000105SAWTZX_e66013fc597db8f1fe84a36f5185654a_2462%26search_date%3D26112026%26expected_price_uuid%3D01a2192b-4552-8030-a0fd-88aa194f411a%26static_fare_key%3DTY%257CP1%257CH0%257CL1_1_15%257CCH1%257CR0%257CTBC1%26itinerary_key%3DMgO3pOypFmqD0rv7G26hwQ%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D30",
-          "isRealApi": true
-        },
-        {
-          "priceUsd": 32,
-          "airlineCode": "VF",
-          "airlineName": "AJet",
-          "flightNumber": "VF3328",
-          "departureDate": "2026-12-09",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FIST0912TZX1%3Ft%3DVF17968260001796832300000105SAWTZX_87f4d2ba5877326aeb174217caab3128_2608%26search_date%3D27112026%26expected_price_uuid%3D01a21e7c-f87f-8030-ec57-ec3d96989006%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH1%257CR0%257CTBC0%26itinerary_key%3DiFZFUzcPdU9hTVPtelneIw%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D32",
+          "priceUsd": 31,
+          "airlineCode": "PC",
+          "airlineName": "Pegasus Airlines",
+          "flightNumber": "PC2822",
+          "departureDate": "2026-12-08",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FIST0812TZX1%3Ft%3DPC17967540001796759700000095SAWTZX_1d9c9419755b812ce4d87b74ef0e8ba6_2561%26search_date%3D29112026%26expected_price_uuid%3D01a22862-2179-8031-2951-b77a10adf7e1%26static_fare_key%3DTY%257CP0%257CH1%257CL1_1_15%257CCH1%257CR0%257CTBC1%26itinerary_key%3DVAFRdmSUHUYFRycrGOtH-A%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D31",
           "isRealApi": true
         }
       ],
@@ -3631,16 +3631,16 @@
         "partner": "kiwitaxi",
         "name": "Private Airport Transfer (TZX ➔ Trabzon)",
         "title": "Private Airport Transfer (TZX ➔ Trabzon)",
-        "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
-        "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
+        "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
+        "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
         "score": 0.833
       },
       "transferOffer": {
         "partner": "kiwitaxi",
         "name": "Private Airport Transfer (TZX ➔ Trabzon)",
         "title": "Private Airport Transfer (TZX ➔ Trabzon)",
-        "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
-        "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
+        "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
+        "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
         "score": 0.833
       },
       "car": {
@@ -3700,29 +3700,29 @@
       "flightTiers": [
         {
           "priceUsd": 26,
-          "airlineCode": "VF",
-          "airlineName": "AJet",
-          "flightNumber": "VF3073",
-          "departureDate": "2027-01-17",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FADB1701IST1%3Ft%3DVF18001590001800163800000080ADBSAW_61801f1abcf94d7672d465fa85ec6f99_2157%26search_date%3D28112026%26expected_price_uuid%3D01a22030-9e7f-8031-6217-9aa744ba0725%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH1%257CR0%257CTBC0%26itinerary_key%3DZvTyUAr4WYU7UWjhM-n3FQ%26origin_airports%3D0%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D26",
+          "airlineCode": "PC",
+          "airlineName": "Pegasus Airlines",
+          "flightNumber": "PC2183",
+          "departureDate": "2027-01-18",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FADB1801IST1%3Ft%3DPC18002592001800263400000070ADBSAW_68b2e97fee221e83156e4169daab7e5d_2152%26search_date%3D30112026%26expected_price_uuid%3D01a22d0a-cec9-8030-602a-12259d090cb4%26static_fare_key%3DTY%257CP0%257CH1%257CL1_1_15%257CCH1%257CR0%257CTBC1%26itinerary_key%3DuhICC29CJ5oS7Z0Gu9cShA%26origin_airports%3D0%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D26",
           "isRealApi": true
         },
         {
           "priceUsd": 27,
-          "airlineCode": "VF",
-          "airlineName": "AJet",
-          "flightNumber": "VF3065",
+          "airlineCode": "PC",
+          "airlineName": "Pegasus Airlines",
+          "flightNumber": "PC2185",
           "departureDate": "2027-01-09",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FADB0901IST1%3Ft%3DVF17994924001799497200000080ADBSAW_f421cf9617ceb023895878594320caac_2203%26search_date%3D27112026%26expected_price_uuid%3D01a21cb4-fef5-8030-e744-e4f3f180916e%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH1%257CR0%257CTBC0%26itinerary_key%3Dl6FGXaxkGM1xZhSFwjoESg%26origin_airports%3D0%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D27",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FADB0901IST1%3Ft%3DPC17994843001799488500000070ADBSAW_4f79b2a81bed1f3ae2fc956d4b77fd23_2196%26search_date%3D28112026%26expected_price_uuid%3D01a22359-c325-8040-a3d8-5fb80e1619ca%26static_fare_key%3DTY%257CP0%257CH1%257CL1_1_15%257CCH1%257CR0%257CTBC1%26itinerary_key%3D00odeCjoiG9_5MVGlORGqg%26origin_airports%3D0%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D27",
           "isRealApi": true
         },
         {
           "priceUsd": 27,
-          "airlineCode": "VF",
-          "airlineName": "AJet",
-          "flightNumber": "VF3067",
-          "departureDate": "2026-12-27",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FADB2712IST1%3Ft%3DVF17983821001798386900000080ADBSAW_bdc27f161ddceac70c71c9cbaf6c36d1_2228%26search_date%3D27112026%26expected_price_uuid%3D01a21c5f-269d-8030-6105-d8f5136c896a%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH1%257CR0%257CTBC0%26itinerary_key%3DpszGOW8PNh5Yww88SvxyMg%26origin_airports%3D0%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D27",
+          "airlineCode": "PC",
+          "airlineName": "Pegasus Airlines",
+          "flightNumber": "PC2181",
+          "departureDate": "2027-02-15",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FADB1502IST1%3Ft%3DPC18026901001802694300000070ADBSAW_bc00467d50868aff9dde4c6ba4ddcaec_2229%26search_date%3D30112026%26expected_price_uuid%3D01a22dbc-9dec-8030-29a5-6dffad87932e%26static_fare_key%3DTY%257CP0%257CH0%257CL1_1_15%257CCH1%257CR0%257CTBC1%26itinerary_key%3DF2DCC0ZQx32bMpTclv7_1g%26origin_airports%3D0%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D27",
           "isRealApi": true
         }
       ],
@@ -3799,11 +3799,20 @@
       "flightTiers": [
         {
           "priceUsd": 27,
-          "airlineCode": "VF",
-          "airlineName": "AJet",
-          "flightNumber": "VF3009",
-          "departureDate": "2026-12-26",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FESB2612IST1%3Ft%3DVF17982438001798248300000075ESBSAW_f46ee9fc550ed7b8171b2e4f620e8e68_2229%26search_date%3D25112026%26expected_price_uuid%3D01a21243-a5c2-8031-2c5d-d327c870fd73%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH1%257CR0%257CTBC0%26itinerary_key%3DQJyFOBwNaWNImSel6Q5vsA%26origin_airports%3D0%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D27",
+          "airlineCode": "PC",
+          "airlineName": "Pegasus Airlines",
+          "flightNumber": "PC2661",
+          "departureDate": "2027-01-09",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FESB0901IST1%3Ft%3DPC17994840001799488200000070ESBSAW_6637124fbeca3a46cb48da547df0d11c_2212%26search_date%3D30112026%26expected_price_uuid%3D01a22cd8-38b1-8030-a22f-bc9c2d002e6f%26static_fare_key%3DTY%257CP0%257CH0%257CL1_1_15%257CCH1%257CR0%257CTBC1%26itinerary_key%3DCsSwXM2cB0hKAR3M5pVxNw%26origin_airports%3D0%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D27",
+          "isRealApi": true
+        },
+        {
+          "priceUsd": 27,
+          "airlineCode": "PC",
+          "airlineName": "Pegasus Airlines",
+          "flightNumber": "PC2665",
+          "departureDate": "2026-12-20",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FESB2012IST1%3Ft%3DPC17977620001797766200000070ESBSAW_95867ac98fc75fb87c352ccfcdd8db63_2196%26search_date%3D28112026%26expected_price_uuid%3D01a222dc-0bc8-8040-a35f-2889ab88a04a%26static_fare_key%3DTY%257CP0%257CH1%257CL1_1_15%257CCH1%257CR0%257CTBC1%26itinerary_key%3DpjX3FU1ZGaDEC9-4P80vdg%26origin_airports%3D0%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D27",
           "isRealApi": true
         },
         {
@@ -3811,17 +3820,8 @@
           "airlineCode": "VF",
           "airlineName": "AJet",
           "flightNumber": "VF3013",
-          "departureDate": "2026-12-23",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FESB2312IST1%3Ft%3DVF17980197001798024200000075ESBSAW_7507c7c534efc9a35cdb3f9721fb1871_2223%26search_date%3D27112026%26expected_price_uuid%3D01a21e36-6029-8030-ab20-026370dfdfd9%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH1%257CR0%257CTBC0%26itinerary_key%3DkMPZjYH_kpUGPkIdPr3LGw%26origin_airports%3D0%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D27",
-          "isRealApi": true
-        },
-        {
-          "priceUsd": 27,
-          "airlineCode": "PC",
-          "airlineName": "Pegasus Airlines",
-          "flightNumber": "PC2669",
-          "departureDate": "2027-03-25",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FESB2503IST1%3Ft%3DPC18059820001805986200000070ESBSAW_acefa7cb7ee85bdfe23725af79953130_2233%26search_date%3D26112026%26expected_price_uuid%3D01a216e5-4f76-8031-263b-5239493f91ec%26static_fare_key%3DTY%257CP0%257CH0%257CL1_1_15%257CCH1%257CR0%257CTBC1%26itinerary_key%3DccKWYScq2b-Iu7upwgk_oQ%26origin_airports%3D0%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D27",
+          "departureDate": "2027-02-06",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FESB0602IST1%3Ft%3DVF18019077001801912200000075ESBSAW_9413af1f74ca01ddf51001e04dabe979_2210%26search_date%3D28112026%26expected_price_uuid%3D01a22403-7803-8030-a992-c2b76f4094ac%26static_fare_key%3DTY%257CP1%257CH0%257CL1_1_15%257CCH1%257CR0%257CTBC1%26itinerary_key%3DkMPZjYH_kpUGPkIdPr3LGw%26origin_airports%3D0%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D27",
           "isRealApi": true
         }
       ],
@@ -4039,21 +4039,30 @@
       "destIata": "IST",
       "flightTiers": [
         {
-          "priceUsd": 89,
+          "priceUsd": 91,
           "airlineCode": "PC",
           "airlineName": "Pegasus Airlines",
-          "flightNumber": "PC695",
+          "flightNumber": "PC699",
           "departureDate": "2027-05-01",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FJED0105IST1%3Ft%3DPC18091392001809152700000225JEDSAW_4749da3e1c59957aae780a0a00b74518_7301%26search_date%3D23112026%26expected_price_uuid%3D01a20a86-8be0-8031-698f-5485b42c1d52%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DuySS7sryxpzlFsm9efHxoQ%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D89",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FJED0105IST1%3Ft%3DPC18091479001809161400000225JEDSAW_8e4817bcb3b071f2c3f2ccc371fe6b0c_7519%26search_date%3D30112026%26expected_price_uuid%3D01a22c45-7d09-8030-e22d-7e0af340420c%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DIZohehZ9uDbCDOBPPMS22w%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D91",
           "isRealApi": true
         },
         {
-          "priceUsd": 95,
-          "airlineCode": "VF",
-          "airlineName": "AJet",
-          "flightNumber": "VF190",
-          "departureDate": "2027-01-25",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FJED2501IST1%3Ft%3DVF18008484001800862500000235JEDSAW_7b1ab581ef65f103b549376c07fa0d54_7839%26search_date%3D27112026%26expected_price_uuid%3D01a21e0f-84ff-8030-27f4-f78976e6441e%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3Duzgec70U95r53a57SMcgsA%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D95",
+          "priceUsd": 97,
+          "airlineCode": "F3",
+          "airlineName": "flyadeal",
+          "flightNumber": "F3807",
+          "departureDate": "2027-01-21",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FJED2101IST1%3Ft%3DF318005484001800563700000255JEDIST_d19fa433cc67ec2d90a0369957177f78_7982%26search_date%3D30112026%26expected_price_uuid%3D01a22de3-a491-8030-6a94-c174cf607805%26static_fare_key%3DTY%257CP1%257CH1%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DwEsBHqCXbDODRrMpazX-lw%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D97",
+          "isRealApi": true
+        },
+        {
+          "priceUsd": 97,
+          "airlineCode": "F3",
+          "airlineName": "flyadeal",
+          "flightNumber": "F3807",
+          "departureDate": "2027-01-26",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FJED2601IST1%3Ft%3DF318009804001800995700000255JEDIST_42e610c4410649d95aaa2b4580c1f387_7986%26search_date%3D29112026%26expected_price_uuid%3D01a2295a-2abf-8031-21dc-1ac070992c91%26static_fare_key%3DTY%257CP1%257CH1%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DwEsBHqCXbDODRrMpazX-lw%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D97",
           "isRealApi": true
         }
       ],
@@ -4138,12 +4147,12 @@
           "isRealApi": true
         },
         {
-          "priceUsd": 148,
-          "airlineCode": "PC",
-          "airlineName": "Pegasus Airlines",
-          "flightNumber": "PC699",
+          "priceUsd": 142,
+          "airlineCode": "VF",
+          "airlineName": "AJet",
+          "flightNumber": "VF190",
           "departureDate": "2026-12-09",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FJED0912TZX1%3Ft%3DPC17967942001796889300001585JEDSAWTZX_950105b59297c08e52886f1842459477_12085%26search_date%3D24112026%26expected_price_uuid%3D01a20bd4-1fd6-8030-af4b-91599b8f10a8%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DwQsVoWkh_vrCdt7ipzcC0g%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D148",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FJED0912TZX1%3Ft%3DVF17967876001796816700000485JEDSAWTZX_4c1f656b630dbb145ece742a3b5e6575_11731%26search_date%3D30112026%26expected_price_uuid%3D01a22cb3-63b1-8040-6729-c2d87c7adafd%26static_fare_key%3DTY%257CP0%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DXQfjfUYeqhOr2T3Lm97L-g%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D142",
           "isRealApi": true
         },
         {
@@ -4160,16 +4169,16 @@
         "partner": "kiwitaxi",
         "name": "Private Airport Transfer (TZX ➔ Trabzon)",
         "title": "Private Airport Transfer (TZX ➔ Trabzon)",
-        "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
-        "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
+        "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
+        "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
         "score": 0.833
       },
       "transferOffer": {
         "partner": "kiwitaxi",
         "name": "Private Airport Transfer (TZX ➔ Trabzon)",
         "title": "Private Airport Transfer (TZX ➔ Trabzon)",
-        "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
-        "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fturkey",
+        "url": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
+        "bookingUrl": "https://tp.media/r?campaign_id=1&marker=798779&p=647&trs=597953&u=https%3A%2F%2Fkiwitaxi.com%2Fen%2Fturkey",
         "score": 0.833
       },
       "car": {
@@ -4228,21 +4237,21 @@
       "destIata": "IST",
       "flightTiers": [
         {
+          "priceUsd": 108,
+          "airlineCode": "PC",
+          "airlineName": "Pegasus Airlines",
+          "flightNumber": "PC5173",
+          "departureDate": "2026-12-26",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FSHJ2612IST1%3Ft%3DPC17982531001798358400001815SHJAYTSAW_be3f0f94108460384437a372b9155e36_8883%26search_date%3D29112026%26expected_price_uuid%3D01a22864-c8bc-8030-6315-a05f1c34ac41%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3D1FCZzBWhNcKddjdduP8qQg%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D108",
+          "isRealApi": true
+        },
+        {
           "priceUsd": 109,
           "airlineCode": "PC",
           "airlineName": "Pegasus Airlines",
           "flightNumber": "PC5173",
           "departureDate": "2026-12-30",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FSHJ3012IST1%3Ft%3DPC17985987001798698900001730SHJAYTSAW_5bc4de0ae5d7c7ad797ca6bc27b0fee9_8954%26search_date%3D28112026%26expected_price_uuid%3D01a22071-89f8-8030-e1b1-690b0e2d1ac7%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DWWYiONvPoo8n4Ri3oA1UNQ%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D109",
-          "isRealApi": true
-        },
-        {
-          "priceUsd": 112,
-          "airlineCode": "PC",
-          "airlineName": "Pegasus Airlines",
-          "flightNumber": "PC5173",
-          "departureDate": "2026-12-26",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FSHJ2612IST1%3Ft%3DPC17982531001798288200000645SHJAYTSAW_e84c5cebccfbc4f286626fb24ff9bdb8_9192%26search_date%3D27112026%26expected_price_uuid%3D01a21cb0-11cd-8030-21f4-84b50c9fd955%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DpibMsXI-xRFMSO7Ks0lrpA%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D112",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FSHJ3012IST1%3Ft%3DPC17985987001798698900001730SHJAYTSAW_5bc4de0ae5d7c7ad797ca6bc27b0fee9_8954%26search_date%3D30112026%26expected_price_uuid%3D01a22cd0-1f5f-8030-6ee8-f357c0e739ba%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DWWYiONvPoo8n4Ri3oA1UNQ%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D109",
           "isRealApi": true
         },
         {
@@ -4327,30 +4336,30 @@
       "destIata": "DXB",
       "flightTiers": [
         {
-          "priceUsd": 108,
-          "airlineCode": "VF",
-          "airlineName": "AJet",
-          "flightNumber": "VF143",
-          "departureDate": "2027-02-10",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FIST1002DXB1%3Ft%3DVF18022959001802315700000270SAWDXB_f13571e32a825be62796faad67e273bb_8865%26search_date%3D26112026%26expected_price_uuid%3D01a2195d-97f3-8031-6587-c2e90f11939b%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DTXdHvuFV1ucQak-ww2TnCw%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D108",
-          "isRealApi": true
-        },
-        {
           "priceUsd": 114,
-          "airlineCode": "VF",
-          "airlineName": "AJet",
-          "flightNumber": "VF143",
-          "departureDate": "2027-02-21",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FIST2102DXB1%3Ft%3DVF18032463001803266100000270SAWDXB_a20e077472dbbd9d085544e709b2c365_9399%26search_date%3D27112026%26expected_price_uuid%3D01a21d82-e24b-8030-ac41-3128491d2552%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DTXdHvuFV1ucQak-ww2TnCw%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D114",
+          "airlineCode": "PC",
+          "airlineName": "Pegasus Airlines",
+          "flightNumber": "PC746",
+          "departureDate": "2027-07-01",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FIST0107SHJ1%3Ft%3DPC18144786001814499900000295SAWSHJ_fe14ca804d7520d648975ccd0a02b6b0_9352%26search_date%3D28112026%26expected_price_uuid%3D01a22276-a3ea-8030-2921-2fa7d1ffa1c6%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DXFroNAIoabvnDaM73dVvwQ%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D114",
           "isRealApi": true
         },
         {
-          "priceUsd": 115,
-          "airlineCode": "VF",
-          "airlineName": "AJet",
-          "flightNumber": "VF143",
-          "departureDate": "2027-02-25",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FIST2502DXB1%3Ft%3DVF18035919001803611700000270SAWDXB_129a8b717586362f428b0abfc8588bc7_9469%26search_date%3D27112026%26expected_price_uuid%3D01a21eb3-237b-8030-6320-a58c27abc39f%26static_fare_key%3DTY%257CP0%257CH0%257CL0%257CCH1%257CR0%257CTBC0%26itinerary_key%3DTXdHvuFV1ucQak-ww2TnCw%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D115",
+          "priceUsd": 120,
+          "airlineCode": "PC",
+          "airlineName": "Pegasus Airlines",
+          "flightNumber": "PC746",
+          "departureDate": "2026-12-13",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FIST1312SHJ1%3Ft%3DPC17972028001797221700000255SAWSHJ_66f94c0550afb50aad96382a69a188a2_9885%26search_date%3D30112026%26expected_price_uuid%3D01a22e26-0277-8030-e22c-024bc1378fc2%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DuZ27aex8nT0Fow1qdfwpvQ%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D120",
+          "isRealApi": true
+        },
+        {
+          "priceUsd": 122,
+          "airlineCode": "PC",
+          "airlineName": "Pegasus Airlines",
+          "flightNumber": "PC746",
+          "departureDate": "2027-07-21",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FIST2107SHJ1%3Ft%3DPC18162066001816227900000295SAWSHJ_0cf9c949012bb70197827ec7ea6c86ab_10079%26search_date%3D26112026%26expected_price_uuid%3D01a215be-3dad-8030-a63b-82c0a04cfedc%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DXFroNAIoabvnDaM73dVvwQ%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D122",
           "isRealApi": true
         }
       ],
@@ -4431,16 +4440,7 @@
           "airlineName": "Pegasus Airlines",
           "flightNumber": "PC5173",
           "departureDate": "2026-12-30",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FSHJ3012AYT1%3Ft%3DPC17985987001798611900000280SHJAYT_e150858df14aec8d6945ff4c652cddb6_6241%26search_date%3D27112026%26expected_price_uuid%3D01a21de6-a092-8031-27c8-f11028aacbed%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DrCDlpzhydcDID_7Wr5V1hQ%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D76",
-          "isRealApi": true
-        },
-        {
-          "priceUsd": 77,
-          "airlineCode": "PC",
-          "airlineName": "Pegasus Airlines",
-          "flightNumber": "PC5173",
-          "departureDate": "2027-01-20",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FSHJ2001AYT1%3Ft%3DPC18004131001800426300000280SHJAYT_45109c0f6ed39e7f231707d5670db5f8_6306%26search_date%3D27112026%26expected_price_uuid%3D01a21c9c-3509-8030-6fb2-b8d5a9417dc1%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DrCDlpzhydcDID_7Wr5V1hQ%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D77",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FSHJ3012AYT1%3Ft%3DPC17985987001798611900000280SHJAYT_e150858df14aec8d6945ff4c652cddb6_6241%26search_date%3D01122026%26expected_price_uuid%3D01a22feb-348e-8030-e280-0d5d160c591e%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DrCDlpzhydcDID_7Wr5V1hQ%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D76",
           "isRealApi": true
         },
         {
@@ -4449,7 +4449,16 @@
           "airlineName": "Pegasus Airlines",
           "flightNumber": "PC5173",
           "departureDate": "2026-12-26",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FSHJ2612AYT1%3Ft%3DPC17982531001798266300000280SHJAYT_2f85cace177b584c099c003aeb202616_6430%26search_date%3D28112026%26expected_price_uuid%3D01a22050-c6e4-8030-2ce2-dd6c5cdd4a1a%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DrCDlpzhydcDID_7Wr5V1hQ%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D78",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FSHJ2612AYT1%3Ft%3DPC17982531001798266300000280SHJAYT_2f85cace177b584c099c003aeb202616_6430%26search_date%3D30112026%26expected_price_uuid%3D01a22c2b-d766-8030-a114-784ef014a0d8%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DrCDlpzhydcDID_7Wr5V1hQ%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D78",
+          "isRealApi": true
+        },
+        {
+          "priceUsd": 102,
+          "airlineCode": "XQ",
+          "airlineName": "SunExpress",
+          "flightNumber": "XQ209",
+          "departureDate": "2026-12-05",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FDXB0512AYT1%3Ft%3DXQ17964426001796456700000295DXBAYT_b7734a27ba359d6e3588d168f713244f_8372%26search_date%3D01122026%26expected_price_uuid%3D01a22fe0-8605-8030-a2f5-5ccb11dd14a2%26static_fare_key%3DTY%257CP1%257CH1%257CL1_1_20%257CCH0%257CR0%257CTBC1%26itinerary_key%3DHcSanXnvlLTM2nQ2Skkl1A%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D102",
           "isRealApi": true
         }
       ],
@@ -4525,21 +4534,12 @@
       "destIata": "IST",
       "flightTiers": [
         {
-          "priceUsd": 134,
-          "airlineCode": "PC",
-          "airlineName": "Pegasus Airlines",
-          "flightNumber": "PC615",
-          "departureDate": "2027-01-28",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FDOH2801IST1%3Ft%3DPC18011034001801119900000275DOHSAW_4f8aae6d6a4978528ac6215dcddb98cf_11081%26search_date%3D25112026%26expected_price_uuid%3D01a213cc-5aba-8031-689d-433834d2b8b2%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3D2XTzlsseUMNnWBTE8aPSpw%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D134",
-          "isRealApi": true
-        },
-        {
-          "priceUsd": 136,
+          "priceUsd": 133,
           "airlineCode": "PC",
           "airlineName": "Pegasus Airlines",
           "flightNumber": "PC615",
           "departureDate": "2027-01-20",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FDOH2001IST1%3Ft%3DPC18004107001800427200000275DOHSAW_7993416681b4f2697cccf0cf30ac1efe_11233%26search_date%3D25112026%26expected_price_uuid%3D01a2146b-f375-8030-2d34-02902b180272%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DyMFH3HH_BqJAdb8p3tdnqg%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D136",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FDOH2001IST1%3Ft%3DPC18004107001800427200000275DOHSAW_7993416681b4f2697cccf0cf30ac1efe_10926%26search_date%3D28112026%26expected_price_uuid%3D01a220b6-7088-8030-67bf-2f0a7daad283%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DyMFH3HH_BqJAdb8p3tdnqg%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D133",
           "isRealApi": true
         },
         {
@@ -4549,6 +4549,15 @@
           "flightNumber": "PC615",
           "departureDate": "2027-01-18",
           "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FDOH1801IST1%3Ft%3DPC18002379001800254400000275DOHSAW_e086fe125a7f29692b92760308debba6_11411%26search_date%3D25112026%26expected_price_uuid%3D01a2146c-e647-8031-2056-7b2d0ec0c872%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DyMFH3HH_BqJAdb8p3tdnqg%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D138",
+          "isRealApi": true
+        },
+        {
+          "priceUsd": 140,
+          "airlineCode": "PC",
+          "airlineName": "Pegasus Airlines",
+          "flightNumber": "PC605",
+          "departureDate": "2027-08-30",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FDOH3008IST1%3Ft%3DPC18195984001819614000000260DOHSAW_c5a31a622c7dcd59c1d065d8863065ae_11524%26search_date%3D26112026%26expected_price_uuid%3D01a219ba-dcf7-8030-6557-51106298fcf6%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DuhQmz22SQI12BJiXHrxjlw%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D140",
           "isRealApi": true
         }
       ],
@@ -4628,6 +4637,15 @@
           "airlineCode": "PC",
           "airlineName": "Pegasus Airlines",
           "flightNumber": "PC861",
+          "departureDate": "2027-09-23",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FKWI2309IST1%3Ft%3DPC18216741001821687300000220KWISAW_00b96bf083d368610a26ba68dc979883_5758%26search_date%3D30112026%26expected_price_uuid%3D01a22dec-d3a2-8030-6794-6aab8213f87a%26static_fare_key%3DTY%257CP0%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DmG3ovVgUvDZWBpTHTxpl8Q%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D70",
+          "isRealApi": true
+        },
+        {
+          "priceUsd": 70,
+          "airlineCode": "PC",
+          "airlineName": "Pegasus Airlines",
+          "flightNumber": "PC861",
           "departureDate": "2027-09-17",
           "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FKWI1709IST1%3Ft%3DPC18211575001821170700000220KWISAW_c5c9b464ca08521b4055567ab109b25b_5775%26search_date%3D26112026%26expected_price_uuid%3D01a218ca-f8ce-8031-6b32-00d9741ba828%26static_fare_key%3DTY%257CP0%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3D-1tlJt1_khoeQ345PzJ4dg%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D70",
           "isRealApi": true
@@ -4639,15 +4657,6 @@
           "flightNumber": "PC859",
           "departureDate": "2026-12-15",
           "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FKWI1512IST1%3Ft%3DPC17973009001797314700000230KWISAW_4098bca7d2e791cea63f9c992ad091f5_6285%26search_date%3D24112026%26expected_price_uuid%3D01a20f56-441e-8030-aa62-991d0fe8be61%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DbP9SPtWiRzpnrXf6vjrkHg%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D77",
-          "isRealApi": true
-        },
-        {
-          "priceUsd": 77,
-          "airlineCode": "PC",
-          "airlineName": "Pegasus Airlines",
-          "flightNumber": "PC859",
-          "departureDate": "2026-12-16",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FKWI1612IST1%3Ft%3DPC17973873001797401100000230KWISAW_efba355b2c4378182e417fc73cf5745b_6288%26search_date%3D24112026%26expected_price_uuid%3D01a20fb3-b2bc-8031-2c68-b10da5a94ef5%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DbP9SPtWiRzpnrXf6vjrkHg%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D77",
           "isRealApi": true
         }
       ],
@@ -4723,30 +4732,30 @@
       "destIata": "IST",
       "flightTiers": [
         {
-          "priceUsd": 75,
+          "priceUsd": 85,
+          "airlineCode": "VF",
+          "airlineName": "AJet",
+          "flightNumber": "VF248",
+          "departureDate": "2026-12-17",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FCAI1712IST1%3Ft%3DVF17974833001797495900000150CAISAW_d90c44ee3732aeb4850751550a1290af_7001%26search_date%3D30112026%26expected_price_uuid%3D01a22e30-7568-8031-615d-5bc49083c47c%26static_fare_key%3DTY%257CP1%257CH0%257CL1_1_30%257CCH0%257CR0%257CTBC1%26itinerary_key%3D_iNt3w-XWBF3x0Vdrake0A%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D85",
+          "isRealApi": true
+        },
+        {
+          "priceUsd": 85,
           "airlineCode": "VF",
           "airlineName": "AJet",
           "flightNumber": "VF248",
           "departureDate": "2026-12-15",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FCAI1512IST1%3Ft%3DVF17973105001797323100000150CAISAW_efcf581cea6ed0da45c61bb43031b2fc_6215%26search_date%3D27112026%26expected_price_uuid%3D01a21c88-75b6-8031-2b4a-4e8de268b053%26static_fare_key%3DTY%257CP0%257CH0%257CL1_1_30%257CCH0%257CR0%257CTBC1%26itinerary_key%3D_iNt3w-XWBF3x0Vdrake0A%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D75",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FCAI1512IST1%3Ft%3DVF17973105001797323100000150CAISAW_efcf581cea6ed0da45c61bb43031b2fc_7002%26search_date%3D30112026%26expected_price_uuid%3D01a22e82-3617-8030-2ded-e7c778c839d6%26static_fare_key%3DTY%257CP1%257CH0%257CL1_1_30%257CCH0%257CR0%257CTBC1%26itinerary_key%3D_iNt3w-XWBF3x0Vdrake0A%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D85",
           "isRealApi": true
         },
         {
-          "priceUsd": 77,
+          "priceUsd": 85,
           "airlineCode": "VF",
           "airlineName": "AJet",
           "flightNumber": "VF392",
-          "departureDate": "2026-12-17",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FCAI1712IST1%3Ft%3DVF17975163001797528900000150CAISAW_dcb1669090c539958e7fb31e4273bd60_6362%26search_date%3D27112026%26expected_price_uuid%3D01a21ef5-098a-8030-2636-0e81fdf25da3%26static_fare_key%3DTY%257CP1%257CH0%257CL1_1_30%257CCH1%257CR0%257CTBC1%26itinerary_key%3DEpzq7RSONpar3ej70boIPA%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D77",
-          "isRealApi": true
-        },
-        {
-          "priceUsd": 88,
-          "airlineCode": "VF",
-          "airlineName": "AJet",
-          "flightNumber": "VF248",
-          "departureDate": "2026-12-06",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FCAI0612IST1%3Ft%3DVF17965329001796545500000150CAISAW_dd898df69a8f6b6a04bc01d354ad58db_7210%26search_date%3D27112026%26expected_price_uuid%3D01a21eed-3787-8030-a1cb-a58a1973da1f%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3D_iNt3w-XWBF3x0Vdrake0A%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D88",
+          "departureDate": "2026-12-24",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FCAI2412IST1%3Ft%3DVF17981211001798133700000150CAISAW_433f0708793091b39af3ea8cefe118e7_7002%26search_date%3D30112026%26expected_price_uuid%3D01a22e8c-950c-8030-6d5e-6bae4ba11781%26static_fare_key%3DTY%257CP1%257CH0%257CL1_1_30%257CCH0%257CR0%257CTBC1%26itinerary_key%3DEpzq7RSONpar3ej70boIPA%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D85",
           "isRealApi": true
         }
       ],
@@ -4826,17 +4835,17 @@
           "airlineCode": "VF",
           "airlineName": "AJet",
           "flightNumber": "VF540",
-          "departureDate": "2026-12-05",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FAMM0512IST1%3Ft%3DVF17964426001796461800000320AMMESBSAW_6d42cce078c8aa4ccb451630050e253a_9389%26search_date%3D27112026%26expected_price_uuid%3D01a21c1f-5b85-8030-22ff-3ca700fd8956%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3Dox5mwOfzB91dQs-bbtqxbw%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D114",
+          "departureDate": "2026-12-26",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FAMM2612IST1%3Ft%3DVF17982570001798283400000440AMMESBSAW_8aa1c54358d0752de6a6bd08e747980c_9358%26search_date%3D26112026%26expected_price_uuid%3D01a21a0b-ce28-8031-2943-ba6f30624311%26static_fare_key%3DTY%257CP0%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DA9x6ivpJEV8A2BYZLjhR0Q%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D114",
           "isRealApi": true
         },
         {
-          "priceUsd": 114,
+          "priceUsd": 117,
           "airlineCode": "VF",
           "airlineName": "AJet",
           "flightNumber": "VF540",
-          "departureDate": "2027-01-25",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FAMM2501IST1%3Ft%3DVF18008490001800867600000310AMMESBSAW_f401571c0094adec085c70bd0441dc58_9395%26search_date%3D24112026%26expected_price_uuid%3D01a20ea3-ce9f-8040-28d3-05c0a703b10d%26static_fare_key%3DTY%257CP0%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DgP3VLWKaY8IYPMT6lAws0Q%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D114",
+          "departureDate": "2026-12-31",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FAMM3112IST1%3Ft%3DVF17986890001798707600000310AMMESBSAW_f11b668d68cf87144e5fd43e4b374c8a_9650%26search_date%3D30112026%26expected_price_uuid%3D01a229eb-e070-8030-23e0-bd6c08e52d2a%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DgP3VLWKaY8IYPMT6lAws0Q%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D117",
           "isRealApi": true
         },
         {
@@ -4921,30 +4930,30 @@
       "destIata": "IST",
       "flightTiers": [
         {
-          "priceUsd": 82,
-          "airlineCode": "VF",
-          "airlineName": "AJet",
-          "flightNumber": "VF134",
-          "departureDate": "2027-01-15",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FBGW1501IST1%3Ft%3DVF17999847001799996100000190BGWSAW_d8a1ba33ea0c28e585d66004ee7c249d_6731%26search_date%3D27112026%26expected_price_uuid%3D01a21a89-56af-8040-acd5-6fd1e9534854%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DeARFMsVhKQtE1dajCcPUIQ%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D82",
-          "isRealApi": true
-        },
-        {
-          "priceUsd": 82,
+          "priceUsd": 86,
           "airlineCode": "VF",
           "airlineName": "AJet",
           "flightNumber": "VF132",
-          "departureDate": "2027-01-19",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FBGW1901IST1%3Ft%3DVF18003363001800347700000190BGWSAW_0215c900cf670fab8e17d61587bc38ac_6765%26search_date%3D26112026%26expected_price_uuid%3D01a218e5-c6a9-8030-61d4-7f97b26dd222%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DmR6pKsAN-jZPMKL7unug5g%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D82",
+          "departureDate": "2027-01-25",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FBGW2501IST1%3Ft%3DVF18008583001800869700000190BGWSAW_8fad3cc1c5d0f33084e03ec4380a6f41_7021%26search_date%3D29112026%26expected_price_uuid%3D01a2263d-c421-8031-61f7-5341c44fcd29%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DWK3cJarP2cMfXqdrekEKHg%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D86",
           "isRealApi": true
         },
         {
-          "priceUsd": 82,
-          "airlineCode": "TK",
-          "airlineName": "Turkish Airlines",
-          "flightNumber": "TK132",
-          "departureDate": "2027-02-05",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FBGW0502IST1%3Ft%3DVF18018087001801820100000190BGWSAW_2bf86dc347090e5280afe39701e60bd2_6765%26search_date%3D26112026%26expected_price_uuid%3D01a218e6-11c5-8031-65ee-2dce147a15cb%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DWK3cJarP2cMfXqdrekEKHg%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D82",
+          "priceUsd": 87,
+          "airlineCode": "VF",
+          "airlineName": "AJet",
+          "flightNumber": "VF132",
+          "departureDate": "2027-01-28",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FBGW2801IST1%3Ft%3DVF18011139001801125300000190BGWSAW_e9fa05b4ee7e3b35824aacb936a67f8c_7192%26search_date%3D30112026%26expected_price_uuid%3D01a22bea-04c6-8030-e52c-597c1c8e0709%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DmR6pKsAN-jZPMKL7unug5g%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D87",
+          "isRealApi": true
+        },
+        {
+          "priceUsd": 90,
+          "airlineCode": "VF",
+          "airlineName": "AJet",
+          "flightNumber": "VF132",
+          "departureDate": "2027-01-26",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FBGW2601IST1%3Ft%3DVF18009411001800952500000190BGWSAW_8ff5e32c97c2ca5d54c5020bf3a5c7fa_7389%26search_date%3D27112026%26expected_price_uuid%3D01a21f46-781a-8030-eb2f-93a4e4b9fab7%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DmR6pKsAN-jZPMKL7unug5g%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D90",
           "isRealApi": true
         }
       ],
@@ -5020,30 +5029,30 @@
       "destIata": "IST",
       "flightTiers": [
         {
-          "priceUsd": 60,
+          "priceUsd": 72,
           "airlineCode": "DP",
           "airlineName": "Pobeda",
           "flightNumber": "DP995",
-          "departureDate": "2026-12-01",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FMOW0112IST1%3Ft%3DDP17961084001796127300000315VKOIST_08833b39d2d4b73fc1cf54e555ae154d_4906%26search_date%3D28112026%26expected_price_uuid%3D01a22082-d817-8031-6426-6e7f913bcb37%26static_fare_key%3DTY%257CP0%257CH1%257CL0%257CCH1%257CR0%257CTBC0%26itinerary_key%3DkoeZvs5OW2AIKijvqz1lqQ%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D60",
+          "departureDate": "2026-12-02",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FMOW0212IST1%3Ft%3DDP17962089001796227800000315VKOIST_3c7b7decd5f3e51ba0cb657aace95e61_5945%26search_date%3D01122026%26expected_price_uuid%3D01a2303d-02e2-8030-28dc-2f4294d12da5%26static_fare_key%3DTY%257CP0%257CH1%257CL0%257CCH1%257CR0%257CTBC0%26itinerary_key%3DOMXZR0ylaTA4GMha0r2m-g%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D72",
           "isRealApi": true
         },
         {
-          "priceUsd": 71,
+          "priceUsd": 87,
           "airlineCode": "DP",
           "airlineName": "Pobeda",
-          "flightNumber": "DP995",
-          "departureDate": "2026-11-30",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FMOW3011IST1%3Ft%3DDP17960220001796040900000315VKOIST_d2de653b0c42be669b1276cb9b1a206f_5826%26search_date%3D28112026%26expected_price_uuid%3D01a22068-bf39-8030-63c2-702be15b3559%26static_fare_key%3DTY%257CP0%257CH1%257CL0%257CCH1%257CR0%257CTBC0%26itinerary_key%3DkoeZvs5OW2AIKijvqz1lqQ%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D71",
+          "flightNumber": "DP157",
+          "departureDate": "2026-12-03",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FMOW0312IST1%3Ft%3DDP17962962001796410800001910VKOKRRIST_1dad156ee749261220ad3f12fba634a2_7158%26search_date%3D01122026%26expected_price_uuid%3D01a2303b-0eaa-8030-e779-44305f69b387%26static_fare_key%3DTY%257CP0%257CH1%257CL0%257CCH1%257CR0%257CTBC0%26itinerary_key%3DaSS-nUs83Jjp40w9RuaAvw%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D87",
           "isRealApi": true
         },
         {
-          "priceUsd": 71,
-          "airlineCode": "DP",
-          "airlineName": "Pobeda",
-          "flightNumber": "DP995",
-          "departureDate": "2026-11-29",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FMOW2911IST1%3Ft%3DDP17959515001795970400000315VKOIST_14f94c868db985fbbb945a50f32d82a6_5847%26search_date%3D28112026%26expected_price_uuid%3D01a2207a-6175-8030-6afd-70051d59756c%26static_fare_key%3DTY%257CP0%257CH1%257CL0%257CCH1%257CR0%257CTBC0%26itinerary_key%3DOIEmyJ_yFlpGCw4kOoHzHw%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D71",
+          "priceUsd": 90,
+          "airlineCode": "N4",
+          "airlineName": "N4",
+          "flightNumber": "N459",
+          "departureDate": "2026-12-08",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FMOW0812IST1%3Ft%3DN417967597001796832900001220SVOKZNIST_970768defe0cb11c09bbd6198a9aca8a_7424%26search_date%3D01122026%26expected_price_uuid%3D01a2303c-d67d-8030-261c-470e441ed137%26static_fare_key%3DTY%257CP1%257CH1%257CL0%257CCH1%257CR0%257CTBC0%26itinerary_key%3DHgf108Gqc4NJlGScTNfo1w%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D90",
           "isRealApi": true
         }
       ],
@@ -5119,30 +5128,30 @@
       "destIata": "AYT",
       "flightTiers": [
         {
-          "priceUsd": 44,
+          "priceUsd": 61,
           "airlineCode": "DP",
           "airlineName": "Pobeda",
           "flightNumber": "DP839",
-          "departureDate": "2026-11-29",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FMOW2911AYT1%3Ft%3DDP17959392001795957800000310VKOAYT_3cc073ff6fc3602bb61e4f1348ea5bb1_3600%26search_date%3D28112026%26expected_price_uuid%3D01a22078-8b12-8030-280e-514f4cff1603%26static_fare_key%3DTY%257CP0%257CH1%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3Dg_GX2VSkEgnaCZweDxCWkw%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D44",
+          "departureDate": "2026-12-03",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FMOW0312AYT1%3Ft%3DDP17962812001796299800000310VKOAYT_aa527b9939ee20e373a7d4a10dee4eec_5030%26search_date%3D01122026%26expected_price_uuid%3D01a2303c-cade-8031-2b4f-ab69d43cc4f5%26static_fare_key%3DTY%257CP0%257CH1%257CL0%257CCH1%257CR0%257CTBC0%26itinerary_key%3DHB8jsrug2Ap1fjvdGFaxkQ%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D61",
           "isRealApi": true
         },
         {
-          "priceUsd": 44,
+          "priceUsd": 61,
           "airlineCode": "DP",
           "airlineName": "Pobeda",
           "flightNumber": "DP839",
-          "departureDate": "2026-11-30",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FMOW3011AYT1%3Ft%3DDP17960220001796040600000310VKOAYT_95f504b7af6032fbd975784c0179d73c_3600%26search_date%3D28112026%26expected_price_uuid%3D01a22082-111b-8031-63cb-6186648f467b%26static_fare_key%3DTY%257CP0%257CH1%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DHB8jsrug2Ap1fjvdGFaxkQ%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D44",
+          "departureDate": "2026-12-04",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FMOW0412AYT1%3Ft%3DDP17963676001796386200000310VKOAYT_dd3520734becd40785c84db922bc831c_5030%26search_date%3D01122026%26expected_price_uuid%3D01a2303b-af8e-8030-aaaf-85822bfa79da%26static_fare_key%3DTY%257CP0%257CH1%257CL0%257CCH1%257CR0%257CTBC0%26itinerary_key%3DHB8jsrug2Ap1fjvdGFaxkQ%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D61",
           "isRealApi": true
         },
         {
-          "priceUsd": 60,
+          "priceUsd": 61,
           "airlineCode": "DP",
           "airlineName": "Pobeda",
           "flightNumber": "DP839",
-          "departureDate": "2026-12-01",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FMOW0112AYT1%3Ft%3DDP17961084001796127000000310VKOAYT_2d53d305b4f04246da3aa29f81d8eedc_4950%26search_date%3D28112026%26expected_price_uuid%3D01a22079-e998-8030-afb6-bf19f11d3296%26static_fare_key%3DTY%257CP0%257CH1%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DHB8jsrug2Ap1fjvdGFaxkQ%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D60",
+          "departureDate": "2026-12-02",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FMOW0212AYT1%3Ft%3DDP17962164001796235000000310VKOAYT_670b57cab7df174615890551c1aa07c1_5039%26search_date%3D01122026%26expected_price_uuid%3D01a2303a-495e-8031-27e8-e1d04ec6e9d9%26static_fare_key%3DTY%257CP0%257CH1%257CL0%257CCH1%257CR0%257CTBC0%26itinerary_key%3DmNCwmlxXRN2qHC3_7VD5dw%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D61",
           "isRealApi": true
         }
       ],
@@ -5218,30 +5227,30 @@
       "destIata": "IST",
       "flightTiers": [
         {
-          "priceUsd": 80,
-          "airlineCode": "VF",
-          "airlineName": "AJet",
-          "flightNumber": "VF180",
-          "departureDate": "2027-01-14",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FGYD1401IST1%3Ft%3DVF17999058001799913900000195GYDSAW_a3b4802f50d3e4c0760b3a9ab38d499f_6613%26search_date%3D27112026%26expected_price_uuid%3D01a21c58-60eb-8030-6669-9f0b3c18cedf%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH1%257CR0%257CTBC0%26itinerary_key%3DrQysV1SFDQNB9Xxi54tvuw%26origin_airports%3D0%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D80",
-          "isRealApi": true
-        },
-        {
-          "priceUsd": 80,
+          "priceUsd": 88,
           "airlineCode": "VF",
           "airlineName": "AJet",
           "flightNumber": "VF182",
-          "departureDate": "2027-01-26",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FGYD2601IST1%3Ft%3DVF18009666001800974700000195GYDSAW_271eb403f03ec9aeccf71df8e3bab447_6610%26search_date%3D27112026%26expected_price_uuid%3D01a21c42-f0c2-8030-28c2-5c48b34d1963%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH1%257CR0%257CTBC0%26itinerary_key%3DgpkhV2v3j1UnTtUEt74J0Q%26origin_airports%3D0%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D80",
+          "departureDate": "2027-01-20",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FGYD2001IST1%3Ft%3DVF18004482001800456300000195GYDSAW_2c07c312f6d3ba63dd48bb69135434e7_7212%26search_date%3D30112026%26expected_price_uuid%3D01a22cda-be41-8031-28b7-bfe55615974e%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DgpkhV2v3j1UnTtUEt74J0Q%26origin_airports%3D0%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D88",
           "isRealApi": true
         },
         {
-          "priceUsd": 81,
-          "airlineCode": "VF",
-          "airlineName": "AJet",
-          "flightNumber": "VF182",
-          "departureDate": "2027-01-21",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FGYD2101IST1%3Ft%3DVF18005346001800542700000195GYDSAW_509941494f8dc01d18d5f9feebfbdc16_6636%26search_date%3D27112026%26expected_price_uuid%3D01a21dd1-17f3-8030-25b1-66906ed82830%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DgpkhV2v3j1UnTtUEt74J0Q%26origin_airports%3D0%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D81",
+          "priceUsd": 88,
+          "airlineCode": "W6",
+          "airlineName": "Wizz Air",
+          "flightNumber": "W62366",
+          "departureDate": "2027-02-15",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FGYD1502IST1%3Ft%3DW618027354001802769300000625GYDBUDIST_9bbee7b1007359c64774590e36a33005_7224%26search_date%3D30112026%26expected_price_uuid%3D01a22a2a-5e38-8030-6535-927bddd9059f%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DsYKwrd0Sl1qT3rUyNmwmew%26origin_airports%3D0%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D88",
+          "isRealApi": true
+        },
+        {
+          "priceUsd": 88,
+          "airlineCode": "PC",
+          "airlineName": "Pegasus Airlines",
+          "flightNumber": "PC855",
+          "departureDate": "2027-02-03",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FGYD0302IST1%3Ft%3DPC18016275001801635000000185GYDSAW_69317c4e7d14fa73fec632c2a2ed08d5_7218%26search_date%3D30112026%26expected_price_uuid%3D01a22d82-267c-8030-ec2b-9cd7462b3548%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DN8kY_A-2QjCt7NA0DQsXpA%26origin_airports%3D0%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D88",
           "isRealApi": true
         }
       ],
@@ -5317,30 +5326,30 @@
       "destIata": "IST",
       "flightTiers": [
         {
-          "priceUsd": 72,
+          "priceUsd": 76,
           "airlineCode": "VF",
           "airlineName": "AJet",
           "flightNumber": "VF228",
-          "departureDate": "2026-12-09",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FTBS0912IST1%3Ft%3DVF17967963001796802300000160TBSSAW_376e55a6ee2b825ab30b421b12273502_5890%26search_date%3D27112026%26expected_price_uuid%3D01a21e9b-4f38-8031-2d4d-008e4f9294f7%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DafRty9eSVKI1E-GlOWjosA%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D72",
+          "departureDate": "2027-01-25",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FTBS2501IST1%3Ft%3DVF18008571001800863100000160TBSSAW_d774a41b0d8a2c1c0c42940e4efa41a3_6218%26search_date%3D27112026%26expected_price_uuid%3D01a21e18-856d-8030-a96a-2fcd38fd0c6d%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DafRty9eSVKI1E-GlOWjosA%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D76",
           "isRealApi": true
         },
         {
-          "priceUsd": 72,
+          "priceUsd": 77,
           "airlineCode": "VF",
           "airlineName": "AJet",
           "flightNumber": "VF228",
-          "departureDate": "2026-12-10",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FTBS1012IST1%3Ft%3DVF17968827001796888700000160TBSSAW_078b09435efae7beb16aac921ebbfa3a_5890%26search_date%3D27112026%26expected_price_uuid%3D01a21e93-0932-8031-2531-f96c08756710%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DafRty9eSVKI1E-GlOWjosA%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D72",
+          "departureDate": "2027-03-04",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FTBS0403IST1%3Ft%3DVF18041403001804146300000160TBSSAW_870e798a1a2fa8abf64d411e849a51ef_6293%26search_date%3D26112026%26expected_price_uuid%3D01a21871-41f7-8030-636d-021e474ea6af%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DafRty9eSVKI1E-GlOWjosA%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D77",
           "isRealApi": true
         },
         {
-          "priceUsd": 73,
+          "priceUsd": 77,
           "airlineCode": "VF",
           "airlineName": "AJet",
           "flightNumber": "VF228",
-          "departureDate": "2026-12-17",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FTBS1712IST1%3Ft%3DVF17974875001797493500000160TBSSAW_9ee13075dcff9bfe416e7877f3e7e82a_5975%26search_date%3D27112026%26expected_price_uuid%3D01a21eb0-2801-8030-6c02-3271fe2407b3%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DafRty9eSVKI1E-GlOWjosA%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D73",
+          "departureDate": "2027-03-03",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FTBS0303IST1%3Ft%3DVF18040539001804059900000160TBSSAW_d66782c79a66c3b2c7d07ca795fc031e_6366%26search_date%3D26112026%26expected_price_uuid%3D01a21871-25b9-8030-e6b3-0fb612a0be41%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH1%257CR0%257CTBC0%26itinerary_key%3DafRty9eSVKI1E-GlOWjosA%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D77",
           "isRealApi": true
         }
       ],
@@ -5416,30 +5425,30 @@
       "destIata": "IST",
       "flightTiers": [
         {
-          "priceUsd": 69,
-          "airlineCode": "TK",
-          "airlineName": "Turkish Airlines",
-          "flightNumber": "TK34",
-          "departureDate": "2027-02-08",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FFRA0802IST1%3Ft%3DVF18020946001802113500000195FRASAW_dcc1c3a931e1bdd28ca9532df68321cb_5699%26search_date%3D27112026%26expected_price_uuid%3D01a21f02-94f6-8031-658b-52e1d333bfe4%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3Dr5HK6aDDRsDq123BqFN_Iw%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D69",
-          "isRealApi": true
-        },
-        {
-          "priceUsd": 70,
-          "airlineCode": "VF",
-          "airlineName": "AJet",
-          "flightNumber": "VF034",
-          "departureDate": "2027-01-30",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FFRA3001IST1%3Ft%3DVF18013170001801335900000195FRASAW_870ddc0c6516bce73c2ed6fb9b7ef4f0_5794%26search_date%3D26112026%26expected_price_uuid%3D01a21762-ae35-8030-a5a1-22ebb5739b0a%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3Dr5HK6aDDRsDq123BqFN_Iw%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D70",
-          "isRealApi": true
-        },
-        {
           "priceUsd": 71,
           "airlineCode": "VF",
           "airlineName": "AJet",
           "flightNumber": "VF036",
-          "departureDate": "2027-04-01",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FFRA0104IST1%3Ft%3DVF18066021001806616800000185FRASAW_fba3030e0cc483932747d4f0336ccd74_5827%26search_date%3D25112026%26expected_price_uuid%3D01a214cb-cfd8-8030-68cd-f2195e683f5f%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DAMcUTTBdW4GZYhfSBZF1VA%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D71",
+          "departureDate": "2027-04-11",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FFRA1104IST1%3Ft%3DVF18074664001807481100000185FRASAW_0d7265cdbf99248284f3a5921ed70d97_5818%26search_date%3D25112026%26expected_price_uuid%3D01a21116-6c0e-8030-251d-b1a5e08161e9%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DEG8ahGTc8kNZOPiKKNuVqA%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D71",
+          "isRealApi": true
+        },
+        {
+          "priceUsd": 72,
+          "airlineCode": "VF",
+          "airlineName": "AJet",
+          "flightNumber": "VF034",
+          "departureDate": "2027-03-04",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FFRA0403IST1%3Ft%3DVF18041682001804187100000195FRASAW_88324bf6a42069bb951305d892100248_5883%26search_date%3D27112026%26expected_price_uuid%3D01a21e01-d25b-8040-a168-e8737abb0a45%26static_fare_key%3DTY%257CP0%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3Dr5HK6aDDRsDq123BqFN_Iw%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D72",
+          "isRealApi": true
+        },
+        {
+          "priceUsd": 72,
+          "airlineCode": "VF",
+          "airlineName": "AJet",
+          "flightNumber": "VF036",
+          "departureDate": "2027-04-21",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FFRA2104IST1%3Ft%3DVF18083301001808344800000185FRASAW_45a4e82ff475314c00b38776fcb39caa_5905%26search_date%3D30112026%26expected_price_uuid%3D01a22b5f-5f8a-8040-64be-76440672feb8%26static_fare_key%3DTY%257CP0%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DAMcUTTBdW4GZYhfSBZF1VA%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D72",
           "isRealApi": true
         }
       ],
@@ -5515,30 +5524,30 @@
       "destIata": "IST",
       "flightTiers": [
         {
-          "priceUsd": 119,
-          "airlineCode": "LO",
-          "airlineName": "LO",
-          "flightNumber": "LO286",
-          "departureDate": "2027-02-23",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FLHR2302IST1%3Ft%3DLO18033642001803404100000485LHRWAWIST_31a37c35c89bd9bf6aaddc5462d7ff56_9742%26search_date%3D27112026%26expected_price_uuid%3D01a21e46-e2e6-8030-e0e6-42105fddaca6%26static_fare_key%3DTY%257CP1%257CH1%257CL0%257CCH1%257CR0%257CTBC0%26itinerary_key%3DUsaOycVevjqBPWdpml14sA%26origin_airports%3D0%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D119",
-          "isRealApi": true
-        },
-        {
-          "priceUsd": 122,
-          "airlineCode": "VY",
-          "airlineName": "VY",
-          "flightNumber": "VY7643",
-          "departureDate": "2027-04-12",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FLHR1204IST1%3Ft%3DVY18075630001807611600000690LHRBCNIST_a23650fffe305e3498c95bd8c6ed67af_9996%26search_date%3D23112026%26expected_price_uuid%3D01a208d7-e948-8040-64b1-84bac1876b04%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3DyF-XJpO_qtFjnjou6pbNeQ%26origin_airports%3D0%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D122",
-          "isRealApi": true
-        },
-        {
           "priceUsd": 125,
           "airlineCode": "A3",
           "airlineName": "A3",
           "flightNumber": "A3609",
-          "departureDate": "2027-01-16",
-          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FLHR1601IST1%3Ft%3DA318001377001800182100000560LHRATHIST_c9e40cb7e2df2a0aaac4ba7cb05c4a77_10274%26search_date%3D27112026%26expected_price_uuid%3D01a21eac-0ecc-8030-a576-c9c671bc2fdb%26static_fare_key%3DTY%257CP0%257CH1%257CL0%257CCH1%257CR0%257CTBC0%26itinerary_key%3DFzRSGVtUuOhsK1gTWONRvA%26origin_airports%3D0%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D125",
+          "departureDate": "2027-01-18",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FLHR1801IST1%3Ft%3DA318003105001800354900000560LHRATHIST_1f9bdc17fa9d9ba1195ec11460683fb1_10246%26search_date%3D28112026%26expected_price_uuid%3D01a22209-4fe2-8030-a4b0-b6aaa0be79c0%26static_fare_key%3DTY%257CP0%257CH1%257CL0%257CCH1%257CR0%257CTBC0%26itinerary_key%3DFzRSGVtUuOhsK1gTWONRvA%26origin_airports%3D0%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D125",
+          "isRealApi": true
+        },
+        {
+          "priceUsd": 126,
+          "airlineCode": "KL",
+          "airlineName": "KL",
+          "flightNumber": "KL1000",
+          "departureDate": "2027-02-11",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FLHR1102IST1%3Ft%3DKL18023274001802364900000445LHRAMSIST_5c92ca2d07103dced04659b923cc149b_10326%26search_date%3D27112026%26expected_price_uuid%3D01a21f38-97f1-8030-a33d-207823d6fccc%26static_fare_key%3DTY%257CP1%257CH0%257CL0%257CCH0%257CR0%257CTBC0%26itinerary_key%3D-wky0Ml2BmVsaxDfCVPdvQ%26origin_airports%3D0%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D126",
+          "isRealApi": true
+        },
+        {
+          "priceUsd": 126,
+          "airlineCode": "A3",
+          "airlineName": "A3",
+          "flightNumber": "A3609",
+          "departureDate": "2027-01-23",
+          "bookingUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FLHR2301IST1%3Ft%3DA318007425001800786900000560LHRATHIST_051fb16b7731ff0ce294eb754a55dc06_10329%26search_date%3D27112026%26expected_price_uuid%3D01a21ed0-7ad7-8030-a9f9-15e1cd5aa2a7%26static_fare_key%3DTY%257CP0%257CH1%257CL0%257CCH1%257CR0%257CTBC0%26itinerary_key%3DFzRSGVtUuOhsK1gTWONRvA%26origin_airports%3D0%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D126",
           "isRealApi": true
         }
       ],
@@ -5611,7 +5620,7 @@
     }
   },
   "aiRouterHealth": {
-    "date": "2026-11-28",
+    "date": "2026-12-01",
     "local_core_hits": 0,
     "providers": {
       "gemini": {
