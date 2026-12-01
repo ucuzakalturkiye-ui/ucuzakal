@@ -1,6 +1,44 @@
 {
-  "updatedAt": "2026-11-30T18:49:21.302109+00:00",
+  "updatedAt": "2026-12-01T07:59:31.021940+00:00",
   "posts": [
+    {
+      "slug": "flight-bahreyn-istanbul-en-ucuz-gunler",
+      "category": "flight",
+      "clusterAngle": "cheapest_dates",
+      "templateType": "flight_blog",
+      "status": "published",
+      "city": "İstanbul",
+      "cityEn": "Istanbul",
+      "cities": {
+        "tr": "İstanbul",
+        "ar": "إسطنبول",
+        "ru": "Стамбул",
+        "en": "Istanbul"
+      },
+      "title": "Bahreyn ➔ İstanbul En Ucuz Uçak Bileti Günleri (2026): $107'dan Başlayan %46 Fırsat",
+      "excerpt": "Haftanın en ucuz kalkış günleri, 21–45 gün erken rezervasyon penceresi ve fiyat dalgalanma analizi. Bu güncel 2026 Bahreyn ➔ İstanbul rehberinde $107 başlangıçlı canlı fırsatla %46 tasarruf etmenin ve İstanbul ucuz uçak bileti odaklı doğru seçimi yapmanın net adımlarını topladık.",
+      "titles": {
+        "tr": "Bahreyn ➔ İstanbul En Ucuz Uçak Bileti Günleri (2026): $107'dan Başlayan %46 Fırsat",
+        "ar": "أرخص أيام وشهور حجز طيران Bahreyn ← إسطنبول (2026): أسعار حية من $107 وتوفير 46%",
+        "ru": "Самые дешевые дни для перелета Bahreyn ➔ Стамбул (2026): билеты от $107 (-46%)",
+        "en": "Cheapest Days to Book Bahreyn ➔ Istanbul Flights (2026): Live Fares from $107"
+      },
+      "excerpts": {
+        "tr": "Haftanın en ucuz kalkış günleri, 21–45 gün erken rezervasyon penceresi ve fiyat dalgalanma analizi. Bu güncel 2026 Bahreyn ➔ İstanbul rehberinde $107 başlangıçlı canlı fırsatla %46 tasarruf etmenin ve İstanbul ucuz uçak bileti odaklı doğru seçimi yapmanın net adımlarını topladık.",
+        "ar": "تحليل أرخص أيام الأسبوع للطيران، نافذة الحجز الذهبية قبل 3–6 أسابيع، وكيفية اقتناص المقاعد المخفّضة. في هذا الدليل الميداني لعام 2026 حول Bahreyn ← إسطنبول، نضع بين يديك بيانات حية تبدأ من $107 وتوفير يصل إلى 46% حول طيران البحرين اسطنبول.",
+        "ru": "Анализ лучших дней недели для вылета и оптимального окна покупки за 3–6 недель. В этом практическом гиде 2026 года по направлению Bahreyn ➔ Стамбул собраны живые тарифы от $107, экономия до 46% и разбор темы «когда дешевле билеты в стамбул».",
+        "en": "Weekly fare-drop patterns, 21–45 day booking windows, and single-seat pricing tactics. In this 2026 guide to Bahreyn ➔ Istanbul, we break down live pricing from $107 (up to 46% savings) and actionable insights on cheapest days to fly to istanbul."
+      },
+      "heroImage": "https://ucuzakal.pages.dev/assets/blog/images/flight-bahreyn-istanbul-en-ucuz-gunler/hero.webp?v=d9dca16733",
+      "heroHash": "d9dca16733",
+      "jsonUrl": "https://ucuzakal.pages.dev/assets/blog/posts/flight-bahreyn-istanbul-en-ucuz-gunler.json",
+      "affiliateUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FBAH2701SAW1",
+      "price": "$107",
+      "wordCountTr": 969,
+      "readingTimeMin": 8,
+      "publishedAt": "2026-12-01T07:59:31.021940+00:00",
+      "updatedAt": "2026-12-01T07:59:31.021940+00:00"
+    },
     {
       "slug": "hotel-ankara-4-gunluk-gezi-plani",
       "category": "hotel",
@@ -1408,5 +1446,5 @@
       "updatedAt": "2026-11-28T06:59:13.020390+00:00"
     }
   ],
-  "totalPosts": 37
+  "totalPosts": 38
 }

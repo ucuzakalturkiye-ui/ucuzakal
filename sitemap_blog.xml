@@ -3,9 +3,35 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://ucuzakal.pages.dev/blog/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://ucuzakal.pages.dev/blog/flight-bahreyn-istanbul-en-ucuz-gunler/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/flight-bahreyn-istanbul-en-ucuz-gunler/hero.webp?v=d9dca16733</image:loc>
+      <image:title>Bahreyn ➔ İstanbul En Ucuz Uçak Bileti Günleri (2026): $107&#x27;dan Başlayan %46 Fırsat</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/flight-bahreyn-istanbul-en-ucuz-gunler/sec_1.webp?v=15a9d14a3b</image:loc>
+      <image:title>İstanbul uçuş ve havalimanı terminali rehberi</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/flight-bahreyn-istanbul-en-ucuz-gunler/sec_2.webp?v=aea05f8384</image:loc>
+      <image:title>İstanbul varış sonrası şehir merkezi ve ulaşım</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/flight-bahreyn-istanbul-en-ucuz-gunler/sec_3.webp?v=9316281c14</image:loc>
+      <image:title>İstanbul gezi rotası ve en güzel manzaralar</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/flight-bahreyn-istanbul-en-ucuz-gunler/sec_4.webp?v=d967932a4c</image:loc>
+      <image:title>İstanbul varış sonrası yerel Türk mutfağı ve lezzetler</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://ucuzakal.pages.dev/blog/hotel-ankara-4-gunluk-gezi-plani/</loc>
