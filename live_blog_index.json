@@ -1,6 +1,44 @@
 {
-  "updatedAt": "2026-12-02T07:57:53.594167+00:00",
+  "updatedAt": "2026-12-02T19:43:22.810141+00:00",
   "posts": [
+    {
+      "slug": "hotel-bursa-gastronomi-ve-oteller",
+      "category": "hotel",
+      "clusterAngle": "gastronomy_stay",
+      "templateType": "hotel_blog",
+      "status": "published",
+      "city": "Bursa",
+      "cityEn": "Bursa",
+      "cities": {
+        "tr": "Bursa",
+        "ar": "بورصة",
+        "ru": "Бурса",
+        "en": "Bursa"
+      },
+      "title": "Bursa Gurme & Konaklama Rehberi (2026): Türk Mutfağı, Tatlılar ve En Yakın Oteller",
+      "excerpt": "Yerel kahvaltıcılar, otantik tatlıcılar ve akşam yürüyerek ulaşabileceğiniz en iyi gastronomi semtleri. Bu güncel 2026 Bursa rehberinde $55 başlangıçlı canlı fırsatla %21 tasarruf etmenin ve Bursa termal spa otelleri odaklı doğru seçimi yapmanın net adımlarını topladık.",
+      "titles": {
+        "tr": "Bursa Gurme & Konaklama Rehberi (2026): Türk Mutfağı, Tatlılar ve En Yakın Oteller",
+        "ar": "دليل المطبخ والحلويات التركية في بورصة (2026) مع أفضل الفنادق القريبة من $55",
+        "ru": "Гастрономический гид по Бурсе (2026): турецкая кухня и лучшие отели от $55",
+        "en": "Bursa Food, Sweets & Stay Guide (2026): Authentic Turkish Dining from $55"
+      },
+      "excerpts": {
+        "tr": "Yerel kahvaltıcılar, otantik tatlıcılar ve akşam yürüyerek ulaşabileceğiniz en iyi gastronomi semtleri. Bu güncel 2026 Bursa rehberinde $55 başlangıçlı canlı fırsatla %21 tasarruf etmenin ve Bursa termal spa otelleri odaklı doğru seçimi yapmanın net adımlarını topladık.",
+        "ar": "دليل يجمع بين أشهر الأطباق والحلويات التركية الأصيلة وأفضل الأحياء السكنية القريبة من المطاعم المميزة. في هذا الدليل الميداني لعام 2026 حول بورصة، نضع بين يديك بيانات حية تبدأ من $55 وتوفير يصل إلى 21% حول فنادق بورصة تركيا 5 نجوم.",
+        "ru": "Сочетание лучших локальных ресторанов, турецких сладостей и удобных отелей рядом. В этом практическом гиде 2026 года по направлению Бурса собраны живые тарифы от $55, экономия до 21% и разбор темы «термальные отели Бурсы».",
+        "en": "Pairing authentic Turkish cuisine and traditional sweets with the most walkable dining districts. In this 2026 guide to Bursa, we break down live pricing from $55 (up to 21% savings) and actionable insights on best thermal spa hotels in Bursa."
+      },
+      "heroImage": "https://ucuzakal.pages.dev/assets/blog/images/hotel-bursa-gastronomi-ve-oteller/hero.webp?v=320c36b205",
+      "heroHash": "320c36b205",
+      "jsonUrl": "https://ucuzakal.pages.dev/assets/blog/posts/hotel-bursa-gastronomi-ve-oteller.json",
+      "affiliateUrl": "https://tp.media/r?campaign_id=137&marker=798779&p=4110&trs=597953&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DBursa%2520Turkey%2520hotel%26type%3Dhotel",
+      "price": "$55",
+      "wordCountTr": 990,
+      "readingTimeMin": 8,
+      "publishedAt": "2026-12-02T19:43:22.810141+00:00",
+      "updatedAt": "2026-12-02T19:43:22.810141+00:00"
+    },
     {
       "slug": "flight-dubai-istanbul-en-ucuz-gunler",
       "category": "flight",
@@ -1522,5 +1560,5 @@
       "updatedAt": "2026-11-28T06:59:13.020390+00:00"
     }
   ],
-  "totalPosts": 40
+  "totalPosts": 41
 }
