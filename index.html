@@ -4,20 +4,43 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
     <title>UcuzaKal Türkiye | Seçkin Otel &amp; Uçuş Fırsatları</title>
-    <meta name="description" content="UcuzaKal Türkiye — Türkiye'nin en seçkin rotalarında doğrulanmış lüks otel, resort, apart ve uçak bileti fırsatları. Akıllı Yapay Zeka Seyahat Asistanı.">
+    <meta name="description" content="UcuzaKal Türkiye — Türkiye'nin en seçkin rotalarında doğrulanmış lüks otel, resort, apart ve uçak bileti fırsatları. Travelpayouts iş ortakları fiyat karşılaştırma ve Akıllı Yapay Zeka Seyahat Asistanı.">
     <meta property="og:title" content="UcuzaKal Türkiye | Seçkin Otel &amp; Uçuş Fırsatları">
     <meta property="og:description" content="Türkiye'nin en gözde destinasyonlarında özenle seçilmiş konaklama ve uçuş fırsatları.">
     <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ucuzakal.pages.dev/">
 
-    <!-- خطوط احترافية فاخرة للعربية والتركية واللغات العالمية -->
+    <!-- بيانات منظمة رسمية لمحركات البحث (Schema.org + البريد الرسمي) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "UcuzaKal Türkiye",
+      "url": "https://ucuzakal.pages.dev/",
+      "email": "ucuzakalturkiye@gmail.com",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "ucuzakalturkiye@gmail.com",
+        "contactType": "customer support",
+        "availableLanguage": ["Turkish", "Arabic", "Russian", "English"]
+      }
+    }
+    </script>
+
+    <!-- تسريع الاتصال المسبق بالخطوط وخوادم الخرائط السريعة -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://unpkg.com" crossorigin>
+    <link rel="preconnect" href="https://a.basemaps.cartocdn.com" crossorigin>
+    <link rel="preconnect" href="https://b.basemaps.cartocdn.com" crossorigin>
+    <link rel="preconnect" href="https://server.arcgisonline.com" crossorigin>
+
+    <!-- خطوط احترافية فاخرة للعربية والتركية واللغات العالمية -->
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Cinzel:wght@600;700;800&family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
 
-    <!-- تحميل غير معطّل للأيقونات والخرائط لتسريع الفتح الفوري على الموبايل -->
+    <!-- تحميل مباشر وسليم لأيقونات وخرائط Leaflet لمنع المربعات السوداء -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" media="print" onload="this.media='all'">
-    <noscript><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"></noscript>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
     <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 
     <!-- Firebase Official SDK (تحميل مؤجّل غير معطّل لسرعة الموبايل) -->
@@ -105,6 +128,112 @@
             font-family: 'Tajawal', 'Cairo', sans-serif;
             letter-spacing: 0 !important;
             line-height: 1.32 !important;
+        }
+
+        /* ===================================================================== */
+        /* قائمة اللغات المخصصة بأعلام SVG فائقة الدقة لكل الأجهزة والمتصفحات */
+        /* ===================================================================== */
+        .uk-flag-svg {
+            width: 20px;
+            height: 14px;
+            border-radius: 3px;
+            display: inline-block;
+            flex-shrink: 0;
+            box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.22);
+            vertical-align: middle;
+        }
+
+        .uk-lang-dropdown {
+            position: relative;
+        }
+
+        .uk-lang-trigger {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.42rem;
+            padding: 0.4rem 0.72rem;
+            border-radius: 999px;
+            border: 1px solid rgba(212, 175, 55, 0.5);
+            font-size: 11px;
+            font-weight: 800;
+            cursor: pointer;
+            transition: border-color 0.2s ease, background-color 0.2s ease;
+            white-space: nowrap;
+        }
+
+        @media (min-width: 640px) {
+            .uk-lang-trigger {
+                padding: 0.45rem 0.85rem;
+                font-size: 12px;
+            }
+        }
+
+        html.dark .uk-lang-trigger {
+            background: #0F172A;
+            color: #FFFFFF;
+        }
+
+        html.light .uk-lang-trigger {
+            background: #F1F5F9;
+            color: #0F172A;
+        }
+
+        .uk-lang-trigger:hover {
+            border-color: #D4AF37;
+        }
+
+        .uk-lang-menu {
+            position: absolute;
+            top: calc(100% + 8px);
+            inset-inline-end: 0;
+            min-width: 178px;
+            max-height: 320px;
+            overflow-y: auto;
+            border-radius: 1rem;
+            padding: 0.35rem;
+            border: 1.5px solid rgba(212, 175, 55, 0.45);
+            box-shadow: 0 20px 48px rgba(0, 0, 0, 0.65);
+            z-index: 100;
+            display: none;
+        }
+
+        .uk-lang-menu.open {
+            display: block;
+            animation: fadeSlideUp 0.16s ease-out;
+        }
+
+        html.dark .uk-lang-menu {
+            background: #091022;
+        }
+
+        html.light .uk-lang-menu {
+            background: #FFFFFF;
+        }
+
+        .uk-lang-option {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.5rem;
+            padding: 0.5rem 0.65rem;
+            border-radius: 0.65rem;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+            border: none;
+            background: transparent;
+            text-align: start;
+            transition: background-color 0.15s ease, color 0.15s ease;
+        }
+
+        html.dark .uk-lang-option { color: #E2E8F0; }
+        html.light .uk-lang-option { color: #1E293B; }
+
+        .uk-lang-option:hover,
+        .uk-lang-option.active {
+            background: rgba(212, 175, 55, 0.2);
+            color: #D4AF37;
         }
 
         /* ===================================================================== */
@@ -393,7 +522,6 @@
             transition: opacity 0.25s ease;
         }
 
-        /* إزالة التعتيم السفلي فوق صور الطيران ليظهر شعار الموقع بوضوح تام */
         .img-frame > .bg-gradient-to-t {
             display: none !important;
         }
@@ -446,7 +574,8 @@
             display: none;
         }
 
-        #article-modal {
+        #article-modal,
+        #legal-modal {
             position: fixed;
             inset: 0;
             width: 100vw;
@@ -458,17 +587,20 @@
             -webkit-overflow-scrolling: touch;
         }
 
-        #article-modal.active {
+        #article-modal.active,
+        #legal-modal.active {
             display: flex;
             animation: fadeSlideUp 0.22s ease-out;
         }
 
-        html.dark #article-modal {
+        html.dark #article-modal,
+        html.dark #legal-modal {
             background: #060913;
             color: #E5E7EB;
         }
 
-        html.light #article-modal {
+        html.light #article-modal,
+        html.light #legal-modal {
             background: #FAF8F4;
             color: #1E293B;
         }
@@ -857,7 +989,7 @@
         .social-lang-pill:hover { background: #D4AF37 !important; color: #050811 !important; border-color: #F3E5AB !important; transform: translateY(-1px); }
 
         /* ===================================================================== */
-        /* شاشة الخريطة التفاعلية الحية — سلاسة فائقة بدون تهنيج أو تعليق */
+        /* شاشة الخريطة التفاعلية الحية — تحميل فوري بلا مربعات سوداء */
         /* ===================================================================== */
         #cinematic-overlay {
             position: fixed;
@@ -865,7 +997,7 @@
             width: 100vw;
             height: 100dvh;
             z-index: 9999;
-            background: #04070F;
+            background: #0B162C;
             display: none;
             flex-direction: column;
             overflow: hidden;
@@ -880,8 +1012,21 @@
             width: 100%;
             height: 100%;
             z-index: 1;
-            background: #04070F;
+            background: #0B162C !important;
             touch-action: pan-x pan-y;
+        }
+
+        #concierge-real-map.leaflet-container {
+            background: #0B162C !important;
+        }
+
+        #concierge-real-map .leaflet-tile-pane {
+            will-change: transform;
+        }
+
+        #concierge-real-map .leaflet-tile {
+            max-width: none !important;
+            max-height: none !important;
         }
 
         .map-ctrl-btn {
@@ -1045,12 +1190,34 @@
             opacity: 1;
             transform: translateX(-50%) translateY(0);
         }
+
+        /* شريط السياسات القانونية في التذييل */
+        .legal-pill-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            padding: 0.38rem 0.82rem;
+            border-radius: 999px;
+            font-size: 11px;
+            font-weight: 700;
+            border: 1px solid rgba(212, 175, 55, 0.35);
+            transition: all 0.2s ease;
+            cursor: pointer;
+            background: transparent;
+        }
+        html.dark .legal-pill-btn { color: #CBD5E1; background: rgba(255, 255, 255, 0.03); }
+        html.light .legal-pill-btn { color: #334155; background: #FFFFFF; }
+        .legal-pill-btn:hover {
+            background: #D4AF37 !important;
+            color: #050811 !important;
+            border-color: #F3E5AB !important;
+        }
     </style>
 </head>
 <body class="min-h-screen antialiased selection:bg-brand-gold selection:text-black">
 
     <!-- ========================================================================= -->
-    <!-- شريط التنقل العلوي — متجاوب 100% للهاتف بدون قص أو خروج عن الشاشة -->
+    <!-- شريط التنقل العلوي — متجاوب 100% مع قائمة لغات بأعلام SVG فائقة الوضوح -->
     <!-- ========================================================================= -->
     <header class="sticky top-0 z-50 bg-white/95 dark:bg-[#050811]/95 border-b border-brand-gold/25">
         <div class="max-w-7xl mx-auto px-3 sm:px-6 py-2 sm:py-0 sm:h-20 flex flex-wrap sm:flex-nowrap items-center justify-between gap-2 sm:gap-3">
@@ -1083,20 +1250,30 @@
                 </a>
 
                 <div class="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
-                    <select id="lang-switcher" onchange="window.changeLanguage(this.value)" aria-label="Language Switcher"
-                        class="bg-slate-100 dark:bg-slate-900 border border-brand-gold/45 text-slate-900 dark:text-white text-[11px] sm:text-xs font-bold rounded-full px-2.5 sm:px-3.5 py-1.5 sm:py-2 outline-none focus:border-brand-gold cursor-pointer">
-                        <option value="tr">🇹🇷 Türkçe</option>
-                        <option value="ar">🇸🇦 العربية</option>
-                        <option value="en">🇬🇧 English</option>
-                        <option value="ru">🇷🇺 Русский</option>
-                        <option value="es">🇪🇸 Español</option>
-                        <option value="ku">☀️ Kurdî</option>
-                        <option value="zh">🇨🇳 中文</option>
-                        <option value="az">🇦🇿 Azərbaycanca</option>
-                        <option value="ka">🇬🇪 ქართული</option>
-                        <option value="fa">🇮🇷 فارسی</option>
-                        <option value="kk">🇰🇿 Қазақша</option>
+                    <!-- محوّل اللغات الأصلي محفوظ ومتزامن بالخلفية لضمان التوافق 100% -->
+                    <select id="lang-switcher" onchange="window.changeLanguage(this.value)" aria-label="Language Switcher" class="sr-only" tabindex="-1">
+                        <option value="tr">Türkçe</option>
+                        <option value="ar">العربية</option>
+                        <option value="en">English</option>
+                        <option value="ru">Русский</option>
+                        <option value="es">Español</option>
+                        <option value="ku">Kurdî</option>
+                        <option value="zh">中文</option>
+                        <option value="az">Azərbaycanca</option>
+                        <option value="ka">ქართული</option>
+                        <option value="fa">فارسی</option>
+                        <option value="kk">Қазақша</option>
                     </select>
+
+                    <!-- محوّل اللغات المرئي الفاخر بأعلام SVG حقيقية -->
+                    <div id="uk-lang-dropdown" class="uk-lang-dropdown">
+                        <button id="uk-lang-trigger" type="button" onclick="window.toggleLangMenu(event)" aria-haspopup="listbox" aria-expanded="false" class="uk-lang-trigger">
+                            <span id="uk-lang-current-flag" class="inline-flex items-center"></span>
+                            <span id="uk-lang-current-label">Türkçe</span>
+                            <i class="fas fa-chevron-down text-[9px] text-brand-gold opacity-85"></i>
+                        </button>
+                        <div id="uk-lang-menu" role="listbox" class="uk-lang-menu"></div>
+                    </div>
 
                     <button onclick="window.toggleTheme()" aria-label="Toggle Theme"
                         class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-slate-100 dark:bg-slate-900 border border-brand-gold/35 flex items-center justify-center hover:border-brand-gold transition cursor-pointer shrink-0">
@@ -1473,7 +1650,7 @@
     </section>
 
     <!-- ========================================================================= -->
-    <!-- من نحن + التقييمات -->
+    <!-- من نحن + التقييمات (مع شفافية Travelpayouts والبريد الرسمي) -->
     <!-- ========================================================================= -->
     <section class="max-w-6xl mx-auto px-3 sm:px-6 mb-16 sm:mb-20">
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8">
@@ -1484,9 +1661,21 @@
                         <p data-i18n="about_text_1" class="text-slate-600 dark:text-slate-300 text-sm sm:text-base leading-relaxed mb-4">
                             UcuzaKal Türkiye; Türkiye'nin en seçkin rotalarında, eşsiz konaklama ve uçuş fırsatlarını sizin için özenle bir araya getiren bağımsız bir seyahat platformudur.
                         </p>
-                        <p data-i18n="about_text_2" class="text-slate-600 dark:text-slate-400 text-sm sm:text-base leading-relaxed">
+                        <p data-i18n="about_text_2" class="text-slate-600 dark:text-slate-400 text-sm sm:text-base leading-relaxed mb-4">
                             Titizlikle derlenen her bir rota, seyahatinizin unutulmaz bir deneyim olarak kalması için tasarlanmıştır.
                         </p>
+                        <div class="mt-4 pt-4 border-t border-brand-gold/20 space-y-2.5">
+                            <p data-i18n="about_partner_note" class="text-xs text-slate-500 dark:text-slate-300 leading-relaxed">
+                                UcuzaKal, Travelpayouts iş ortaklarının otel ve uçuş fiyatlarını karşılaştırır; bilet satışı yapmaz ve rezervasyon için doğrudan resmi ortak sitelerine yönlendirir.
+                            </p>
+                            <div class="flex flex-wrap items-center gap-2 text-xs font-bold">
+                                <span data-i18n="official_contact_label" class="text-slate-500 dark:text-slate-400">Resmi İletişim:</span>
+                                <a href="mailto:ucuzakalturkiye@gmail.com" class="inline-flex items-center gap-1.5 text-brand-gold hover:underline">
+                                    <i class="fas fa-envelope text-[11px]"></i>
+                                    <span>ucuzakalturkiye@gmail.com</span>
+                                </a>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -1553,7 +1742,7 @@
                 <div id="redirect-progress-bar" class="h-full bg-gradient-to-r from-brand-gold via-amber-200 to-emerald-400 rounded-full transition-all duration-[1550ms] ease-out" style="width: 0%;"></div>
             </div>
 
-            <a id="redirect-instant-link" href="#" rel="noopener"
+            <a id="redirect-instant-link" href="#" rel="sponsored noopener noreferrer"
                 class="luxury-cta-btn text-xs sm:text-sm py-2.5 px-7">
                 <i class="fas fa-arrow-up-right-from-square"></i>
                 <span id="redirect-instant-cta">Hemen Devam Et</span>
@@ -1615,6 +1804,58 @@
     </div>
 
     <!-- ========================================================================= -->
+    <!-- نافذة السياسات والإفصاح القانوني الشاملة (Travelpayouts + الخصوصية + البريد) -->
+    <!-- ========================================================================= -->
+    <div id="legal-modal" role="dialog" aria-modal="true">
+        <div class="sticky top-0 z-30 bg-white/95 dark:bg-[#060913]/95 border-b border-brand-gold/25">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+                <div class="flex items-center gap-2.5 min-w-0">
+                    <span class="w-8 h-8 rounded-full bg-brand-gold/15 border border-brand-gold/50 text-brand-gold flex items-center justify-center shrink-0">
+                        <i class="fas fa-scale-balanced text-xs"></i>
+                    </span>
+                    <span id="legal-modal-badge" class="text-brand-gold text-[11px] font-extrabold tracking-[0.2em] uppercase truncate">UCUZAKAL LEGAL</span>
+                </div>
+                <button type="button" onclick="window.hideLegalModal()"
+                    class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-gold text-black text-xs font-extrabold hover:opacity-90 transition cursor-pointer shadow-md">
+                    <i class="fas fa-times"></i>
+                    <span data-i18n="close_reader">Kapat</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="flex-1 w-full">
+            <div class="max-w-3xl mx-auto px-4 sm:px-8 pt-7 sm:pt-10 pb-20">
+                <div class="flex flex-wrap items-center justify-center gap-2 mb-6">
+                    <button type="button" onclick="window.openLegalModal('disclosure')" id="legal-tab-disclosure" class="legal-pill-btn"><i class="fas fa-handshake text-[10px]"></i> <span data-i18n="legal_disclosure">Affiliate Disclosure</span></button>
+                    <button type="button" onclick="window.openLegalModal('privacy')" id="legal-tab-privacy" class="legal-pill-btn"><i class="fas fa-shield-halved text-[10px]"></i> <span data-i18n="legal_privacy">Privacy Policy</span></button>
+                    <button type="button" onclick="window.openLegalModal('terms')" id="legal-tab-terms" class="legal-pill-btn"><i class="fas fa-file-contract text-[10px]"></i> <span data-i18n="legal_terms">Terms of Use</span></button>
+                    <button type="button" onclick="window.openLegalModal('cookies')" id="legal-tab-cookies" class="legal-pill-btn"><i class="fas fa-cookie-bite text-[10px]"></i> <span data-i18n="legal_cookies">Cookie Policy</span></button>
+                    <button type="button" onclick="window.openLegalModal('contact')" id="legal-tab-contact" class="legal-pill-btn"><i class="fas fa-envelope text-[10px]"></i> <span data-i18n="legal_contact">Contact Us</span></button>
+                </div>
+
+                <h1 id="legal-modal-title" class="font-luxury text-2xl sm:text-4xl font-extrabold text-slate-900 dark:text-white leading-tight text-center mb-3"></h1>
+                <p id="legal-modal-updated" class="text-center text-xs font-bold text-slate-500 dark:text-brand-goldLight/80 mb-7"></p>
+                <div id="legal-modal-body" class="article-body-content text-slate-800 dark:text-slate-200"></div>
+
+                <div class="mt-10 p-5 rounded-2xl border border-brand-gold/35 bg-brand-gold/5 text-center">
+                    <div class="text-xs font-bold text-slate-500 dark:text-slate-300 mb-1.5" data-i18n="official_contact_label">Resmi İletişim</div>
+                    <a href="mailto:ucuzakalturkiye@gmail.com" class="font-luxury text-base sm:text-lg font-extrabold text-brand-gold hover:underline inline-flex items-center gap-2">
+                        <i class="fas fa-envelope"></i>
+                        <span>ucuzakalturkiye@gmail.com</span>
+                    </a>
+                </div>
+
+                <div class="text-center mt-10 pt-6 border-t border-brand-gold/25">
+                    <button type="button" onclick="window.hideLegalModal()" class="luxury-cta-btn text-sm">
+                        <i class="fas fa-arrow-left"></i>
+                        <span data-i18n="back_to_site">Siteye Dön</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================================================= -->
     <!-- نافذة العرض الدائم لروابط السوشيال ميديا (?deal=) -->
     <!-- ========================================================================= -->
     <div id="deal-spotlight-modal" class="luxury-modal-backdrop" onclick="window.closeDealSpotlight(event)">
@@ -1647,7 +1888,7 @@
                             <i class="fas fa-share-alt"></i>
                             <span data-i18n="spotlight_copy_link">Linki Kopyala</span>
                         </button>
-                        <a id="spotlight-book-btn" href="#" class="luxury-cta-btn text-xs sm:text-sm py-2.5 px-6">
+                        <a id="spotlight-book-btn" href="#" rel="sponsored noopener noreferrer" class="luxury-cta-btn text-xs sm:text-sm py-2.5 px-6">
                             <i class="fas fa-external-link-alt"></i>
                             <span data-i18n="spotlight_book_now">Doğrudan Rezervasyon</span>
                         </a>
@@ -1676,15 +1917,15 @@
                             <i class="fas fa-times text-xs"></i>
                             <span data-i18n="close_reader">Kapat</span>
                         </button>
-                        <button id="btn-map-streets" type="button" onclick="window.switchGoogleMapLayer('streets')" class="map-ctrl-btn">
-                            <i class="fas fa-map"></i> <span>Map</span>
+                        <button id="btn-map-streets" type="button" onclick="window.switchGoogleMapLayer('streets')" class="map-ctrl-btn active">
+                            <i class="fas fa-map"></i> <span data-i18n="map_btn_streets">Harita</span>
                         </button>
-                        <button id="btn-map-hybrid" type="button" onclick="window.switchGoogleMapLayer('hybrid')" class="map-ctrl-btn active">
-                            <i class="fas fa-satellite"></i> <span>Satellite</span>
+                        <button id="btn-map-hybrid" type="button" onclick="window.switchGoogleMapLayer('hybrid')" class="map-ctrl-btn">
+                            <i class="fas fa-satellite"></i> <span data-i18n="map_btn_satellite">Uydu</span>
                         </button>
                         <button id="btn-sound-toggle" type="button" onclick="window.toggleConciergeSound()" class="map-ctrl-btn active">
                             <i id="sound-toggle-icon" class="fas fa-volume-up"></i>
-                            <span id="sound-toggle-label">Audio</span>
+                            <span id="sound-toggle-label" data-i18n="map_btn_audio">Ses</span>
                         </button>
                     </div>
                     <div id="hud-live-telemetry" class="text-[10px] sm:text-xs font-extrabold text-brand-goldLight tracking-wider uppercase flex items-center gap-1.5">
@@ -1741,7 +1982,7 @@
     </div>
 
     <!-- ========================================================================= -->
-    <!-- التذييل وقسم السوشيال ميديا الـ 18 -->
+    <!-- التذييل وقسم السوشيال ميديا الـ 18 (بأعلام SVG + إفصاح Travelpayouts + البريد الرسمي) -->
     <!-- ========================================================================= -->
     <footer class="border-t border-brand-gold/25 bg-slate-100/80 dark:bg-[#03050B] py-12 sm:py-14 px-3 sm:px-6 text-center">
         <div class="max-w-7xl mx-auto">
@@ -1756,14 +1997,14 @@
                         <div class="social-brand-circle brand-fb"><i class="fab fa-facebook-f"></i></div>
                         <div class="text-xs font-extrabold text-slate-900 dark:text-white mb-3">Facebook</div>
                         <div class="w-full space-y-1.5">
-                            <a href="https://www.facebook.com/profile.php?id=61596063752611" target="_blank" rel="noopener" class="social-lang-pill">
-                                <span>🇹🇷 <span data-i18n="acc_tr">Türkçe</span></span><i class="fas fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
+                            <a href="https://www.facebook.com/profile.php?id=61596063752611" target="_blank" rel="noopener noreferrer" class="social-lang-pill">
+                                <span class="inline-flex items-center gap-1.5"><span data-flag-svg="tr"></span> <span data-i18n="acc_tr">Türkçe</span></span><i class="fas fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
                             </a>
-                            <a href="https://www.facebook.com/profile.php?id=61596363298777" target="_blank" rel="noopener" class="social-lang-pill">
-                                <span>🇷🇺 <span data-i18n="acc_ru">Rusça</span></span><i class="fas fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
+                            <a href="https://www.facebook.com/profile.php?id=61596363298777" target="_blank" rel="noopener noreferrer" class="social-lang-pill">
+                                <span class="inline-flex items-center gap-1.5"><span data-flag-svg="ru"></span> <span data-i18n="acc_ru">Rusça</span></span><i class="fas fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
                             </a>
-                            <a href="https://www.facebook.com/profile.php?id=61596182676675" target="_blank" rel="noopener" class="social-lang-pill">
-                                <span>🇸🇦 <span data-i18n="acc_ar">Arapça</span></span><i class="fas fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
+                            <a href="https://www.facebook.com/profile.php?id=61596182676675" target="_blank" rel="noopener noreferrer" class="social-lang-pill">
+                                <span class="inline-flex items-center gap-1.5"><span data-flag-svg="ar"></span> <span data-i18n="acc_ar">Arapça</span></span><i class="fas fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
                             </a>
                         </div>
                     </div>
@@ -1774,14 +2015,14 @@
                         <div class="social-brand-circle brand-ig"><i class="fab fa-instagram"></i></div>
                         <div class="text-xs font-extrabold text-slate-900 dark:text-white mb-3">Instagram</div>
                         <div class="w-full space-y-1.5">
-                            <a href="https://www.instagram.com/ucuzakalturkiye/" target="_blank" rel="noopener" class="social-lang-pill">
-                                <span>🇹🇷 <span data-i18n="acc_tr">Türkçe</span></span><i class="fas fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
+                            <a href="https://www.instagram.com/ucuzakalturkiye/" target="_blank" rel="noopener noreferrer" class="social-lang-pill">
+                                <span class="inline-flex items-center gap-1.5"><span data-flag-svg="tr"></span> <span data-i18n="acc_tr">Türkçe</span></span><i class="fas fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
                             </a>
-                            <a href="https://www.instagram.com/ucuzakal.r/" target="_blank" rel="noopener" class="social-lang-pill">
-                                <span>🇷🇺 <span data-i18n="acc_ru">Rusça</span></span><i class="fas fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
+                            <a href="https://www.instagram.com/ucuzakal.r/" target="_blank" rel="noopener noreferrer" class="social-lang-pill">
+                                <span class="inline-flex items-center gap-1.5"><span data-flag-svg="ru"></span> <span data-i18n="acc_ru">Rusça</span></span><i class="fas fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
                             </a>
-                            <a href="https://www.instagram.com/ucuzakal.a/" target="_blank" rel="noopener" class="social-lang-pill">
-                                <span>🇸🇦 <span data-i18n="acc_ar">Arapça</span></span><i class="fas fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
+                            <a href="https://www.instagram.com/ucuzakal.a/" target="_blank" rel="noopener noreferrer" class="social-lang-pill">
+                                <span class="inline-flex items-center gap-1.5"><span data-flag-svg="ar"></span> <span data-i18n="acc_ar">Arapça</span></span><i class="fas fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
                             </a>
                         </div>
                     </div>
@@ -1792,14 +2033,14 @@
                         <div class="social-brand-circle brand-pi"><i class="fab fa-pinterest-p"></i></div>
                         <div class="text-xs font-extrabold text-slate-900 dark:text-white mb-3">Pinterest</div>
                         <div class="w-full space-y-1.5">
-                            <a href="https://tr.pinterest.com/ucuzakal/" target="_blank" rel="noopener" class="social-lang-pill">
-                                <span>🇹🇷 <span data-i18n="acc_tr">Türkçe</span></span><i class="fas fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
+                            <a href="https://tr.pinterest.com/ucuzakal/" target="_blank" rel="noopener noreferrer" class="social-lang-pill">
+                                <span class="inline-flex items-center gap-1.5"><span data-flag-svg="tr"></span> <span data-i18n="acc_tr">Türkçe</span></span><i class="fas fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
                             </a>
-                            <a href="https://www.pinterest.com/UcuzaKal00RU/?actingBusinessId=1067775530310396233" target="_blank" rel="noopener" class="social-lang-pill">
-                                <span>🇷🇺 <span data-i18n="acc_ru">Rusça</span></span><i class="fas fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
+                            <a href="https://www.pinterest.com/UcuzaKal00RU/?actingBusinessId=1067775530310396233" target="_blank" rel="noopener noreferrer" class="social-lang-pill">
+                                <span class="inline-flex items-center gap-1.5"><span data-flag-svg="ru"></span> <span data-i18n="acc_ru">Rusça</span></span><i class="fas fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
                             </a>
-                            <a href="https://www.pinterest.com/ARucuzakal/" target="_blank" rel="noopener" class="social-lang-pill">
-                                <span>🇸🇦 <span data-i18n="acc_ar">Arapça</span></span><i class="fas fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
+                            <a href="https://www.pinterest.com/ARucuzakal/" target="_blank" rel="noopener noreferrer" class="social-lang-pill">
+                                <span class="inline-flex items-center gap-1.5"><span data-flag-svg="ar"></span> <span data-i18n="acc_ar">Arapça</span></span><i class="fas fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
                             </a>
                         </div>
                     </div>
@@ -1810,14 +2051,14 @@
                         <div class="social-brand-circle brand-x"><i class="fab fa-x-twitter"></i></div>
                         <div class="text-xs font-extrabold text-slate-900 dark:text-white mb-3">X</div>
                         <div class="w-full space-y-1.5">
-                            <a href="https://x.com/UcuzaKalTr" target="_blank" rel="noopener" class="social-lang-pill">
-                                <span>🇹🇷 <span data-i18n="acc_tr">Türkçe</span></span><i class="fas fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
+                            <a href="https://x.com/UcuzaKalTr" target="_blank" rel="noopener noreferrer" class="social-lang-pill">
+                                <span class="inline-flex items-center gap-1.5"><span data-flag-svg="tr"></span> <span data-i18n="acc_tr">Türkçe</span></span><i class="fas fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
                             </a>
-                            <a href="https://x.com/UcuzaKal" target="_blank" rel="noopener" class="social-lang-pill">
-                                <span>🇷🇺 <span data-i18n="acc_ru">Rusça</span></span><i class="fas fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
+                            <a href="https://x.com/UcuzaKal" target="_blank" rel="noopener noreferrer" class="social-lang-pill">
+                                <span class="inline-flex items-center gap-1.5"><span data-flag-svg="ru"></span> <span data-i18n="acc_ru">Rusça</span></span><i class="fas fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
                             </a>
-                            <a href="https://x.com/ucuzaKalAR" target="_blank" rel="noopener" class="social-lang-pill">
-                                <span>🇸🇦 <span data-i18n="acc_ar">Arapça</span></span><i class="fas fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
+                            <a href="https://x.com/ucuzaKalAR" target="_blank" rel="noopener noreferrer" class="social-lang-pill">
+                                <span class="inline-flex items-center gap-1.5"><span data-flag-svg="ar"></span> <span data-i18n="acc_ar">Arapça</span></span><i class="fas fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
                             </a>
                         </div>
                     </div>
@@ -1828,14 +2069,14 @@
                         <div class="social-brand-circle brand-tt"><i class="fab fa-tiktok"></i></div>
                         <div class="text-xs font-extrabold text-slate-900 dark:text-white mb-3">TikTok</div>
                         <div class="w-full space-y-1.5">
-                            <a href="https://www.tiktok.com/@ucuzakal.tr" target="_blank" rel="noopener" class="social-lang-pill">
-                                <span>🇹🇷 <span data-i18n="acc_tr">Türkçe</span></span><i class="fas fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
+                            <a href="https://www.tiktok.com/@ucuzakal.tr" target="_blank" rel="noopener noreferrer" class="social-lang-pill">
+                                <span class="inline-flex items-center gap-1.5"><span data-flag-svg="tr"></span> <span data-i18n="acc_tr">Türkçe</span></span><i class="fas fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
                             </a>
-                            <a href="https://www.tiktok.com/@ucuzakal.ru?lang=ru-RU" target="_blank" rel="noopener" class="social-lang-pill">
-                                <span>🇷🇺 <span data-i18n="acc_ru">Rusça</span></span><i class="fas fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
+                            <a href="https://www.tiktok.com/@ucuzakal.ru?lang=ru-RU" target="_blank" rel="noopener noreferrer" class="social-lang-pill">
+                                <span class="inline-flex items-center gap-1.5"><span data-flag-svg="ru"></span> <span data-i18n="acc_ru">Rusça</span></span><i class="fas fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
                             </a>
-                            <a href="https://www.tiktok.com/@ucuzakal.ar?lang=ar" target="_blank" rel="noopener" class="social-lang-pill">
-                                <span>🇸🇦 <span data-i18n="acc_ar">Arapça</span></span><i class="fas fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
+                            <a href="https://www.tiktok.com/@ucuzakal.ar?lang=ar" target="_blank" rel="noopener noreferrer" class="social-lang-pill">
+                                <span class="inline-flex items-center gap-1.5"><span data-flag-svg="ar"></span> <span data-i18n="acc_ar">Arapça</span></span><i class="fas fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
                             </a>
                         </div>
                     </div>
@@ -1846,27 +2087,60 @@
                         <div class="social-brand-circle brand-yt"><i class="fab fa-youtube"></i></div>
                         <div class="text-xs font-extrabold text-slate-900 dark:text-white mb-3">YouTube</div>
                         <div class="w-full space-y-1.5">
-                            <a href="https://www.youtube.com/@UcuzaKalT%C3%Bcrkiye" target="_blank" rel="noopener" class="social-lang-pill">
-                                <span>🇹🇷 <span data-i18n="acc_tr">Türkçe</span></span><i class="fas fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
+                            <a href="https://www.youtube.com/@UcuzaKalT%C3%Bcrkiye" target="_blank" rel="noopener noreferrer" class="social-lang-pill">
+                                <span class="inline-flex items-center gap-1.5"><span data-flag-svg="tr"></span> <span data-i18n="acc_tr">Türkçe</span></span><i class="fas fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
                             </a>
-                            <a href="https://www.youtube.com/@UcuzaKal.R" target="_blank" rel="noopener" class="social-lang-pill">
-                                <span>🇷🇺 <span data-i18n="acc_ru">Rusça</span></span><i class="fas fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
+                            <a href="https://www.youtube.com/@UcuzaKal.R" target="_blank" rel="noopener noreferrer" class="social-lang-pill">
+                                <span class="inline-flex items-center gap-1.5"><span data-flag-svg="ru"></span> <span data-i18n="acc_ru">Rusça</span></span><i class="fas fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
                             </a>
-                            <a href="https://www.youtube.com/@UcuzaKal0AR" target="_blank" rel="noopener" class="social-lang-pill">
-                                <span>🇸🇦 <span data-i18n="acc_ar">Arapça</span></span><i class="fas fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
+                            <a href="https://www.youtube.com/@UcuzaKal0AR" target="_blank" rel="noopener noreferrer" class="social-lang-pill">
+                                <span class="inline-flex items-center gap-1.5"><span data-flag-svg="ar"></span> <span data-i18n="acc_ar">Arapça</span></span><i class="fas fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
                             </a>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 font-medium pt-6 border-t border-brand-gold/15">
+            <!-- شريط الشفافية والإفصاح الرسمي عن شركاء Travelpayouts + روابط السياسات + البريد الرسمي -->
+            <div class="max-w-4xl mx-auto rounded-2xl border border-brand-gold/30 bg-white/70 dark:bg-[#070C1A]/90 px-4 sm:px-6 py-4 mb-6 text-center">
+                <p data-i18n="footer_disclosure_short" class="text-[11px] sm:text-xs text-slate-600 dark:text-slate-300 leading-relaxed mb-3.5">
+                    Şeffaflık Bildirimi: UcuzaKal Türkiye, Travelpayouts iş ortaklarının otel ve uçuş fiyatlarını karşılaştıran bağımsız bir platformdur. Bilet satışı yapmaz; rezervasyonlar ek ücret olmadan resmi iş ortağı sitelerinde tamamlanır ve satış ortaklığı komisyonu kazanılabilir.
+                </p>
+                <div class="flex flex-wrap items-center justify-center gap-2 mb-3.5">
+                    <button type="button" onclick="window.openLegalModal('disclosure')" class="legal-pill-btn">
+                        <i class="fas fa-handshake text-brand-gold text-[10px]"></i>
+                        <span data-i18n="legal_disclosure">Ortaklık Bildirimi</span>
+                    </button>
+                    <button type="button" onclick="window.openLegalModal('privacy')" class="legal-pill-btn">
+                        <i class="fas fa-shield-halved text-brand-gold text-[10px]"></i>
+                        <span data-i18n="legal_privacy">Gizlilik Politikası</span>
+                    </button>
+                    <button type="button" onclick="window.openLegalModal('terms')" class="legal-pill-btn">
+                        <i class="fas fa-file-contract text-brand-gold text-[10px]"></i>
+                        <span data-i18n="legal_terms">Kullanım Şartları</span>
+                    </button>
+                    <button type="button" onclick="window.openLegalModal('cookies')" class="legal-pill-btn">
+                        <i class="fas fa-cookie-bite text-brand-gold text-[10px]"></i>
+                        <span data-i18n="legal_cookies">Çerez Politikası</span>
+                    </button>
+                    <button type="button" onclick="window.openLegalModal('contact')" class="legal-pill-btn">
+                        <i class="fas fa-envelope text-brand-gold text-[10px]"></i>
+                        <span data-i18n="legal_contact">İletişim</span>
+                    </button>
+                </div>
+                <div class="text-xs font-bold text-slate-600 dark:text-slate-300">
+                    <span data-i18n="official_contact_label">Resmi İletişim:</span>
+                    <a href="mailto:ucuzakalturkiye@gmail.com" class="text-brand-gold hover:underline mx-1">ucuzakalturkiye@gmail.com</a>
+                </div>
+            </div>
+
+            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 font-medium pt-4 border-t border-brand-gold/15">
                 &copy; <span data-i18n="rights">Tüm hakları saklıdır UcuzaKal Türkiye</span>
             </p>
         </div>
     </footer>
-<!-- ========================================================================= -->
-    <!-- الجزء 2 من 4: الدول الـ 36 + محرك المدن متعدد اللغات + Klook وKayak + الشركاء -->
+    <!-- ========================================================================= -->
+    <!-- الجزء 2 من 4: الدول الـ 36 بـ 11 لغة + خوادم الخرائط السريعة + الشركاء -->
     <!-- ========================================================================= -->
     <script>
         // الحالة العامة للمنصة (Global State)
@@ -1883,6 +2157,7 @@
         window.LIVE_TRANSLATION_CACHE = {};
 
         window.currentOpenArticleId = null;
+        window.currentOpenLegalTab = null;
         window.blogPageIndex = 0;
         window.selectedRating = 0;
         window.activeSearchSessionId = 0;
@@ -1891,6 +2166,7 @@
         window.leafletMapInstance = null;
         window.leafletMarkersLayer = null;
         window.activeTileLayer = null;
+        window.activeTileLabelsLayer = null;
         window.flightAnimFrame = null;
         window.currentMapMode = 'streets';
         window.currentTripReadinessSet = new Set();
@@ -1904,9 +2180,12 @@
             imgEl.src = window.FALLBACK_DEAL_IMG;
         };
 
+        // خوادم خرائط CDN عالمية فائقة السرعة ومستقرة (تنهي المربعات السوداء والبطء نهائياً)
         window.GOOGLE_REAL_MAP_LAYERS = {
-            hybrid: 'https://{s}.google.com/vt/lyrs=y&x={x}&y={y}&z={z}',
-            streets: 'https://{s}.google.com/vt/lyrs=m&x={x}&y={y}&z={z}'
+            streets: 'https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png',
+            streetsFallback: 'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
+            hybrid: 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
+            hybridLabels: 'https://{s}.basemaps.cartocdn.com/rastertiles/voyager_only_labels/{z}/{x}/{y}{r}.png'
         };
 
         window.UCUZAKAL_AGENT_CONFIG = {
@@ -2059,9 +2338,14 @@
             const btn = document.getElementById('btn-sound-toggle');
             const icon = document.getElementById('sound-toggle-icon');
             const lbl = document.getElementById('sound-toggle-label');
+            const lang = document.documentElement.lang || 'tr';
+            const dict = (window.TRANSLATIONS && (window.TRANSLATIONS[lang] || window.TRANSLATIONS.tr)) || {};
             if (btn) btn.classList.toggle('active', on);
             if (icon) icon.className = on ? 'fas fa-volume-up' : 'fas fa-volume-mute';
-            if (lbl) lbl.textContent = on ? 'Audio' : 'Muted';
+            if (lbl) {
+                lbl.setAttribute('data-i18n', on ? 'map_btn_audio' : 'map_btn_muted');
+                lbl.textContent = on ? (dict.map_btn_audio || 'Audio') : (dict.map_btn_muted || 'Muted');
+            }
         };
 
         // مضلّع حدود تركيا الدقيق لعزل خريطة تركيا في مساعد الفنادق
@@ -2272,49 +2556,49 @@
         };
 
         // =========================================================================
-        // الدول الـ 36 المعتمدة حصرياً في مستشار الطيران (تركيا + 35 دولة بالضبط)
+        // الدول الـ 36 المعتمدة حصرياً في مستشار الطيران (مترجمة لجميع اللغات الـ 11)
         // =========================================================================
         window.WORLD_AIRPORTS_INFO = {
-            "TR": { lat: 41.0082, lng: 28.9784, city: "Istanbul",     iata: "IST", slug: "turkey",               esimOk: true,  airport: "Istanbul Airport (IST)",                 names: { tr: "Türkiye", ar: "تركيا", en: "Turkey", ru: "Турция", es: "Turquía" } },
-            "RU": { lat: 55.7558, lng: 37.6173, city: "Moscow",       iata: "SVO", slug: "russia",               esimOk: false, airport: "Sheremetyevo Int'l Airport (SVO)",       names: { tr: "Rusya", ar: "روسيا", en: "Russia", ru: "Россия", es: "Rusia" } },
-            "GR": { lat: 37.9838, lng: 23.7275, city: "Athens",       iata: "ATH", slug: "greece",               esimOk: true,  airport: "Athens Int'l Airport (ATH)",             names: { tr: "Yunanistan", ar: "اليونان", en: "Greece", ru: "Греция", es: "Grecia" } },
-            "AZ": { lat: 40.4093, lng: 49.8671, city: "Baku",         iata: "GYD", slug: "azerbaijan",           esimOk: true,  airport: "Heydar Aliyev Int'l Airport (GYD)",      names: { tr: "Azerbaycan", ar: "أذربيجان", en: "Azerbaijan", ru: "Азербайджан", es: "Azerbaiyán" } },
-            "IR": { lat: 35.6892, lng: 51.3890, city: "Tehran",       iata: "IKA", slug: "iran",                 esimOk: false, airport: "Imam Khomeini Int'l Airport (IKA)",      names: { tr: "İran", ar: "إيران", en: "Iran", ru: "Иран", es: "Irán" } },
-            "KZ": { lat: 43.2220, lng: 76.8512, city: "Almaty",       iata: "ALA", slug: "kazakhstan",           esimOk: true,  airport: "Almaty Int'l Airport (ALA)",             names: { tr: "Kazakistan", ar: "كازاخستان", en: "Kazakhstan", ru: "Казахстан", es: "Kazajistán" } },
-            "GE": { lat: 41.7151, lng: 44.8271, city: "Tbilisi",      iata: "TBS", slug: "georgia",              esimOk: true,  airport: "Tbilisi Int'l Airport (TBS)",            names: { tr: "Gürcistan", ar: "جورجيا", en: "Georgia", ru: "Грузия", es: "Georgia" } },
-            "BG": { lat: 42.6977, lng: 23.3219, city: "Sofia",        iata: "SOF", slug: "bulgaria",             esimOk: true,  airport: "Sofia Airport (SOF)",                    names: { tr: "Bulgaristan", ar: "بلغاريا", en: "Bulgaria", ru: "Болгария", es: "Bulgaria" } },
-            "MK": { lat: 41.9981, lng: 21.4254, city: "Skopje",       iata: "SKP", slug: "north-macedonia",      esimOk: true,  airport: "Skopje Int'l Airport (SKP)",             names: { tr: "Kuzey Makedonya", ar: "مقدونيا", en: "North Macedonia", ru: "Северная Македония", es: "Macedonia del Norte" } },
-            "AL": { lat: 41.3275, lng: 19.8187, city: "Tirana",       iata: "TIA", slug: "albania",              esimOk: true,  airport: "Tirana Int'l Airport (TIA)",             names: { tr: "Arnavutluk", ar: "ألبانيا", en: "Albania", ru: "Албания", es: "Albania" } },
-            "SA": { lat: 24.7136, lng: 46.6753, city: "Riyadh",       iata: "RUH", slug: "saudi-arabia",         esimOk: true,  airport: "King Khalid Int'l Airport (RUH)",        names: { tr: "Suudi Arabistan", ar: "السعودية", en: "Saudi Arabia", ru: "Саудовская Аравия", es: "Arabia Saudita" } },
-            "AE": { lat: 25.2048, lng: 55.2708, city: "Dubai",        iata: "DXB", slug: "united-arab-emirates", esimOk: true,  airport: "Dubai Int'l Airport (DXB)",              names: { tr: "Birleşik Arap Emirlikleri", ar: "الإمارات", en: "United Arab Emirates", ru: "ОАЭ", es: "Emiratos Árabes" } },
-            "QA": { lat: 25.2854, lng: 51.5310, city: "Doha",         iata: "DOH", slug: "qatar",                esimOk: true,  airport: "Hamad Int'l Airport (DOH)",              names: { tr: "Katar", ar: "قطر", en: "Qatar", ru: "Катар", es: "Catar" } },
-            "KW": { lat: 29.3759, lng: 47.9774, city: "Kuwait City",  iata: "KWI", slug: "kuwait",               esimOk: true,  airport: "Kuwait Int'l Airport (KWI)",             names: { tr: "Kuveyt", ar: "الكويت", en: "Kuwait", ru: "Кувейт", es: "Kuwait" } },
-            "BH": { lat: 26.2285, lng: 50.5860, city: "Manama",       iata: "BAH", slug: "bahrain",              esimOk: true,  airport: "Bahrain Int'l Airport (BAH)",            names: { tr: "Bahreyn", ar: "البحرين", en: "Bahrain", ru: "Бахрейн", es: "Baréin" } },
-            "OM": { lat: 23.5880, lng: 58.3829, city: "Muscat",       iata: "MCT", slug: "oman",                 esimOk: true,  airport: "Muscat Int'l Airport (MCT)",             names: { tr: "Umman", ar: "سلطنة عُمان", en: "Oman", ru: "Оман", es: "Omán" } },
-            "SY": { lat: 33.5138, lng: 36.2765, city: "Damascus",     iata: "DAM", slug: "syria",                esimOk: false, airport: "Damascus Int'l Airport (DAM)",           names: { tr: "Suriye", ar: "سوريا", en: "Syria", ru: "Сирия", es: "Siria" } },
-            "LB": { lat: 33.8938, lng: 35.5018, city: "Beirut",       iata: "BEY", slug: "lebanon",              esimOk: false, airport: "Beirut-Rafic Hariri Airport (BEY)",      names: { tr: "Lübnan", ar: "لبنان", en: "Lebanon", ru: "Ливан", es: "Líbano" } },
-            "JO": { lat: 31.9454, lng: 35.9284, city: "Amman",        iata: "AMM", slug: "jordan",               esimOk: true,  airport: "Queen Alia Int'l Airport (AMM)",         names: { tr: "Ürdün", ar: "الأردن", en: "Jordan", ru: "Иордания", es: "Jordania" } },
-            "EG": { lat: 30.0444, lng: 31.2357, city: "Cairo",        iata: "CAI", slug: "egypt",                esimOk: true,  airport: "Cairo Int'l Airport (CAI)",              names: { tr: "Mısır", ar: "مصر", en: "Egypt", ru: "Египет", es: "Egipto" } },
-            "MA": { lat: 33.5731, lng: -7.5898, city: "Casablanca",   iata: "CMN", slug: "morocco",              esimOk: true,  airport: "Mohammed V Int'l Airport (CMN)",         names: { tr: "Fas", ar: "المغرب", en: "Morocco", ru: "Марокко", es: "Marruecos" } },
-            "DZ": { lat: 36.7538, lng: 3.0588,  city: "Algiers",      iata: "ALG", slug: "algeria",              esimOk: true,  airport: "Houari Boumediene Airport (ALG)",        names: { tr: "Cezayir", ar: "الجزائر", en: "Algeria", ru: "Алжир", es: "Argelia" } },
-            "TN": { lat: 36.8065, lng: 10.1815, city: "Tunis",        iata: "TUN", slug: "tunisia",              esimOk: true,  airport: "Tunis-Carthage Airport (TUN)",           names: { tr: "Tunus", ar: "تونس", en: "Tunisia", ru: "Тунис", es: "Túnez" } },
-            "LY": { lat: 32.8872, lng: 13.1913, city: "Tripoli",      iata: "MJI", slug: "libya",                esimOk: false, airport: "Mitiga Int'l Airport (MJI)",             names: { tr: "Libya", ar: "ليبيا", en: "Libya", ru: "Ливия", es: "Libia" } },
-            "IQ": { lat: 33.3152, lng: 44.3661, city: "Baghdad",      iata: "BGW", slug: "iraq",                 esimOk: true,  airport: "Baghdad Int'l Airport (BGW)",            names: { tr: "Irak", ar: "العراق", en: "Iraq", ru: "Ирак", es: "Irak" } },
-            "ES": { lat: 40.4168, lng: -3.7038, city: "Madrid",       iata: "MAD", slug: "spain",                esimOk: true,  airport: "Madrid-Barajas Airport (MAD)",           names: { tr: "İspanya", ar: "إسبانيا", en: "Spain", ru: "Испания", es: "España" } },
-            "FR": { lat: 48.8566, lng: 2.3522,  city: "Paris",        iata: "CDG", slug: "france",               esimOk: true,  airport: "Paris Charles de Gaulle (CDG)",          names: { tr: "Fransa", ar: "فرنسا", en: "France", ru: "Франция", es: "Francia" } },
-            "DE": { lat: 50.1109, lng: 8.6821,  city: "Frankfurt",    iata: "FRA", slug: "germany",              esimOk: true,  airport: "Frankfurt Airport (FRA)",                names: { tr: "Almanya", ar: "ألمانيا", en: "Germany", ru: "Германия", es: "Alemania" } },
-            "GB": { lat: 51.5074, lng: -0.1278, city: "London",       iata: "LHR", slug: "united-kingdom",       esimOk: true,  airport: "London Heathrow Airport (LHR)",          names: { tr: "Birleşik Krallık", ar: "المملكة المتحدة", en: "United Kingdom", ru: "Великобритания", es: "Reino Unido" } },
-            "BR": { lat: -23.5505,lng: -46.6333,city: "Sao Paulo",    iata: "GRU", slug: "brazil",               esimOk: true,  airport: "Sao Paulo Guarulhos (GRU)",              names: { tr: "Brezilya", ar: "البرازيل", en: "Brazil", ru: "Бразилия", es: "Brasil" } },
-            "CO": { lat: 4.7110,  lng: -74.0721,city: "Bogota",       iata: "BOG", slug: "colombia",             esimOk: true,  airport: "El Dorado Int'l Airport (BOG)",          names: { tr: "Kolombiya", ar: "كولومبيا", en: "Colombia", ru: "Колумбия", es: "Colombia" } },
-            "PA": { lat: 8.9824,  lng: -79.5199,city: "Panama City",  iata: "PTY", slug: "panama",               esimOk: true,  airport: "Tocumen Int'l Airport (PTY)",            names: { tr: "Panama", ar: "بنما", en: "Panama", ru: "Панама", es: "Panamá" } },
-            "CL": { lat: -33.4489,lng: -70.6693,city: "Santiago",     iata: "SCL", slug: "chile",                esimOk: true,  airport: "Arturo Merino Benitez (SCL)",            names: { tr: "Şili", ar: "تشيلي", en: "Chile", ru: "Чили", es: "Chile" } },
-            "MX": { lat: 19.4326, lng: -99.1332,city: "Mexico City",  iata: "MEX", slug: "mexico",               esimOk: true,  airport: "Mexico City Int'l Airport (MEX)",        names: { tr: "Meksika", ar: "المكسيك", en: "Mexico", ru: "Мексика", es: "México" } },
-            "US": { lat: 40.7128, lng: -74.0060,city: "New York",     iata: "JFK", slug: "united-states",        esimOk: true,  airport: "John F. Kennedy Int'l (JFK)",            names: { tr: "ABD", ar: "الولايات المتحدة", en: "United States", ru: "США", es: "Estados Unidos" } },
-            "CA": { lat: 43.6532, lng: -79.3832,city: "Toronto",      iata: "YYZ", slug: "canada",               esimOk: true,  airport: "Toronto Pearson Int'l (YYZ)",            names: { tr: "Kanada", ar: "كندا", en: "Canada", ru: "Канада", es: "Canadá" } }
+            "TR": { lat: 41.0082, lng: 28.9784, city: "Istanbul",     iata: "IST", slug: "turkey",               esimOk: true,  airport: "Istanbul Airport (IST)",                 names: { tr: "Türkiye", ar: "تركيا", en: "Turkey", ru: "Турция", es: "Turquía", ku: "Tirkiye", zh: "土耳其", az: "Türkiyə", ka: "თურქეთი", fa: "ترکیه", kk: "Түркия" } },
+            "RU": { lat: 55.7558, lng: 37.6173, city: "Moscow",       iata: "SVO", slug: "russia",               esimOk: false, airport: "Sheremetyevo Int'l Airport (SVO)",       names: { tr: "Rusya", ar: "روسيا", en: "Russia", ru: "Россия", es: "Rusia", ku: "Rûsya", zh: "俄罗斯", az: "Rusiya", ka: "რუსეთი", fa: "روسیه", kk: "Ресей" } },
+            "GR": { lat: 37.9838, lng: 23.7275, city: "Athens",       iata: "ATH", slug: "greece",               esimOk: true,  airport: "Athens Int'l Airport (ATH)",             names: { tr: "Yunanistan", ar: "اليونان", en: "Greece", ru: "Греция", es: "Grecia", ku: "Yewnanistan", zh: "希腊", az: "Yunanıstan", ka: "საბერძნეთი", fa: "یونان", kk: "Грекия" } },
+            "AZ": { lat: 40.4093, lng: 49.8671, city: "Baku",         iata: "GYD", slug: "azerbaijan",           esimOk: true,  airport: "Heydar Aliyev Int'l Airport (GYD)",      names: { tr: "Azerbaycan", ar: "أذربيجان", en: "Azerbaijan", ru: "Азербайджан", es: "Azerbaiyán", ku: "Azerbaycan", zh: "阿塞拜疆", az: "Azərbaycan", ka: "აზერბაიჯანი", fa: "آذربایجان", kk: "Әзербайжан" } },
+            "IR": { lat: 35.6892, lng: 51.3890, city: "Tehran",       iata: "IKA", slug: "iran",                 esimOk: false, airport: "Imam Khomeini Int'l Airport (IKA)",      names: { tr: "İran", ar: "إيران", en: "Iran", ru: "Иран", es: "Irán", ku: "Îran", zh: "伊朗", az: "İran", ka: "ირანი", fa: "ایران", kk: "Иран" } },
+            "KZ": { lat: 43.2220, lng: 76.8512, city: "Almaty",       iata: "ALA", slug: "kazakhstan",           esimOk: true,  airport: "Almaty Int'l Airport (ALA)",             names: { tr: "Kazakistan", ar: "كازاخستان", en: "Kazakhstan", ru: "Казахстан", es: "Kazajistán", ku: "Qazaxistan", zh: "哈萨克斯坦", az: "Qazaxıstan", ka: "ყაზახეთი", fa: "قزاقستان", kk: "Қазақстан" } },
+            "GE": { lat: 41.7151, lng: 44.8271, city: "Tbilisi",      iata: "TBS", slug: "georgia",              esimOk: true,  airport: "Tbilisi Int'l Airport (TBS)",            names: { tr: "Gürcistan", ar: "جورجيا", en: "Georgia", ru: "Грузия", es: "Georgia", ku: "Gurcistan", zh: "格鲁吉亚", az: "Gürcüstan", ka: "საქართველო", fa: "گرجستان", kk: "Грузия" } },
+            "BG": { lat: 42.6977, lng: 23.3219, city: "Sofia",        iata: "SOF", slug: "bulgaria",             esimOk: true,  airport: "Sofia Airport (SOF)",                    names: { tr: "Bulgaristan", ar: "بلغاريا", en: "Bulgaria", ru: "Болгария", es: "Bulgaria", ku: "Bulgaristan", zh: "保加利亚", az: "Bolqarıstan", ka: "ბულგარეთი", fa: "بلغارستان", kk: "Болгария" } },
+            "MK": { lat: 41.9981, lng: 21.4254, city: "Skopje",       iata: "SKP", slug: "north-macedonia",      esimOk: true,  airport: "Skopje Int'l Airport (SKP)",             names: { tr: "Kuzey Makedonya", ar: "مقدونيا", en: "North Macedonia", ru: "Северная Македония", es: "Macedonia del Norte", ku: "Makedonyaya Bakur", zh: "北马其顿", az: "Şimali Makedoniya", ka: "ჩრდილოეთ მაკედონია", fa: "مقدونیه شمالی", kk: "Солтүстік Македония" } },
+            "AL": { lat: 41.3275, lng: 19.8187, city: "Tirana",       iata: "TIA", slug: "albania",              esimOk: true,  airport: "Tirana Int'l Airport (TIA)",             names: { tr: "Arnavutluk", ar: "ألبانيا", en: "Albania", ru: "Албания", es: "Albania", ku: "Albanya", zh: "阿尔巴尼亚", az: "Albaniya", ka: "ალბანეთი", fa: "آلبانی", kk: "Албания" } },
+            "SA": { lat: 24.7136, lng: 46.6753, city: "Riyadh",       iata: "RUH", slug: "saudi-arabia",         esimOk: true,  airport: "King Khalid Int'l Airport (RUH)",        names: { tr: "Suudi Arabistan", ar: "السعودية", en: "Saudi Arabia", ru: "Саудовская Аравия", es: "Arabia Saudita", ku: "Erebistana Siûdî", zh: "沙特阿拉伯", az: "Səudiyyə Ərəbistanı", ka: "საუდის არაბეთი", fa: "عربستان سعودی", kk: "Сауд Арабиясы" } },
+            "AE": { lat: 25.2048, lng: 55.2708, city: "Dubai",        iata: "DXB", slug: "united-arab-emirates", esimOk: true,  airport: "Dubai Int'l Airport (DXB)",              names: { tr: "Birleşik Arap Emirlikleri", ar: "الإمارات", en: "United Arab Emirates", ru: "ОАЭ", es: "Emiratos Árabes", ku: "Mîrgehên Erebî", zh: "阿联酋", az: "BƏƏ", ka: "არაბთა გაერთიანებული საამიროები", fa: "امارات متحده عربی", kk: "БАӘ" } },
+            "QA": { lat: 25.2854, lng: 51.5310, city: "Doha",         iata: "DOH", slug: "qatar",                esimOk: true,  airport: "Hamad Int'l Airport (DOH)",              names: { tr: "Katar", ar: "قطر", en: "Qatar", ru: "Катар", es: "Catar", ku: "Qeter", zh: "卡塔尔", az: "Qətər", ka: "კატარი", fa: "قطر", kk: "Қатар" } },
+            "KW": { lat: 29.3759, lng: 47.9774, city: "Kuwait City",  iata: "KWI", slug: "kuwait",               esimOk: true,  airport: "Kuwait Int'l Airport (KWI)",             names: { tr: "Kuveyt", ar: "الكويت", en: "Kuwait", ru: "Кувейт", es: "Kuwait", ku: "Kuwêyt", zh: "科威特", az: "Küveyt", ka: "ქუვეითი", fa: "کویت", kk: "Кувейт" } },
+            "BH": { lat: 26.2285, lng: 50.5860, city: "Manama",       iata: "BAH", slug: "bahrain",              esimOk: true,  airport: "Bahrain Int'l Airport (BAH)",            names: { tr: "Bahreyn", ar: "البحرين", en: "Bahrain", ru: "Бахрейн", es: "Baréin", ku: "Behreyn", zh: "巴林", az: "Bəhreyn", ka: "ბაჰრეინი", fa: "بحرین", kk: "Бахрейн" } },
+            "OM": { lat: 23.5880, lng: 58.3829, city: "Muscat",       iata: "MCT", slug: "oman",                 esimOk: true,  airport: "Muscat Int'l Airport (MCT)",             names: { tr: "Umman", ar: "سلطنة عُمان", en: "Oman", ru: "Оман", es: "Omán", ku: "Oman", zh: "阿曼", az: "Oman", ka: "ომანი", fa: "عمان", kk: "Оман" } },
+            "SY": { lat: 33.5138, lng: 36.2765, city: "Damascus",     iata: "DAM", slug: "syria",                esimOk: false, airport: "Damascus Int'l Airport (DAM)",           names: { tr: "Suriye", ar: "سوريا", en: "Syria", ru: "Сирия", es: "Siria", ku: "Sûriye", zh: "叙利亚", az: "Suriya", ka: "სირია", fa: "سوریه", kk: "Сирия" } },
+            "LB": { lat: 33.8938, lng: 35.5018, city: "Beirut",       iata: "BEY", slug: "lebanon",              esimOk: false, airport: "Beirut-Rafic Hariri Airport (BEY)",      names: { tr: "Lübnan", ar: "لبنان", en: "Lebanon", ru: "Ливан", es: "Líbano", ku: "Libnan", zh: "黎巴嫩", az: "Livan", ka: "ლიბანი", fa: "لبنان", kk: "Ливан" } },
+            "JO": { lat: 31.9454, lng: 35.9284, city: "Amman",        iata: "AMM", slug: "jordan",               esimOk: true,  airport: "Queen Alia Int'l Airport (AMM)",         names: { tr: "Ürdün", ar: "الأردن", en: "Jordan", ru: "Иордания", es: "Jordania", ku: "Urdun", zh: "约旦", az: "İordaniya", ka: "იორდანია", fa: "اردن", kk: "Иордания" } },
+            "EG": { lat: 30.0444, lng: 31.2357, city: "Cairo",        iata: "CAI", slug: "egypt",                esimOk: true,  airport: "Cairo Int'l Airport (CAI)",              names: { tr: "Mısır", ar: "مصر", en: "Egypt", ru: "Египет", es: "Egipto", ku: "Misir", zh: "埃及", az: "Misir", ka: "ეგვიპტე", fa: "مصر", kk: "Мысыр" } },
+            "MA": { lat: 33.5731, lng: -7.5898, city: "Casablanca",   iata: "CMN", slug: "morocco",              esimOk: true,  airport: "Mohammed V Int'l Airport (CMN)",         names: { tr: "Fas", ar: "المغرب", en: "Morocco", ru: "Марокко", es: "Marruecos", ku: "Mexrib", zh: "摩洛哥", az: "Mərakeş", ka: "მაროკო", fa: "مراکش", kk: "Марокко" } },
+            "DZ": { lat: 36.7538, lng: 3.0588,  city: "Algiers",      iata: "ALG", slug: "algeria",              esimOk: true,  airport: "Houari Boumediene Airport (ALG)",        names: { tr: "Cezayir", ar: "الجزائر", en: "Algeria", ru: "Алжир", es: "Argelia", ku: "Cezayîr", zh: "阿尔及利亚", az: "Əlcəzair", ka: "ალჟირი", fa: "الجزایر", kk: "Алжир" } },
+            "TN": { lat: 36.8065, lng: 10.1815, city: "Tunis",        iata: "TUN", slug: "tunisia",              esimOk: true,  airport: "Tunis-Carthage Airport (TUN)",           names: { tr: "Tunus", ar: "تونس", en: "Tunisia", ru: "Тунис", es: "Túnez", ku: "Tûnis", zh: "突尼斯", az: "Tunis", ka: "ტუნისი", fa: "تونس", kk: "Тунис" } },
+            "LY": { lat: 32.8872, lng: 13.1913, city: "Tripoli",      iata: "MJI", slug: "libya",                esimOk: false, airport: "Mitiga Int'l Airport (MJI)",             names: { tr: "Libya", ar: "ليبيا", en: "Libya", ru: "Ливия", es: "Libia", ku: "Lîbya", zh: "利比亚", az: "Liviya", ka: "ლიბია", fa: "لیبی", kk: "Ливия" } },
+            "IQ": { lat: 33.3152, lng: 44.3661, city: "Baghdad",      iata: "BGW", slug: "iraq",                 esimOk: true,  airport: "Baghdad Int'l Airport (BGW)",            names: { tr: "Irak", ar: "العراق", en: "Iraq", ru: "Ирак", es: "Irak", ku: "Iraq", zh: "伊拉克", az: "İraq", ka: "ერაყი", fa: "عراق", kk: "Ирак" } },
+            "ES": { lat: 40.4168, lng: -3.7038, city: "Madrid",       iata: "MAD", slug: "spain",                esimOk: true,  airport: "Madrid-Barajas Airport (MAD)",           names: { tr: "İspanya", ar: "إسبانيا", en: "Spain", ru: "Испания", es: "España", ku: "Spanya", zh: "西班牙", az: "İspaniya", ka: "ესპანეთი", fa: "اسپانیا", kk: "Испания" } },
+            "FR": { lat: 48.8566, lng: 2.3522,  city: "Paris",        iata: "CDG", slug: "france",               esimOk: true,  airport: "Paris Charles de Gaulle (CDG)",          names: { tr: "Fransa", ar: "فرنسا", en: "France", ru: "Франция", es: "Francia", ku: "Fransa", zh: "法国", az: "Fransa", ka: "საფრანგეთი", fa: "فرانسه", kk: "Франция" } },
+            "DE": { lat: 50.1109, lng: 8.6821,  city: "Frankfurt",    iata: "FRA", slug: "germany",              esimOk: true,  airport: "Frankfurt Airport (FRA)",                names: { tr: "Almanya", ar: "ألمانيا", en: "Germany", ru: "Германия", es: "Alemania", ku: "Almanya", zh: "德国", az: "Almaniya", ka: "გერმანია", fa: "آلمان", kk: "Германия" } },
+            "GB": { lat: 51.5074, lng: -0.1278, city: "London",       iata: "LHR", slug: "united-kingdom",       esimOk: true,  airport: "London Heathrow Airport (LHR)",          names: { tr: "Birleşik Krallık", ar: "المملكة المتحدة", en: "United Kingdom", ru: "Великобритания", es: "Reino Unido", ku: "Brîtanya", zh: "英国", az: "Böyük Britaniya", ka: "დიდი ბრიტანეთი", fa: "بریتانیا", kk: "Ұлыбритания" } },
+            "BR": { lat: -23.5505,lng: -46.6333,city: "Sao Paulo",    iata: "GRU", slug: "brazil",               esimOk: true,  airport: "Sao Paulo Guarulhos (GRU)",              names: { tr: "Brezilya", ar: "البرازيل", en: "Brazil", ru: "Бразилия", es: "Brasil", ku: "Brezîlya", zh: "巴西", az: "Braziliya", ka: "ბრაზილია", fa: "برزیل", kk: "Бразилия" } },
+            "CO": { lat: 4.7110,  lng: -74.0721,city: "Bogota",       iata: "BOG", slug: "colombia",             esimOk: true,  airport: "El Dorado Int'l Airport (BOG)",          names: { tr: "Kolombiya", ar: "كولومبيا", en: "Colombia", ru: "Колумбия", es: "Colombia", ku: "Kolombiya", zh: "哥伦比亚", az: "Kolumbiya", ka: "კოლუმბია", fa: "کلمبیا", kk: "Колумбия" } },
+            "PA": { lat: 8.9824,  lng: -79.5199,city: "Panama City",  iata: "PTY", slug: "panama",               esimOk: true,  airport: "Tocumen Int'l Airport (PTY)",            names: { tr: "Panama", ar: "بنما", en: "Panama", ru: "Панама", es: "Panamá", ku: "Panama", zh: "巴拿马", az: "Panama", ka: "პანამა", fa: "پاناما", kk: "Панама" } },
+            "CL": { lat: -33.4489,lng: -70.6693,city: "Santiago",     iata: "SCL", slug: "chile",                esimOk: true,  airport: "Arturo Merino Benitez (SCL)",            names: { tr: "Şili", ar: "تشيلي", en: "Chile", ru: "Чили", es: "Chile", ku: "Şîlî", zh: "智利", az: "Çili", ka: "ჩილე", fa: "شیلی", kk: "Чили" } },
+            "MX": { lat: 19.4326, lng: -99.1332,city: "Mexico City",  iata: "MEX", slug: "mexico",               esimOk: true,  airport: "Mexico City Int'l Airport (MEX)",        names: { tr: "Meksika", ar: "المكسيك", en: "Mexico", ru: "Мексика", es: "México", ku: "Meksîka", zh: "墨西哥", az: "Meksika", ka: "მექსიკა", fa: "مکزیک", kk: "Мексика" } },
+            "US": { lat: 40.7128, lng: -74.0060,city: "New York",     iata: "JFK", slug: "united-states",        esimOk: true,  airport: "John F. Kennedy Int'l (JFK)",            names: { tr: "ABD", ar: "الولايات المتحدة", en: "United States", ru: "США", es: "Estados Unidos", ku: "DYA", zh: "美国", az: "ABŞ", ka: "აშშ", fa: "ایالات متحده", kk: "АҚШ" } },
+            "CA": { lat: 43.6532, lng: -79.3832,city: "Toronto",      iata: "YYZ", slug: "canada",               esimOk: true,  airport: "Toronto Pearson Int'l (YYZ)",            names: { tr: "Kanada", ar: "كندا", en: "Canada", ru: "Канада", es: "Canadá", ku: "Kanada", zh: "加拿大", az: "Kanada", ka: "კანადა", fa: "کانادا", kk: "Канада" } }
         };
 
         // =========================================================================
-        // دليل المدن متعدد اللغات لجميع الدول الـ 35 (يقبل العربية والروسية والتركية واليونانية والفارسية والجورجية والفرنسية والألمانية والإسبانية والبرتغالية والألبانية والبلغارية والمقدونية والكازاخية والأذربيجانية)
+        // دليل المدن متعدد اللغات لجميع الدول الـ 35
         // =========================================================================
         function normalizeCityToken(str) {
             return String(str || '')
@@ -2574,7 +2858,6 @@
             const airRaw = String(rawAirportText || '').trim();
             const explicitIata = (airRaw.match(/\(([A-Z]{3})\)/i) || airRaw.match(/\b([A-Z]{3})\b/))?.[1]?.toUpperCase() || '';
 
-            // 1. فحص المدن المعروفة التي لا تحتوي على مطار داخل نفس الدولة
             for (let i = 0; i < window.NO_AIRPORT_CITIES.length; i++) {
                 const entry = window.NO_AIRPORT_CITIES[i];
                 if (entry.country !== countryCode) continue;
@@ -2590,7 +2873,6 @@
                 }
             }
 
-            // 2. البحث في دليل مدن الدولة بجميع اللغات
             const list = window.GLOBAL_CITY_DIRECTORY[countryCode] || [];
             for (let i = 0; i < list.length; i++) {
                 const item = list[i];
@@ -2612,7 +2894,6 @@
                 }
             }
 
-            // 3. إذا أدخل الزائر رمز مطار دولي صحيح مكون من 3 أحرف في خانة المطار
             if (explicitIata && explicitIata.length === 3) {
                 const fallbackCountry = window.WORLD_AIRPORTS_INFO[countryCode];
                 return {
@@ -2627,7 +2908,6 @@
                 };
             }
 
-            // 4. مدينة غير موجودة في دليل المطارات لتلك الدولة -> نوجّهه للمطار الرئيسي الأقرب بدون اختلاق رحلة وهمية
             const cInfo = window.WORLD_AIRPORTS_INFO[countryCode];
             return {
                 ok: false,
@@ -2736,7 +3016,7 @@
         };
 
         // =========================================================================
-        // نظام الروابط الدقيقة للشركاء (Klook Hotels + Kayak Hotels + Aviasales + الإضافات الدقيقة فقط)
+        // نظام الروابط الدقيقة لشركاء Travelpayouts
         // =========================================================================
         function wrapTpGateway(partnerKey, rawUrl) {
             const gw = window.UCUZAKAL_AGENT_CONFIG.gateways[partnerKey];
@@ -2750,7 +3030,6 @@
             return d.toISOString().slice(0, 10);
         }
 
-        // روابط الإقامة الحقيقية فقط (فنادق / منتجعات / شقق) على Klook و Kayak بدون أي أنشطة أو تأجير سيارات
         window.buildHotelStayOffer = function(partnerKey, cityEn, accType, overrideUrl, opts) {
             const pKey = String(partnerKey || 'klook').toLowerCase();
             if (overrideUrl && overrideUrl.startsWith('https://tp.media/')) return overrideUrl;
@@ -2773,7 +3052,6 @@
                     : rawKayak;
             }
 
-            // Klook Hotels قسم الفنادق والمنتجعات والشقق حصراً (وليس البحث العام الذي كان يجلب سيارات أو أنشطة)
             const klookCityMap = {
                 istanbul: 'Istanbul', antalya: 'Antalya', izmir: 'Izmir', trabzon: 'Trabzon',
                 bursa: 'Bursa', ankara: 'Ankara', bodrum: 'Bodrum', cappadocia: 'Cappadocia',
@@ -2785,7 +3063,6 @@
             return wrapTpGateway('klook', rawKlookHotel);
         };
 
-        // رابط الطيران المباشر المطابق حرفياً للمسار ودرجة التذكرة مع وسم العمولة
         window.buildFlightDirectUrl = function(origIata, destIata, deepLinkPath, overrideUrl, cabinClass) {
             if (overrideUrl && overrideUrl.startsWith('https://tp.media/')) return overrideUrl;
             if (deepLinkPath) {
@@ -2801,7 +3078,6 @@
             return wrapTpGateway('aviasales', rawSearch);
         };
 
-        // عروض التوصيل الدقيقة فقط للمدن والدول المغطاة فعلياً (بدون أي عرض وهمي)
         window.buildSmartTransferWaterfall = function(cityEn, iata, countryCode, syncedOffer, isTurkeyHotel) {
             if (syncedOffer && syncedOffer.url) return syncedOffer;
             const slug = String(cityEn || '').toLowerCase().trim();
@@ -2838,7 +3114,6 @@
             return null;
         };
 
-        // عروض تأجير السيارات الدقيقة فقط للمدن المغطاة فعلياً
         window.buildSmartMobilityOffer = function(province, cityEn, countryCode, vibeKey, syncedCar, syncedBike) {
             if (syncedCar && syncedCar.url) return Object.assign({ isBike: false }, syncedCar);
             const slug = String(cityEn || '').toLowerCase().trim();
@@ -2857,7 +3132,6 @@
             return null;
         };
 
-        // عروض الأنشطة الدقيقة فقط للمدن المغطاة فعلياً (لا يجلب نشاطاً عشوائياً لمدينة غير مغطاة)
         window.buildStrictActivityOffer = function(province, cityEn, vibeKey, lang, syncedActivity) {
             if (syncedActivity && syncedActivity.url) return syncedActivity;
             if (province === 'İstanbul') {
@@ -2887,7 +3161,6 @@
             return null;
         };
 
-        // عروض شريحة الهاتف eSIM الدقيقة فقط للدول المدعومة رسمياً (لا يولّد رابط 404 أبداً)
         window.buildSmartEsimOffer = function(countryCode, preferUnlimited, syncedEsims) {
             const info = window.WORLD_AIRPORTS_INFO[countryCode];
             if (!info || !info.esimOk || !info.slug) return null;
@@ -2911,11 +3184,105 @@
             };
         };
     </script>
-<!-- ========================================================================= -->
-    <!-- الجزء 3 من 4: اللغات الـ 11 + التحويل الفاخر (فتح مرة واحدة فقط) + المدونة + العروض الدائمة -->
+    <!-- ========================================================================= -->
+    <!-- الجزء 3 من 4: أعلام SVG + الترجمة الشاملة 11 لغة + السياسات + المدونة -->
     <!-- ========================================================================= -->
     <script>
+        // =========================================================================
+        // أعلام الدول بصيغة SVG فائقة الخفة والوضوح (تظهر على ويندوز وماك والهاتف 100%)
+        // =========================================================================
+        window.UK_LANG_LIST = [
+            { code: "tr", label: "Türkçe" },
+            { code: "ar", label: "العربية" },
+            { code: "en", label: "English" },
+            { code: "ru", label: "Русский" },
+            { code: "es", label: "Español" },
+            { code: "ku", label: "Kurdî" },
+            { code: "zh", label: "中文" },
+            { code: "az", label: "Azərbaycanca" },
+            { code: "ka", label: "ქართული" },
+            { code: "fa", label: "فارسی" },
+            { code: "kk", label: "Қазақша" }
+        ];
+
+        window.UK_FLAGS_SVG = {
+            tr: '<svg class="uk-flag-svg" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#E30A17"/><circle cx="12.5" cy="10" r="5" fill="#FFF"/><circle cx="13.8" cy="10" r="4" fill="#E30A17"/><polygon points="18.2,10 20.8,9.1 19.2,11.3 19.2,8.7 20.8,10.9" fill="#FFF"/></svg>',
+            ar: '<svg class="uk-flag-svg" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#006C35"/><rect x="6" y="7" width="18" height="2.4" rx="1.2" fill="#FFF"/><rect x="8" y="12.2" width="14" height="1.5" rx="0.7" fill="#FFF"/></svg>',
+            en: '<svg class="uk-flag-svg" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#012169"/><path d="M0,0 L30,20 M30,0 L0,20" stroke="#FFF" stroke-width="3.6"/><path d="M0,0 L30,20 M30,0 L0,20" stroke="#C8102E" stroke-width="1.8"/><path d="M15,0 V20 M0,10 H30" stroke="#FFF" stroke-width="5.5"/><path d="M15,0 V20 M0,10 H30" stroke="#C8102E" stroke-width="3.2"/></svg>',
+            ru: '<svg class="uk-flag-svg" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="6.7" y="0" fill="#FFF"/><rect width="30" height="6.7" y="6.7" fill="#0039A6"/><rect width="30" height="6.6" y="13.4" fill="#D52B1E"/></svg>',
+            es: '<svg class="uk-flag-svg" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#AA151B"/><rect width="30" height="10" y="5" fill="#F1BF00"/><rect width="3.5" height="5" x="7" y="7.5" rx="0.8" fill="#AA151B"/></svg>',
+            ku: '<svg class="uk-flag-svg" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="6.7" y="0" fill="#ED2024"/><rect width="30" height="6.7" y="6.7" fill="#FFF"/><rect width="30" height="6.6" y="13.4" fill="#278E43"/><circle cx="15" cy="10" r="3.4" fill="#FEBD11"/></svg>',
+            zh: '<svg class="uk-flag-svg" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#DE2910"/><circle cx="6.5" cy="6.5" r="2.6" fill="#FFDE00"/><circle cx="11.5" cy="3.5" r="0.9" fill="#FFDE00"/><circle cx="13" cy="6" r="0.9" fill="#FFDE00"/><circle cx="13" cy="9" r="0.9" fill="#FFDE00"/><circle cx="11.2" cy="11.2" r="0.9" fill="#FFDE00"/></svg>',
+            az: '<svg class="uk-flag-svg" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="6.7" y="0" fill="#00B5E2"/><rect width="30" height="6.7" y="6.7" fill="#EF3340"/><rect width="30" height="6.6" y="13.4" fill="#509E2F"/><circle cx="14.2" cy="10" r="2.3" fill="#FFF"/><circle cx="15" cy="10" r="1.8" fill="#EF3340"/><circle cx="17.2" cy="10" r="1" fill="#FFF"/></svg>',
+            ka: '<svg class="uk-flag-svg" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#FFF"/><path d="M15,0 V20 M0,10 H30" stroke="#FF0000" stroke-width="4"/><g fill="#FF0000"><rect x="6.5" y="3" width="1.6" height="4"/><rect x="5.3" y="4.2" width="4" height="1.6"/><rect x="21.9" y="3" width="1.6" height="4"/><rect x="20.7" y="4.2" width="4" height="1.6"/><rect x="6.5" y="13" width="1.6" height="4"/><rect x="5.3" y="14.2" width="4" height="1.6"/><rect x="21.9" y="13" width="1.6" height="4"/><rect x="20.7" y="14.2" width="4" height="1.6"/></g></svg>',
+            fa: '<svg class="uk-flag-svg" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="6.7" y="0" fill="#239F40"/><rect width="30" height="6.7" y="6.7" fill="#FFF"/><rect width="30" height="6.6" y="13.4" fill="#DA0000"/><circle cx="15" cy="10" r="2" fill="#DA0000"/></svg>',
+            kk: '<svg class="uk-flag-svg" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#00AFCA"/><circle cx="15" cy="9.5" r="3.4" fill="#FEC50C"/><rect x="2.2" y="2" width="1.8" height="16" rx="0.6" fill="#FEC50C"/></svg>'
+        };
+
+        window.renderFlagSvgs = function() {
+            document.querySelectorAll('[data-flag-svg]').forEach(el => {
+                const code = el.getAttribute('data-flag-svg');
+                if (code && window.UK_FLAGS_SVG[code]) {
+                    el.innerHTML = window.UK_FLAGS_SVG[code];
+                }
+            });
+        };
+
+        window.renderCustomLangMenu = function(activeCode) {
+            const menuEl = document.getElementById('uk-lang-menu');
+            const curFlagEl = document.getElementById('uk-lang-current-flag');
+            const curLblEl = document.getElementById('uk-lang-current-label');
+            const currentObj = window.UK_LANG_LIST.find(l => l.code === activeCode) || window.UK_LANG_LIST[0];
+
+            if (curFlagEl) curFlagEl.innerHTML = window.UK_FLAGS_SVG[currentObj.code] || '';
+            if (curLblEl) curLblEl.textContent = currentObj.label;
+
+            if (menuEl) {
+                menuEl.innerHTML = window.UK_LANG_LIST.map(item => `
+                    <button type="button" role="option" aria-selected="${item.code === currentObj.code}"
+                        onclick="window.selectLanguageFromMenu('${item.code}')"
+                        class="uk-lang-option ${item.code === currentObj.code ? 'active' : ''}">
+                        <span class="inline-flex items-center gap-2">
+                            ${window.UK_FLAGS_SVG[item.code] || ''}
+                            <span>${item.label}</span>
+                        </span>
+                        ${item.code === currentObj.code ? '<i class="fas fa-check text-[10px] text-brand-gold"></i>' : ''}
+                    </button>`).join('');
+            }
+        };
+
+        window.toggleLangMenu = function(ev) {
+            if (ev) ev.stopPropagation();
+            const menuEl = document.getElementById('uk-lang-menu');
+            const trigEl = document.getElementById('uk-lang-trigger');
+            if (!menuEl) return;
+            const willOpen = !menuEl.classList.contains('open');
+            menuEl.classList.toggle('open', willOpen);
+            if (trigEl) trigEl.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+        };
+
+        window.closeLangMenu = function() {
+            const menuEl = document.getElementById('uk-lang-menu');
+            const trigEl = document.getElementById('uk-lang-trigger');
+            if (menuEl) menuEl.classList.remove('open');
+            if (trigEl) trigEl.setAttribute('aria-expanded', 'false');
+        };
+
+        window.selectLanguageFromMenu = function(code) {
+            window.closeLangMenu();
+            window.changeLanguage(code);
+        };
+
+        document.addEventListener('click', (ev) => {
+            const dd = document.getElementById('uk-lang-dropdown');
+            if (dd && !dd.contains(ev.target)) window.closeLangMenu();
+        });
+
+        // =========================================================================
+        // قواميس اللغات الـ 11 الكاملة (100% تغطية لكل عناصر الواجهة والسياسات والخريطة)
+        // =========================================================================
         const BASE_TR_DICT = {
+            page_title: "UcuzaKal Türkiye | Seçkin Otel & Uçuş Fırsatları",
             google_login: "Gmail Girişi",
             nav_journal: "Seyahat Dergisi",
             explore_all_blog: "Tüm Seyahat Rehberlerini Keşfet",
@@ -2973,6 +3340,18 @@
             about_heading: "Biz Kimiz?",
             about_text_1: "UcuzaKal Türkiye; Türkiye'nin en seçkin rotalarında, eşsiz konaklama ve uçuş fırsatlarını sizin için özenle bir araya getiren bağımsız bir seyahat platformudur.",
             about_text_2: "Titizlikle derlenen her bir rota, seyahatinizin unutulmaz bir deneyim olarak kalması için tasarlanmıştır.",
+            about_partner_note: "UcuzaKal, Travelpayouts iş ortaklarının otel ve uçuş fiyatlarını karşılaştırır; bilet satışı yapmaz ve rezervasyon için doğrudan resmi ortak sitelerine yönlendirir.",
+            official_contact_label: "Resmi İletişim:",
+            footer_disclosure_short: "Şeffaflık Bildirimi: UcuzaKal Türkiye, Travelpayouts iş ortaklarının otel ve uçuş fiyatlarını karşılaştıran bağımsız bir platformdur. Bilet satışı yapmaz; rezervasyonlar ek ücret olmadan resmi iş ortağı sitelerinde tamamlanır ve satış ortaklığı komisyonu kazanılabilir.",
+            legal_disclosure: "Ortaklık Bildirimi",
+            legal_privacy: "Gizlilik Politikası",
+            legal_terms: "Kullanım Şartları",
+            legal_cookies: "Çerez Politikası",
+            legal_contact: "İletişim",
+            map_btn_streets: "Harita",
+            map_btn_satellite: "Uydu",
+            map_btn_audio: "Ses",
+            map_btn_muted: "Sessiz",
             ratings_heading: "İzlenimlerinizi Paylaşın",
             review_name_placeholder: "Adınız Soyadınız",
             review_text_placeholder: "Düşünceleriniz...",
@@ -3068,6 +3447,7 @@
         };
 
         const BASE_AR_DICT = {
+            page_title: "UcuzaKal Türkiye | أفضل عروض الفنادق والطيران في تركيا",
             google_login: "دخول Gmail",
             nav_journal: "المجلة السياحية",
             explore_all_blog: "تصفّح جميع مقالات المجلة السياحية",
@@ -3125,6 +3505,18 @@
             about_heading: "من نحن؟",
             about_text_1: "منصة UcuzaKal Türkiye هي مستشارك السياحي المستقل لاقتناص أفضل عروض الفنادق وتذاكر الطيران الموثّقة في تركيا وإليها.",
             about_text_2: "يتم فحص وتحديث كل صفقة بعناية لضمان وصولك مباشرة إلى صفحة الحجز الرسمية بأعلى توفير وأقل جهد.",
+            about_partner_note: "تقوم منصة UcuzaKal بمقارنة أسعار الفنادق وتذاكر الطيران لشركاء Travelpayouts المعتمدين؛ ولا تبيع تذاكر مباشرة بل تحوّلك بأمان إلى الموقع الرسمي للشريك دون أي رسوم إضافية.",
+            official_contact_label: "البريد الرسمي للتواصل:",
+            footer_disclosure_short: "إفصاح الشفافية: منصة UcuzaKal Türkiye موقع مستقل لمقارنة أسعار الفنادق وتذاكر الطيران عبر شركاء Travelpayouts المعتمدين. لا نبيع تذاكر ولا نستقبل أموال الحجز مباشرة؛ يتم الحجز لدى الشريك الرسمي بنفس السعر وقد نحصل على عمولة شراكة دون أي تكلفة إضافية عليك.",
+            legal_disclosure: "إفصاح الشراكة",
+            legal_privacy: "سياسة الخصوصية",
+            legal_terms: "شروط الاستخدام",
+            legal_cookies: "سياسة الكوكيز",
+            legal_contact: "تواصل معنا",
+            map_btn_streets: "خريطة",
+            map_btn_satellite: "قمر صناعي",
+            map_btn_audio: "الصوت",
+            map_btn_muted: "صامت",
             ratings_heading: "شاركنا تجربتك وانطباعك",
             review_name_placeholder: "الاسم الكامل",
             review_text_placeholder: "اكتب رأيك في خدماتنا...",
@@ -3220,6 +3612,7 @@
         };
 
         const BASE_EN_DICT = {
+            page_title: "UcuzaKal Türkiye | Elite Hotel & Flight Deals",
             google_login: "Gmail Login",
             nav_journal: "Travel Journal",
             explore_all_blog: "Explore All Travel Guides",
@@ -3277,6 +3670,18 @@
             about_heading: "Who We Are",
             about_text_1: "UcuzaKal Türkiye is your independent AI-powered travel platform curating verified hotel stays and live flight fares to and within Turkey.",
             about_text_2: "Every single deal is verified with direct 1-click official partner booking.",
+            about_partner_note: "UcuzaKal compares hotel and flight prices across verified Travelpayouts partners; we do not sell tickets directly and redirect you to official partner websites at no extra cost.",
+            official_contact_label: "Official Contact:",
+            footer_disclosure_short: "Transparency Disclosure: UcuzaKal Türkiye is an independent price-comparison platform for verified Travelpayouts travel partners. We do not sell tickets or process booking payments directly; bookings are completed on official partner sites at the same price, and we may earn an affiliate commission.",
+            legal_disclosure: "Affiliate Disclosure",
+            legal_privacy: "Privacy Policy",
+            legal_terms: "Terms of Use",
+            legal_cookies: "Cookie Policy",
+            legal_contact: "Contact Us",
+            map_btn_streets: "Map",
+            map_btn_satellite: "Satellite",
+            map_btn_audio: "Audio",
+            map_btn_muted: "Muted",
             ratings_heading: "Share Your Experience",
             review_name_placeholder: "Your Full Name",
             review_text_placeholder: "Share your thoughts...",
@@ -3372,6 +3777,7 @@
         };
 
         const BASE_RU_DICT = Object.assign({}, BASE_EN_DICT, {
+            page_title: "UcuzaKal Türkiye | Лучшие отели и авиабилеты в Турцию",
             google_login: "Вход Gmail",
             nav_journal: "Журнал",
             explore_all_blog: "Все гиды и статьи журнала",
@@ -3389,17 +3795,66 @@
             t_resort: "Курорты (Resort)",
             t_apart: "Апарт-отели",
             c_vibe: "Стиль отдыха",
+            vibe_luxury: "Люкс-курорт и СПА",
+            vibe_family: "Семейный отдых",
+            vibe_romantic: "Медовый месяц / Романтика",
+            vibe_nature: "Природа и шале",
+            vibe_beach: "Пляж и море",
+            vibe_thermal: "Термальные источники",
+            vibe_city: "Центр города и шопинг",
             c_dest: "Город / Регион",
             c_all_tr: "Вся Турция",
             opt_badge: "(Необязательно)",
             btn_hotel: "Найти отель",
             btn_resort: "Найти курорт",
             btn_apart: "Найти апартаменты",
+            total_est: "Примерный общий бюджет:",
+            guests_label: "Гостей",
+            days_label: "Дней",
+            dir_world_to_tr: "Направление: Выбранные страны ✈️ Турция",
+            dir_swap_hint: "(Поменять направление)",
+            f_from: "Откуда (Вылет)",
+            f_to: "Куда (Прилёт)",
+            f_country_label: "Страна",
+            f_city_label: "Город / Регион",
+            f_airport_label: "Название аэропорта",
+            f_budget: "Ваш бюджет (USD)",
+            f_class: "Класс перелёта",
+            class_eco: "Эконом",
+            class_prem: "Премиум-эконом",
+            class_bus: "Бизнес-класс",
+            class_first: "Первый класс",
+            f_airline: "Авиакомпания",
             btn_flight: "Найти авиабилет",
+            hotels_sub: "ОСОБАЯ ПОДБОРКА",
             hotels_heading: "Лучшие отели",
+            flights_sub: "ВЫГОДНЫЕ ПЕРЕЛЁТЫ",
             flights_heading: "Выгодные авиабилеты",
+            blog_sub: "ГИД ПУТЕШЕСТВЕННИКА",
             blog_heading: "Журнал путешествий по Турции",
+            about_heading: "Кто мы?",
+            about_text_1: "UcuzaKal Türkiye — независимая туристическая платформа с умным поиском проверенных отелей и выгодных авиабилетов в Турцию и по всей стране.",
+            about_text_2: "Каждое предложение проходит проверку и ведёт напрямую на официальную страницу бронирования партнёра.",
+            about_partner_note: "UcuzaKal сравнивает цены на отели и авиабилеты у проверенных партнёров Travelpayouts; мы не продаём билеты напрямую и перенаправляем вас на официальные сайты партнёров без доплат.",
+            official_contact_label: "Официальный контакт:",
+            footer_disclosure_short: "Заявление о прозрачности: UcuzaKal Türkiye — независимый сервис сравнения цен на отели и авиабилеты среди партнёров Travelpayouts. Мы не продаём билеты и не принимаем оплату напрямую; бронирование происходит на официальных сайтах партнёров по той же цене, при этом мы можем получать партнёрскую комиссию.",
+            legal_disclosure: "Партнёрское раскрытие",
+            legal_privacy: "Политика конфиденциальности",
+            legal_terms: "Условия использования",
+            legal_cookies: "Политика Cookies",
+            legal_contact: "Контакты",
+            map_btn_streets: "Карта",
+            map_btn_satellite: "Спутник",
+            map_btn_audio: "Звук",
+            map_btn_muted: "Без звука",
+            ratings_heading: "Поделитесь впечатлением",
+            review_name_placeholder: "Ваше имя",
+            review_text_placeholder: "Ваш отзыв...",
+            submit_review_btn: "Отправить",
+            review_success: "Спасибо за ваш отзыв!",
             starting_from: "Цены от",
+            no_deals_text: "Обновляем проверенные предложения...",
+            no_articles_text: "Загружаем статьи журнала...",
             read_more: "Читать статью",
             close_reader: "Закрыть",
             back_to_site: "На главную",
@@ -3411,12 +3866,22 @@
             editorial_tag: "ВЫБОР РЕДАКЦИИ",
             prev_articles: "Назад",
             next_articles: "Далее",
+            global_channels: "Наши официальные каналы",
             acc_tr: "Турецкий",
             acc_ru: "Русский",
             acc_ar: "Арабский",
+            rights: "Все права защищены • UcuzaKal Türkiye",
+            sign_out_prompt: "Выйти из аккаунта Google?",
+            signed_in_msg: "Вы успешно вошли через Google",
+            signed_out_msg: "Вы вышли из аккаунта",
             book_deal_btn: "Перейти к бронированию",
             btn_book_klook: "Открыть в Klook",
             btn_book_kayak: "Открыть в KKday",
+            total_stay: "Итого примерно:",
+            per_night: "/ ночь",
+            live_price_badge: "Актуальная цена",
+            readiness_prefix: "Готовность поездки:",
+            readiness_complete: "🎉 Ваша поездка готова на 100%!",
             err_hotel_missing_fields: "Пожалуйста, укажите бюджет за ночь, количество дней и количество гостей.",
             err_hotel_no_deals: "Сейчас нет подходящих предложений по вашему запросу. Пожалуйста, зайдите чуть позже.",
             low_budget_warn: "Ваш бюджет ($USER) ниже минимальной рыночной цены в этом городе. Реальная цена от $MARKET / ночь (Итого ~$TOTAL).",
@@ -3433,7 +3898,14 @@
             spotlight_copy_link: "Копировать ссылку",
             spotlight_book_now: "Забронировать напрямую",
             spotlight_copied: "Постоянная ссылка скопирована!",
-            spotlight_save_tag: "СКИДКА"
+            spotlight_active_banner: "✅ Проверенное активное предложение — прямое бронирование",
+            spotlight_archived_banner: "📌 Проверенное предложение из архива — ссылка активна",
+            spotlight_expired_banner: "⚡ Предыдущее предложение завершено — подобрано актуальное на сегодня:",
+            spotlight_cross_hotel: "Ищете проверенный отель в этом городе?",
+            spotlight_cross_flight: "Ищете выгодный авиабилет в этот город?",
+            spotlight_cross_btn: "Смотреть",
+            spotlight_save_tag: "СКИДКА",
+            share_btn_title: "Копировать постоянную ссылку"
         });
 
         window.TRANSLATIONS = {
@@ -3442,15 +3914,35 @@
             en: BASE_EN_DICT,
             ru: BASE_RU_DICT,
             es: Object.assign({}, BASE_EN_DICT, {
+                page_title: "UcuzaKal Türkiye | Ofertas de Hoteles y Vuelos en Turquía",
+                google_login: "Acceder con Gmail",
                 nav_journal: "Revista",
                 explore_all_blog: "Explorar Todas las Guías",
                 hero_title: "Descubre las Mejores Rutas de Turquía",
+                hero_subtitle: "Alojamientos exclusivos y vuelos verificados en los destinos más emblemáticos de Turquía.",
                 smart_hub_title: "Tu Asistente Inteligente de Viajes",
+                smart_hub_sub: "Diseña tu plan de vacaciones y vuelos a Turquía con precios reales de mercado.",
                 tab_hotel: "Hoteles", tab_flight: "Vuelos",
-                c_guests: "Número de Personas",
-                btn_hotel: "Buscar Hotel", btn_flight: "Buscar Vuelo",
-                hotels_heading: "Ofertas de Hoteles", flights_heading: "Vuelos Verificados",
-                close_reader: "Cerrar", back_to_site: "Volver",
+                c_budget: "Presupuesto (por noche USD)", c_days: "Duración (Días)", c_guests: "Número de Personas",
+                c_type: "Tipo de Alojamiento", t_hotel: "Hoteles", t_resort: "Resorts", t_apart: "Apartahoteles",
+                c_vibe: "Estilo de Viaje", c_dest: "Destino", c_all_tr: "Toda Turquía", opt_badge: "(Opcional)",
+                btn_hotel: "Buscar Hotel", btn_resort: "Buscar Resort", btn_apart: "Buscar Apartamento", btn_flight: "Buscar Vuelo",
+                f_from: "Desde (Salida)", f_to: "Hacia (Llegada)", f_country_label: "País", f_city_label: "Ciudad",
+                f_airport_label: "Aeropuerto", f_budget: "Presupuesto (USD)", f_class: "Clase", f_airline: "Aerolínea",
+                hotels_sub: "SELECCIÓN EXCLUSIVA", hotels_heading: "Ofertas de Hoteles",
+                flights_sub: "VUELOS INTELIGENTES", flights_heading: "Vuelos Verificados",
+                blog_sub: "GUÍA DE VIAJE", blog_heading: "Diario de Viajes de Turquía",
+                about_heading: "¿Quiénes Somos?",
+                about_partner_note: "UcuzaKal compara precios de hoteles y vuelos entre socios verificados de Travelpayouts; no vendemos billetes directamente.",
+                official_contact_label: "Contacto Oficial:",
+                footer_disclosure_short: "Divulgación de Transparencia: UcuzaKal Türkiye es una plataforma independiente que compara precios de socios de Travelpayouts. Las reservas se completan en los sitios oficiales sin costo adicional.",
+                legal_disclosure: "Divulgación de Afiliados", legal_privacy: "Privacidad", legal_terms: "Términos", legal_cookies: "Cookies", legal_contact: "Contacto",
+                map_btn_streets: "Mapa", map_btn_satellite: "Satélite", map_btn_audio: "Audio", map_btn_muted: "Silencio",
+                ratings_heading: "Comparte tu Experiencia", review_name_placeholder: "Tu Nombre", review_text_placeholder: "Tus comentarios...", submit_review_btn: "Enviar",
+                starting_from: "Desde", read_more: "Leer Guía", close_reader: "Cerrar", back_to_site: "Volver", share_article: "Compartir",
+                global_channels: "Nuestros Canales Oficiales", acc_tr: "Turco", acc_ru: "Ruso", acc_ar: "Árabe",
+                rights: "Todos los derechos reservados • UcuzaKal Türkiye",
+                book_deal_btn: "Reservar",
                 redirect_badge: "SOCIO OFICIAL VERIFICADO • UCUZAKAL",
                 redirect_title_hotel: "Redirigiéndote a la página oficial de reserva de hotel...",
                 redirect_title_flight: "Redirigiéndote a la página oficial de reserva de vuelos...",
@@ -3458,82 +3950,433 @@
                 spotlight_book_now: "Reservar Directamente", spotlight_copy_link: "Copiar Enlace"
             }),
             ku: Object.assign({}, BASE_TR_DICT, {
+                page_title: "UcuzaKal Türkiye | Derfetên Otêl û Firînê",
+                google_login: "Têketina Gmail",
                 nav_journal: "Kovara Geştê",
                 explore_all_blog: "Hemû Rêberên Geştê Bibîne",
                 hero_title: "Rêyên Herî Baş ên Tirkiyeyê Bibînin",
+                hero_subtitle: "Derfetên otêl û bilêtên firînê yên herî baş li bajarên herî xweşik ên Tirkiyeyê.",
                 smart_hub_title: "Alîkarê Geştyariyê yê Jîr",
+                smart_hub_sub: "Plana betlaneya xwe û firîna xwe di çend saniyan de amade bikin.",
                 tab_hotel: "Alîkarê Otêlan", tab_flight: "Alîkarê Firînê",
-                btn_hotel: "Otêl Bibîne", btn_flight: "Firînê Bibîne",
-                close_reader: "Bigire", back_to_site: "Vegere"
+                c_budget: "Budceya We (Şevek USD)", c_days: "Hejmara Rojan", c_guests: "Hejmara Kesan",
+                c_dest: "Herêma Armanc", c_all_tr: "Hemû Tirkiye",
+                btn_hotel: "Otêl Bibîne", btn_resort: "Resort Bibîne", btn_apart: "Apart Bibîne", btn_flight: "Firînê Bibîne",
+                hotels_heading: "Derfetên Otêlan", flights_heading: "Firînên Taybet", blog_heading: "Rojnameya Geşta Tirkiyeyê",
+                about_heading: "Em Kî Ne?", official_contact_label: "Têkiliya Fermî:",
+                legal_disclosure: "Agahdariya Hevkariyê", legal_privacy: "Siyaseta Nepenîtiyê", legal_terms: "Mercên Bikaranînê", legal_cookies: "Çerez", legal_contact: "Têkilî",
+                map_btn_streets: "Nexşe", map_btn_satellite: "Satelayt", map_btn_audio: "Deng", map_btn_muted: "Bêdeng",
+                ratings_heading: "Nêrîna Xwe Parve Bikin", submit_review_btn: "Bişîne",
+                close_reader: "Bigire", back_to_site: "Vegere Malperê", global_channels: "Kanalên Me yên Fermî"
             }),
             zh: Object.assign({}, BASE_EN_DICT, {
+                page_title: "UcuzaKal Türkiye | 土耳其精选酒店与机票优惠",
+                google_login: "Gmail 登录",
                 nav_journal: "旅行杂志",
                 explore_all_blog: "浏览全部旅行指南",
                 hero_title: "奢华探索土耳其精选目的地",
+                hero_subtitle: "为您精选土耳其热门目的地的优质酒店、度假村与特价机票。",
                 smart_hub_title: "智能AI旅行管家",
+                smart_hub_sub: "几秒钟内为您定制基于真实市场价格的土耳其住宿与航班方案。",
                 tab_hotel: "酒店助手", tab_flight: "机票助手",
-                btn_hotel: "查找酒店", btn_flight: "查找航班",
-                close_reader: "关闭", back_to_site: "返回首页"
+                c_budget: "每晚预算 (USD)", c_days: "入住天数", c_guests: "入住人数",
+                c_type: "住宿类型", t_hotel: "酒店", t_resort: "度假村", t_apart: "公寓酒店",
+                c_vibe: "旅行风格", c_dest: "目标城市", c_all_tr: "土耳其全境", opt_badge: "(选填)",
+                btn_hotel: "查找酒店", btn_resort: "查找度假村", btn_apart: "查找公寓", btn_flight: "查找航班",
+                f_from: "出发地", f_to: "目的地", f_country_label: "国家", f_city_label: "城市",
+                f_airport_label: "机场名称", f_budget: "预算 (USD)", f_class: "舱位等级", f_airline: "航空公司",
+                hotels_sub: "精选住宿", hotels_heading: "精选酒店优惠",
+                flights_sub: "特价航班", flights_heading: "直飞特价机票",
+                blog_sub: "旅行指南", blog_heading: "土耳其旅行攻略",
+                about_heading: "关于我们",
+                about_partner_note: "UcuzaKal 对比 Travelpayouts 官方合作伙伴的酒店与机票价格；我们不直接售票，预订将在官方合作网站完成。",
+                official_contact_label: "官方联系邮箱：",
+                footer_disclosure_short: "透明声明：UcuzaKal Türkiye 是独立的旅游比价平台，对比 Travelpayouts 合作伙伴价格。我们不直接售票，预订在官方合作网站以相同价格完成，我们可能获得联盟佣金。",
+                legal_disclosure: "联盟披露", legal_privacy: "隐私政策", legal_terms: "使用条款", legal_cookies: "Cookie 政策", legal_contact: "联系我们",
+                map_btn_streets: "地图", map_btn_satellite: "卫星", map_btn_audio: "声音", map_btn_muted: "静音",
+                ratings_heading: "分享您的体验", review_name_placeholder: "您的姓名", review_text_placeholder: "写下您的评价...", submit_review_btn: "提交",
+                starting_from: "起价", read_more: "阅读全文", close_reader: "关闭", back_to_site: "返回首页", share_article: "分享",
+                global_channels: "我们的全球官方频道", acc_tr: "土耳其语", acc_ru: "俄语", acc_ar: "阿拉伯语",
+                book_deal_btn: "官方预订", rights: "保留所有权利 • UcuzaKal Türkiye"
             }),
             az: Object.assign({}, BASE_TR_DICT, {
+                page_title: "UcuzaKal Türkiye | Seçkin Otel və Uçuş Fürsətləri",
+                google_login: "Gmail Girişi",
                 nav_journal: "Səyahət Jurnalı",
                 explore_all_blog: "Bütün Səyahət Bələdçilərini Kəşf Et",
                 hero_title: "Türkiyənin Seçkin Marşrutlarını Kəşf Edin",
+                hero_subtitle: "Türkiyənin ən sevilən şəhərlərində seçilmiş otel və aviabilet fürsətləri.",
                 smart_hub_title: "Ağıllı Səyahət Köməkçiniz",
+                smart_hub_sub: "Real bazar qiymətləri ilə otel və uçuş planınızı saniyələr içində hazırlayın.",
                 tab_hotel: "Otel Köməkçisi", tab_flight: "Uçuş Köməkçisi",
-                btn_hotel: "Otel Tap", btn_flight: "Uçuşumu Tap"
+                btn_hotel: "Otel Tap", btn_resort: "Kurort Tap", btn_apart: "Apart Tap", btn_flight: "Uçuşumu Tap",
+                hotels_heading: "Seçilmiş Otel Fürsətləri", flights_heading: "Sərfəli Aviabiletlər", blog_heading: "Türkiyə Səyahət Bələdçisi",
+                about_heading: "Biz Kimik?", official_contact_label: "Rəsmi Əlaqə:",
+                legal_disclosure: "Tərəfdaşlıq Bildirişi", legal_privacy: "Məxfilik Siyasəti", legal_terms: "İstifadə Şərtləri", legal_cookies: "Çərəz Siyasəti", legal_contact: "Əlaqə",
+                map_btn_streets: "Xəritə", map_btn_satellite: "Peyk", map_btn_audio: "Səs", map_btn_muted: "Səssiz",
+                global_channels: "Rəsmi Kanallarımız", rights: "Bütün hüquqlar qorunur • UcuzaKal Türkiye"
             }),
             ka: Object.assign({}, BASE_EN_DICT, {
+                page_title: "UcuzaKal Türkiye | თურქეთის საუკეთესო სასტუმროები და ფრენები",
+                google_login: "Gmail შესვლა",
                 nav_journal: "ჟურნალი",
                 explore_all_blog: "ყველა გზამკვლევის ნახვა",
                 hero_title: "აღმოაჩინეთ თურქეთის საუკეთესო მარშრუტები",
+                hero_subtitle: "შერჩეული სასტუმროები, კურორტები და ავიაბილეთები თურქეთის საუკეთესო მიმართულებებზე.",
                 smart_hub_title: "ჭკვიანი მოგზაურობის ასისტენტი",
+                smart_hub_sub: "დაგეგმეთ თქვენი მოგზაურობა თურქეთში რეალური საბაზრო ფასებით.",
                 tab_hotel: "სასტუმროები", tab_flight: "ავიაბილეთები",
-                btn_hotel: "სასტუმროს ძებნა", btn_flight: "ფრენის ძებნა"
+                btn_hotel: "სასტუმროს ძებნა", btn_flight: "ფრენის ძებნა",
+                hotels_heading: "რჩეული სასტუმროები", flights_heading: "ავიაბილეთების შეთავაზებები", blog_heading: "მოგზაურობის ჟურნალი",
+                about_heading: "ჩვენ შესახებ", official_contact_label: "ოფიციალური ელფოსტა:",
+                legal_disclosure: "პარტნიორობის გამჟღავნება", legal_privacy: "კონფიდენციალურობა", legal_terms: "წესები", legal_cookies: "ქუქი-ფაილები", legal_contact: "კონტაქტი",
+                map_btn_streets: "რუკა", map_btn_satellite: "სატელიტი", map_btn_audio: "ხმა", map_btn_muted: "ჩუმი",
+                close_reader: "დახურვა", back_to_site: "მთავარზე დაბრუნება", global_channels: "ჩვენი ოფიციალური არხები"
             }),
             fa: Object.assign({}, BASE_AR_DICT, {
+                page_title: "UcuzaKal Türkiye | بهترین هتل‌ها و پروازهای ترکیه",
                 google_login: "ورود با Gmail",
                 nav_journal: "مجله گردشگری",
                 explore_all_blog: "مشاهده تمام مقالات مجله گردشگری",
                 hero_title: "بهترین مسیرهای گردشگری ترکیه را کشف کنید",
+                hero_subtitle: "بهترین پیشنهادهای هتل، اقامتگاه و بلیط هواپیما در محبوب‌ترین شهرهای ترکیه.",
                 smart_hub_title: "دستیار هوشمند سفر ترکیه",
+                smart_hub_sub: "برنامه سفر و پرواز خود را با قیمت‌های واقعی بازار در چند ثانیه طراحی کنید.",
                 tab_hotel: "دستیار هتل", tab_flight: "دستیار پرواز",
-                c_guests: "تعداد نفرات",
-                btn_hotel: "جستجوی هتل", btn_flight: "جستجوی پرواز",
-                close_reader: "بستن", back_to_site: "بازگشت به سایت"
+                c_budget: "بودجه شما (هر شب دلار)", c_days: "تعداد روزها", c_guests: "تعداد نفرات",
+                c_type: "نوع اقامتگاه", t_hotel: "هتل‌ها", t_resort: "ریزورت‌ها", t_apart: "هتل‌آپارتمان",
+                c_vibe: "سبک سفر", c_dest: "شهر مقصد", c_all_tr: "سراسر ترکیه", opt_badge: "(اختیاری)",
+                btn_hotel: "جستجوی هتل", btn_resort: "جستجوی ریزورت", btn_apart: "جستجوی آپارتمان", btn_flight: "جستجوی پرواز",
+                f_from: "مبدا (حرکت)", f_to: "مقصد (ورود)", f_country_label: "کشور", f_city_label: "شهر",
+                f_airport_label: "نام فرودگاه", f_budget: "بودجه (دلار)", f_class: "کلاس پرواز", f_airline: "ایرلاین",
+                hotels_sub: "گزیده‌های ویژه", hotels_heading: "بهترین پیشنهادهای هتل",
+                flights_sub: "پروازهای به‌صرفه", flights_heading: "بهترین بلیط‌های پرواز",
+                blog_sub: "راهنمای سفر", blog_heading: "مجله گردشگری ترکیه",
+                about_heading: "درباره ما",
+                about_partner_note: "UcuzaKal قیمت هتل‌ها و پروازهای شرکای رسمی Travelpayouts را مقایسه می‌کند و بدون فروش مستقیم، شما را به سایت رسمی شریک هدایت می‌کند.",
+                official_contact_label: "ایمیل رسمی تماس:",
+                footer_disclosure_short: "شفافیت همکاری: UcuzaKal Türkiye یک پلتفرم مستقل برای مقایسه قیمت هتل و پرواز از طریق شرکای Travelpayouts است. رزرو بدون هزینه اضافی در سایت رسمی شریک انجام می‌شود.",
+                legal_disclosure: "شفافیت همکاری", legal_privacy: "حریم خصوصی", legal_terms: "شرایط استفاده", legal_cookies: "سیاست کوکی‌ها", legal_contact: "تماس با ما",
+                map_btn_streets: "نقشه", map_btn_satellite: "ماهواره", map_btn_audio: "صدا", map_btn_muted: "بی‌صدا",
+                ratings_heading: "تجربه خود را به اشتراک بگذارید", review_name_placeholder: "نام و نام خانوادگی", review_text_placeholder: "دیدگاه شما...", submit_review_btn: "ارسال",
+                starting_from: "شروع قیمت از", read_more: "مطالعه مقاله", close_reader: "بستن", back_to_site: "بازگشت به سایت", share_article: "اشتراک‌گذاری",
+                global_channels: "کانال‌های رسمی ما", acc_tr: "ترکی", acc_ru: "روسی", acc_ar: "عربی",
+                book_deal_btn: "رزرو رسمی", rights: "تمامی حقوق برای UcuzaKal Türkiye محفوظ است"
             }),
             kk: Object.assign({}, BASE_RU_DICT, {
+                page_title: "UcuzaKal Türkiye | Түркияның үздік қонақүйлері мен рейстері",
+                google_login: "Gmail кіру",
                 nav_journal: "Саяхат журналы",
                 explore_all_blog: "Барлық саяхат нұсқаулықтарын көру",
                 hero_title: "Түркияның үздік бағыттарын ашыңыз",
+                hero_subtitle: "Түркияның ең танымал қалаларындағы таңдаулы қонақүйлер мен тиімді әуе билеттері.",
                 smart_hub_title: "Ақылды AI саяхат көмекшісі",
+                smart_hub_sub: "Нақты нарықтық бағалармен демалыс пен ұшу жоспарыңызды бірнеше секундта құрыңыз.",
                 tab_hotel: "Қонақүйлер", tab_flight: "Әуе билеттері",
-                btn_hotel: "Қонақүй табу", btn_flight: "Рейс табу"
+                btn_hotel: "Қонақүй табу", btn_flight: "Рейс табу",
+                hotels_heading: "Үздік қонақүйлер", flights_heading: "Тиімді әуе билеттері", blog_heading: "Түркия саяхат журналы",
+                about_heading: "Біз кімбіз?", official_contact_label: "Ресми байланыс:",
+                legal_disclosure: "Серіктестік ақпараты", legal_privacy: "Құпиялылық саясаты", legal_terms: "Пайдалану шарттары", legal_cookies: "Cookie саясаты", legal_contact: "Байланыс",
+                map_btn_streets: "Карта", map_btn_satellite: "Спутник", map_btn_audio: "Дыбыс", map_btn_muted: "Дыбыссыз",
+                close_reader: "Жабу", back_to_site: "Басты бетке", global_channels: "Ресми арналарымыз",
+                rights: "Барлық құқықтар қорғалған • UcuzaKal Türkiye"
             })
         };
 
+        // =========================================================================
+        // نصوص صفحات الامتثال القانوني الرسمية (Travelpayouts + ucuzakalturkiye@gmail.com)
+        // =========================================================================
+        window.LEGAL_DOCS = {
+            ar: {
+                updated: "آخر تحديث: ديسمبر 2026 • منصة UcuzaKal Türkiye",
+                disclosure: {
+                    title: "إفصاح الشراكة التسويقية ومقارنة الأسعار",
+                    html: `
+                        <p>نلتزم في منصة <strong>UcuzaKal Türkiye</strong> بالشفافية الكاملة تجاه زوارنا في كل ما نعرضه من عروض فنادق ومنتجعات وتذاكر طيران.</p>
+                        <h2>1. كيف تعمل المنصة؟</h2>
+                        <p>منصة UcuzaKal هي أداة بحث ومقارنة مستقلة تجمع وتقارن أسعار الإقامة والطيران والخدمات السياحية المتوفرة عبر <strong>شركاء Travelpayouts المعتمدين</strong> ومزودي السفر الرسميين.</p>
+                        <h2>2. لا نبيع تذاكر ولا نستقبل أموالاً مباشرة</h2>
+                        <p>موقع UcuzaKal <strong>لا يبيع تذاكر طيران ولا غرف فندقية ولا يستقبل أي مدفوعات بنكية</strong>. عند النقر على أي عرض، يتم تحويلك مباشرة وبأمان إلى الموقع الرسمي للشريك المختار لإتمام حجزك بنفس السعر المعلن ودون أي رسوم إضافية علينا.</p>
+                        <h2>3. عمولة الشراكة (Affiliate Commission)</h2>
+                        <p>تحتوي بعض الروابط الخارجية في الموقع على وسوم إحالة رسمية ضمن برنامج الشراكة مع <strong>Travelpayouts</strong> (وتُوسم تقنياً بـ <code>rel="sponsored"</code>). عند إتمامك حجزاً عبر هذه الروابط، قد نحصل على عمولة تسويقية من مزود الخدمة، وهو ما يساعدنا على إبقاء المنصة والمستشار الذكي مجانيين بالكامل للزوار دون زيادة سنت واحد على سعر حجزك.</p>
+                    `
+                },
+                privacy: {
+                    title: "سياسة الخصوصية",
+                    html: `
+                        <p>تحترم منصة <strong>UcuzaKal Türkiye</strong> خصوصيتك وتلتزم بحماية بياناتك وفق أفضل المعايير الدولية لحماية البيانات.</p>
+                        <h2>1. البيانات التي نجمعها</h2>
+                        <ul>
+                            <li><strong>التصفح العادي:</strong> يمكنك استخدام الموقع ومقارنة الأسعار والمستشار الذكي بالكامل دون إنشاء حساب أو تقديم بيانات شخصية.</li>
+                            <li><strong>تسجيل الدخول عبر Google (اختياري):</strong> في حال اخترت تسجيل الدخول بحساب Gmail، نستخدم فقط الاسم والصورة والبريد لعرض ملفك الشخصي أو حفظ تقييمك داخل الموقع عبر خدمات Google Firebase الآمنة.</li>
+                            <li><strong>التقييمات والتواصل:</strong> البيانات التي تكتبها اختيارياً في نموذج التقييم أو عبر مراسلتنا على البريد الرسمي <strong>ucuzakalturkiye@gmail.com</strong>.</li>
+                        </ul>
+                        <h2>2. عدم جمع بيانات الدفع</h2>
+                        <p>لا نجمع ولا نخزّن أي أرقام بطاقات بنكية أو معلومات دفع؛ جميع عمليات الدفع والحجز تتم حصراً على المواقع الرسمية لشركاء <strong>Travelpayouts</strong> وتخضع لسياسات الخصوصية الخاصة بهم.</p>
+                        <h2>3. حقوقك وحذف البيانات</h2>
+                        <p>يحق لك في أي وقت طلب الاطلاع على أي بيانات تخصك أو حذفها نهائياً عبر إرسال رسالة إلى بريدنا الرسمي: <a href="mailto:ucuzakalturkiye@gmail.com" style="color:#D4AF37;font-weight:700;">ucuzakalturkiye@gmail.com</a>.</p>
+                    `
+                },
+                terms: {
+                    title: "شروط الاستخدام",
+                    html: `
+                        <p>باستخدامك لموقع <strong>UcuzaKal Türkiye</strong> فإنك توافق على الشروط التالية:</p>
+                        <ul>
+                            <li>الأسعار والعروض المعروضة في الموقع ومستشار السفر الذكي هي أسعار مرجعية ومقارنات قادمة من شركاء <strong>Travelpayouts</strong>، وقد تتغير لحظياً حسب التوافر والموسم لدى المزود الرسمي.</li>
+                            <li>العلاقة التعاقدية الخاصة بالحجز والإلغاء والاسترداد تتم مباشرة بين المسافر والمزود الرسمي الذي أُتم الحجز على موقعه.</li>
+                            <li>جميع تصميمات الموقع والمقالات الإرشادية المنشورة في المجلة السياحية محفوظة لمنصة UcuzaKal Türkiye ولا يجوز نسخها تجارياً دون إذن مسبق.</li>
+                        </ul>
+                    `
+                },
+                cookies: {
+                    title: "سياسة ملفات الارتباط (Cookies)",
+                    html: `
+                        <p>يستخدم موقع <strong>UcuzaKal Türkiye</strong> ملفات تخزين محلية خفيفة (<code>localStorage</code>) وملفات ارتباط محدودة من أجل:</p>
+                        <ul>
+                            <li>تذكّر لغتك المفضلة (العربية، التركية، الروسية، الإنجليزية وغيرها) ومظهر الموقع (الليلي أو النهاري).</li>
+                            <li>احتساب الإحالة بشكل صحيح عند انتقالك إلى أحد شركاء <strong>Travelpayouts</strong> لإتمام الحجز.</li>
+                            <li>يمكنك مسح أو تعطيل ملفات الارتباط في أي وقت من إعدادات متصفحك دون التأثير على تصفح العروض.</li>
+                        </ul>
+                    `
+                },
+                contact: {
+                    title: "من نحن وتواصل معنا",
+                    html: `
+                        <p>منصة <strong>UcuzaKal Türkiye</strong> هي بوابتك المستقلة للبحث ومقارنة أسعار الفنادق والمنتجعات وتذاكر الطيران في تركيا وإليها عبر شركاء <strong>Travelpayouts</strong> المعتمدين، مدعومة بمستشار سياحي ذكي ومجلة سفر متجددة.</p>
+                        <h2>تواصل معنا مباشرة</h2>
+                        <p>للاستفسارات، الملاحظات، طلبات الشراكة، أو طلبات الخصوصية وحذف البيانات، يسعدنا تواصلك عبر بريدنا الإلكتروني الرسمي الوحيد:</p>
+                        <p><strong>البريد الرسمي:</strong> <a href="mailto:ucuzakalturkiye@gmail.com" style="color:#D4AF37;font-weight:800;">ucuzakalturkiye@gmail.com</a></p>
+                        <p>نحرص على الرد على جميع الرسائل خلال 24 إلى 48 ساعة عمل.</p>
+                    `
+                }
+            },
+            tr: {
+                updated: "Son Güncelleme: Aralık 2026 • UcuzaKal Türkiye",
+                disclosure: {
+                    title: "Satış Ortaklığı ve Fiyat Karşılaştırma Bildirimi",
+                    html: `
+                        <p><strong>UcuzaKal Türkiye</strong> olarak ziyaretçilerimize sunduğumuz tüm otel, tatil köyü ve uçuş fırsatlarında tam şeffaflık ilkesiyle hareket ediyoruz.</p>
+                        <h2>1. Platform Nasıl Çalışır?</h2>
+                        <p>UcuzaKal, <strong>Travelpayouts</strong> ağındaki yetkili seyahat iş ortaklarının otel, uçak bileti ve seyahat hizmetleri fiyatlarını karşılaştıran bağımsız bir platformdur.</p>
+                        <h2>2. Doğrudan Satış veya Ödeme Alınmaz</h2>
+                        <p>UcuzaKal doğrudan bilet veya oda satışı yapmaz ve ödeme bilgisi toplamaz. Bir fırsata tıkladığınızda, hiçbir ek ücret ödemeden doğrudan ilgili resmi iş ortağının web sitesine yönlendirilirsiniz.</p>
+                        <h2>3. Satış Ortaklığı Komisyonu</h2>
+                        <p>Sitemizdeki dış bağlantılar <strong>Travelpayouts</strong> iş ortaklığı izleme bağlantıları içerebilir (<code>rel="sponsored"</code>). Bu bağlantılar üzerinden tamamladığınız rezervasyonlardan, ödeyeceğiniz fiyata hiçbir ek maliyet yansımaksızın iş ortaklığı komisyonu kazanabiliriz.</p>
+                    `
+                },
+                privacy: {
+                    title: "Gizlilik Politikası",
+                    html: `
+                        <p><strong>UcuzaKal Türkiye</strong>, ziyaretçilerinin gizliliğine önem verir ve kişisel verileri minimum düzeyde işler.</p>
+                        <h2>1. Toplanan Bilgiler</h2>
+                        <ul>
+                            <li>Siteyi ve akıllı seyahat asistanını herhangi bir üyelik veya kişisel veri paylaşmadan kullanabilirsiniz.</li>
+                            <li>İsteğe bağlı Google (Gmail) girişi yalnızca adınız, profil fotoğrafınız ve yorumlarınız için Google Firebase altyapısı üzerinden güvenli şekilde kullanılır.</li>
+                        </ul>
+                        <h2>2. Ödeme Bilgileri</h2>
+                        <p>Sitemiz kredi kartı veya banka bilgisi toplamaz. Rezervasyon ve ödeme işlemleri yalnızca <strong>Travelpayouts</strong> resmi iş ortaklarının sitelerinde gerçekleştirilir.</p>
+                        <h2>3. İletişim ve Veri Silme Hakları</h2>
+                        <p>Verilerinizle ilgili her türlü bilgi veya silme talebi için resmi e-posta adresimizden bize ulaşabilirsiniz: <a href="mailto:ucuzakalturkiye@gmail.com" style="color:#D4AF37;font-weight:700;">ucuzakalturkiye@gmail.com</a>.</p>
+                    `
+                },
+                terms: {
+                    title: "Kullanım Şartları",
+                    html: `
+                        <p><strong>UcuzaKal Türkiye</strong> web sitesini kullanarak aşağıdaki şartları kabul etmiş sayılırsınız:</p>
+                        <ul>
+                            <li>Gösterilen fiyatlar <strong>Travelpayouts</strong> iş ortaklarından alınan referans karşılaştırma fiyatlarıdır; nihai fiyat ve müsaitlik resmi iş ortağı sayfasında belirlenir.</li>
+                            <li>Rezervasyon, iptal ve iade süreçleri doğrudan rezervasyonu tamamladığınız iş ortağı kurumun sorumluluğundadır.</li>
+                            <li>Sitedeki tasarım ve seyahat rehberi içeriklerinin hakları UcuzaKal Türkiye'ye aittir.</li>
+                        </ul>
+                    `
+                },
+                cookies: {
+                    title: "Çerez (Cookie) Politikası",
+                    html: `
+                        <p>Sitemiz; dil tercihinizi, gece/gündüz tema ayarınızı hatırlamak ve <strong>Travelpayouts</strong> iş ortağı yönlendirmelerini doğru şekilde takip etmek amacıyla yerel depolama ve temel çerezler kullanır. Tarayıcı ayarlarınızdan çerezleri dilediğiniz zaman temizleyebilirsiniz.</p>
+                    `
+                },
+                contact: {
+                    title: "Hakkımızda ve İletişim",
+                    html: `
+                        <p><strong>UcuzaKal Türkiye</strong>, Türkiye içi ve Türkiye'ye yönelik otel ve uçuş fiyatlarını <strong>Travelpayouts</strong> yetkili iş ortakları üzerinden karşılaştıran bağımsız bir seyahat rehberi ve karşılaştırma platformudur.</p>
+                        <p>Her türlü soru, öneri, iş birliği veya gizlilik talebi için resmi e-posta adresimiz: <a href="mailto:ucuzakalturkiye@gmail.com" style="color:#D4AF37;font-weight:800;">ucuzakalturkiye@gmail.com</a></p>
+                    `
+                }
+            },
+            ru: {
+                updated: "Последнее обновление: Декабрь 2026 • UcuzaKal Türkiye",
+                disclosure: {
+                    title: "Партнёрское раскрытие и сравнение цен",
+                    html: `
+                        <p>Платформа <strong>UcuzaKal Türkiye</strong> придерживается полной прозрачности при публикации предложений по отелям и авиабилетам.</p>
+                        <h2>1. Как работает сервис</h2>
+                        <p>UcuzaKal — независимый сервис поиска и сравнения цен на отели, курорты, авиабилеты и туристические услуги среди проверенных партнёров сети <strong>Travelpayouts</strong>.</p>
+                        <h2>2. Прямое бронирование у официальных партнёров</h2>
+                        <p>Мы <strong>не продаём билеты и не принимаем оплату</strong> на сайте. При переходе по предложению вы попадаете напрямую на официальный сайт партнёра и бронируете по той же цене без скрытых наценок.</p>
+                        <h2>3. Партнёрская комиссия</h2>
+                        <p>Ссылки на предложения содержат партнёрские метки <strong>Travelpayouts</strong> (<code>rel="sponsored"</code>). При успешном бронировании мы можем получить комиссию от партнёра — это не увеличивает стоимость вашей поездки и позволяет поддерживать сервис бесплатным.</p>
+                    `
+                },
+                privacy: {
+                    title: "Политика конфиденциальности",
+                    html: `
+                        <p><strong>UcuzaKal Türkiye</strong> уважает вашу конфиденциальность. Вы можете пользоваться поиском и сравнением цен без регистрации.</p>
+                        <ul>
+                            <li>Вход через Google (по желанию) используется только для отображения имени и отправки отзывов через Google Firebase.</li>
+                            <li>Мы не собираем и не храним платёжные данные — оплата проходит исключительно на сайтах официальных партнёров <strong>Travelpayouts</strong>.</li>
+                            <li>По вопросам конфиденциальности и удаления данных пишите на: <a href="mailto:ucuzakalturkiye@gmail.com" style="color:#D4AF37;font-weight:700;">ucuzakalturkiye@gmail.com</a>.</li>
+                        </ul>
+                    `
+                },
+                terms: {
+                    title: "Условия использования",
+                    html: `
+                        <p>Цены, отображаемые на UcuzaKal Türkiye, носят информационно-справочный характер и предоставляются партнёрами <strong>Travelpayouts</strong>. Окончательная цена, условия отмены и возврата регулируются официальным поставщиком, у которого оформляется бронирование.</p>
+                    `
+                },
+                cookies: {
+                    title: "Политика файлов Cookie",
+                    html: `
+                        <p>Мы используем локальное хранилище браузера и базовые файлы cookie для сохранения выбранного языка, темы оформления и корректного учёта переходов к партнёрам <strong>Travelpayouts</strong>.</p>
+                    `
+                },
+                contact: {
+                    title: "О нас и контакты",
+                    html: `
+                        <p><strong>UcuzaKal Türkiye</strong> — независимая платформа для сравнения цен на отели и перелёты в Турцию через партнёров <strong>Travelpayouts</strong>.</p>
+                        <p>Официальная электронная почта для связи и поддержки: <a href="mailto:ucuzakalturkiye@gmail.com" style="color:#D4AF37;font-weight:800;">ucuzakalturkiye@gmail.com</a></p>
+                    `
+                }
+            },
+            en: {
+                updated: "Last Updated: December 2026 • UcuzaKal Türkiye",
+                disclosure: {
+                    title: "Affiliate & Price Comparison Disclosure",
+                    html: `
+                        <p>At <strong>UcuzaKal Türkiye</strong>, we believe in complete transparency regarding how we compare travel prices and sustain our free platform.</p>
+                        <h2>1. Independent Price Comparison</h2>
+                        <p>UcuzaKal compares hotel, resort, flight, and travel-essential prices across verified <strong>Travelpayouts</strong> partners and official travel providers.</p>
+                        <h2>2. No Direct Ticket Sales or Payment Processing</h2>
+                        <p>We <strong>do not sell tickets or process booking payments directly</strong>. Clicking any deal safely redirects you to the official partner website to complete your reservation at the same price with zero extra fees.</p>
+                        <h2>3. Affiliate Commission</h2>
+                        <p>Outbound deal links contain <strong>Travelpayouts</strong> partner tracking tags (marked <code>rel="sponsored"</code>). We may earn a commission when you complete a booking, at no additional cost to you.</p>
+                    `
+                },
+                privacy: {
+                    title: "Privacy Policy",
+                    html: `
+                        <p><strong>UcuzaKal Türkiye</strong> respects your privacy and minimizes data collection.</p>
+                        <ul>
+                            <li>You can browse deals and use the Smart Travel Concierge without creating an account.</li>
+                            <li>Optional Google Sign-In is used solely to display your profile and submit reviews securely via Google Firebase.</li>
+                            <li>We never collect payment or credit card details; all transactions occur directly on official <strong>Travelpayouts</strong> partner websites.</li>
+                            <li>To request data access or deletion at any time, contact: <a href="mailto:ucuzakalturkiye@gmail.com" style="color:#D4AF37;font-weight:700;">ucuzakalturkiye@gmail.com</a>.</li>
+                        </ul>
+                    `
+                },
+                terms: {
+                    title: "Terms of Use",
+                    html: `
+                        <p>Prices shown on UcuzaKal Türkiye are reference comparison rates sourced from <strong>Travelpayouts</strong> partners and may change based on live availability. All bookings, cancellations, and refunds are governed by the official partner website where your booking is completed.</p>
+                    `
+                },
+                cookies: {
+                    title: "Cookie Policy",
+                    html: `
+                        <p>We use lightweight browser storage and essential cookies to remember your selected language, dark/light theme preference, and ensure proper attribution when redirecting to <strong>Travelpayouts</strong> partners.</p>
+                    `
+                },
+                contact: {
+                    title: "About & Contact Us",
+                    html: `
+                        <p><strong>UcuzaKal Türkiye</strong> is an independent travel guide and price-comparison platform for verified <strong>Travelpayouts</strong> partners.</p>
+                        <p>Official support & legal email: <a href="mailto:ucuzakalturkiye@gmail.com" style="color:#D4AF37;font-weight:800;">ucuzakalturkiye@gmail.com</a></p>
+                    `
+                }
+            }
+        };
+
+        window.openLegalModal = function(tabName) {
+            const safeTab = ['disclosure', 'privacy', 'terms', 'cookies', 'contact'].includes(tabName) ? tabName : 'disclosure';
+            window.currentOpenLegalTab = safeTab;
+            const lang = document.documentElement.lang || 'tr';
+            const docLang = window.LEGAL_DOCS[lang] ? lang : (lang === 'fa' ? 'ar' : (lang === 'kk' ? 'ru' : (lang === 'az' || lang === 'ku' ? 'tr' : 'en')));
+            const pack = window.LEGAL_DOCS[docLang] || window.LEGAL_DOCS.en;
+            const doc = pack[safeTab] || pack.disclosure;
+
+            const modal = document.getElementById('legal-modal');
+            const titleEl = document.getElementById('legal-modal-title');
+            const updEl = document.getElementById('legal-modal-updated');
+            const bodyEl = document.getElementById('legal-modal-body');
+
+            if (titleEl) titleEl.textContent = doc.title;
+            if (updEl) updEl.textContent = pack.updated;
+            if (bodyEl) bodyEl.innerHTML = doc.html;
+
+            ['disclosure', 'privacy', 'terms', 'cookies', 'contact'].forEach(t => {
+                const btn = document.getElementById(`legal-tab-${t}`);
+                if (!btn) return;
+                if (t === safeTab) {
+                    btn.style.background = '#D4AF37';
+                    btn.style.color = '#050811';
+                    btn.style.borderColor = '#F3E5AB';
+                } else {
+                    btn.style.background = '';
+                    btn.style.color = '';
+                    btn.style.borderColor = '';
+                }
+            });
+
+            if (modal) {
+                modal.classList.add('active');
+                modal.scrollTop = 0;
+            }
+            document.body.style.overflow = 'hidden';
+
+            try {
+                const url = new URL(window.location.href);
+                url.searchParams.set('legal', safeTab);
+                window.history.replaceState({}, '', url.toString());
+            } catch (e) {}
+        };
+
+        window.hideLegalModal = function() {
+            window.currentOpenLegalTab = null;
+            const modal = document.getElementById('legal-modal');
+            if (modal) modal.classList.remove('active');
+            document.body.style.overflow = '';
+            try {
+                const url = new URL(window.location.href);
+                if (url.searchParams.has('legal')) {
+                    url.searchParams.delete('legal');
+                    window.history.replaceState({}, '', url.toString());
+                }
+            } catch (e) {}
+        };
+
         const CITY_QUICK_TRANSLATIONS = {
-            "Antalya":  { ar: "أنطاليا", ru: "Анталья", en: "Antalya", fa: "آنتالیا" },
-            "İstanbul": { ar: "إسطنبول", ru: "Стамбул", en: "Istanbul", fa: "استانبول" },
-            "Istanbul": { ar: "إسطنبول", ru: "Стамбул", en: "Istanbul", fa: "استانبول" },
-            "İzmir":    { ar: "إزمير", ru: "Измир", en: "Izmir", fa: "ازمیر" },
-            "Izmir":    { ar: "إزمير", ru: "Измир", en: "Izmir", fa: "ازمیر" },
-            "Bursa":    { ar: "بورصة", ru: "Бурса", en: "Bursa", fa: "بورسا" },
-            "Trabzon":  { ar: "طرابزون", ru: "Трабзон", en: "Trabzon", fa: "ترابزون" },
-            "Ankara":   { ar: "أنقرة", ru: "Анкара", en: "Ankara", fa: "آنکارا" },
-            "Bodrum":   { ar: "بودروم", ru: "Бодрум", en: "Bodrum", fa: "بدروم" },
-            "Muğla":    { ar: "موغلا", ru: "Мугла", en: "Mugla", fa: "موغلا" },
-            "Dalaman":  { ar: "دالامان", ru: "Даламан", en: "Dalaman", fa: "دالامان" },
-            "Moskova":  { ar: "موسكو", ru: "Москва", en: "Moscow", fa: "مسکو" },
-            "Riyad":    { ar: "الرياض", ru: "Эр-Рияд", en: "Riyadh", fa: "ریاض" },
-            "Cidde":    { ar: "جدة", ru: "Джидда", en: "Jeddah", fa: "جده" },
-            "Dubai":    { ar: "دبي", ru: "Дубай", en: "Dubai", fa: "دبی" },
-            "Doha":     { ar: "الدوحة", ru: "Доха", en: "Doha", fa: "دوحه" },
-            "Kuveyt":   { ar: "الكويت", ru: "Кувейт", en: "Kuwait", fa: "کویت" },
-            "Kahire":   { ar: "القاهرة", ru: "Каир", en: "Cairo", fa: "قاهره" },
-            "Amman":    { ar: "عمّان", ru: "Амман", en: "Amman", fa: "امان" },
-            "Bağdat":   { ar: "بغداد", ru: "Багдад", en: "Baghdad", fa: "بغداد" },
-            "TÜRKİYE":  { ar: "تركيا", ru: "ТУРЦИЯ", en: "TURKEY", fa: "ترکیه" }
+            "Antalya":  { ar: "أنطاليا", ru: "Анталья", en: "Antalya", fa: "آنتالیا", zh: "安塔利亚" },
+            "İstanbul": { ar: "إسطنبول", ru: "Стамбул", en: "Istanbul", fa: "استانبول", zh: "伊斯坦布尔" },
+            "Istanbul": { ar: "إسطنبول", ru: "Стамбул", en: "Istanbul", fa: "استانبول", zh: "伊斯坦布尔" },
+            "İzmir":    { ar: "إزمير", ru: "Измир", en: "Izmir", fa: "ازمیر", zh: "伊兹密尔" },
+            "Izmir":    { ar: "إزمير", ru: "Измир", en: "Izmir", fa: "ازمیر", zh: "伊兹密尔" },
+            "Bursa":    { ar: "بورصة", ru: "Бурса", en: "Bursa", fa: "بورسا", zh: "布尔萨" },
+            "Trabzon":  { ar: "طرابزون", ru: "Трабзон", en: "Trabzon", fa: "ترابزون", zh: "特拉布宗" },
+            "Ankara":   { ar: "أنقرة", ru: "Анкара", en: "Ankara", fa: "آنکارا", zh: "安卡拉" },
+            "Bodrum":   { ar: "بودروم", ru: "Бодрум", en: "Bodrum", fa: "بدروم", zh: "博德鲁姆" },
+            "Muğla":    { ar: "موغلا", ru: "Мугла", en: "Mugla", fa: "موغلا", zh: "穆拉" },
+            "Dalaman":  { ar: "دالامان", ru: "Даламан", en: "Dalaman", fa: "دالامان", zh: "达拉曼" },
+            "Moskova":  { ar: "موسكو", ru: "Москва", en: "Moscow", fa: "مسکو", zh: "莫斯科" },
+            "Riyad":    { ar: "الرياض", ru: "Эр-Рияд", en: "Riyadh", fa: "ریاض", zh: "利雅得" },
+            "Cidde":    { ar: "جدة", ru: "Джидда", en: "Jeddah", fa: "جده", zh: "吉达" },
+            "Dubai":    { ar: "دبي", ru: "Дубай", en: "Dubai", fa: "دبی", zh: "迪拜" },
+            "Doha":     { ar: "الدوحة", ru: "Доха", en: "Doha", fa: "دوحه", zh: "多哈" },
+            "Kuveyt":   { ar: "الكويت", ru: "Кувейт", en: "Kuwait", fa: "کویت", zh: "科威特" },
+            "Kahire":   { ar: "القاهرة", ru: "Каир", en: "Cairo", fa: "قاهره", zh: "开罗" },
+            "Amman":    { ar: "عمّان", ru: "Амман", en: "Amman", fa: "امان", zh: "安曼" },
+            "Bağdat":   { ar: "بغداد", ru: "Багдад", en: "Baghdad", fa: "بغداد", zh: "巴格达" },
+            "TÜRKİYE":  { ar: "تركيا", ru: "ТУРЦИЯ", en: "TURKEY", fa: "ترکیه", zh: "土耳其" }
         };
 
         window.isValidExternalUrl = function(u) {
@@ -3558,7 +4401,7 @@
                 try { i18n = JSON.parse(dealObj.i18nJson); } catch (e) {}
             }
             if (i18n && typeof i18n === 'object') {
-                const targetKey = i18n[lang] ? lang : (lang === 'fa' ? 'ar' : (i18n['en'] ? 'en' : 'tr'));
+                const targetKey = i18n[lang] ? lang : (lang === 'fa' ? 'ar' : (lang === 'kk' ? 'ru' : (lang === 'az' ? 'tr' : (i18n['en'] ? 'en' : 'tr'))));
                 if (i18n[targetKey] && i18n[targetKey][fieldName]) {
                     return i18n[targetKey][fieldName];
                 }
@@ -3618,7 +4461,7 @@
             if (ctaLink) {
                 ctaLink.href = targetUrl;
                 ctaLink.target = '_blank';
-                ctaLink.rel = 'noopener noreferrer';
+                ctaLink.rel = 'sponsored noopener noreferrer';
                 ctaLink.onclick = () => {
                     window._redirectExecuted = true;
                     clearTimeout(window._redirectTimer);
@@ -3681,7 +4524,7 @@
 
         window.extractArticleContent = function(article, lang) {
             if (!article) return { title: '', excerpt: '', body: '', images: [] };
-            const safeL = ['tr', 'ar', 'ru', 'en'].includes(lang) ? lang : (lang === 'fa' ? 'ar' : 'en');
+            const safeL = ['tr', 'ar', 'ru', 'en'].includes(lang) ? lang : (lang === 'fa' ? 'ar' : (lang === 'kk' ? 'ru' : (lang === 'az' ? 'tr' : 'en')));
 
             let i18nMeta = null;
             if (article.i18nMetaJson && typeof article.i18nMetaJson === 'string') {
@@ -3818,7 +4661,7 @@
             }
         };
 
-        // تبديل اللغة وتحديث الاتجاه والواجهة وروابط المجلة
+        // تبديل اللغة وتحديث الاتجاه وعنوان الصفحة والأعلام والسياسات وكل العناصر 100%
         window.changeLanguage = function(lang) {
             const safeLang = (window.TRANSLATIONS && window.TRANSLATIONS[lang]) ? lang : 'tr';
             const dict = window.TRANSLATIONS[safeLang];
@@ -3826,10 +4669,13 @@
 
             document.documentElement.lang = safeLang;
             document.documentElement.dir = isRtl ? 'rtl' : 'ltr';
+            if (dict.page_title) document.title = dict.page_title;
             try { localStorage.setItem('ucuzakal_lang', safeLang); } catch (e) {}
 
             const switcher = document.getElementById('lang-switcher');
             if (switcher && switcher.value !== safeLang) switcher.value = safeLang;
+            window.renderCustomLangMenu(safeLang);
+            window.renderFlagSvgs();
 
             document.querySelectorAll('[data-i18n]').forEach(el => {
                 const key = el.getAttribute('data-i18n');
@@ -3857,6 +4703,7 @@
             if (typeof window.renderHotels === 'function') window.renderHotels();
             if (typeof window.renderFlights === 'function') window.renderFlights();
             if (typeof window.renderBlogCards === 'function') window.renderBlogCards();
+            if (window.currentOpenLegalTab) window.openLegalModal(window.currentOpenLegalTab);
             if (window.currentOpenArticleId && window.ARTICLES_MAP && window.ARTICLES_MAP[window.currentOpenArticleId]) {
                 window.renderAndTranslateFullArticle(
                     window.ARTICLES_MAP[window.currentOpenArticleId],
@@ -4028,6 +4875,7 @@
 
             priceEl.textContent = foundDeal.price || '';
             bookBtn.href = safeDealUrl;
+            bookBtn.rel = 'sponsored noopener noreferrer';
             bookBtn.onclick = (ev) => {
                 window.hideDealSpotlight();
                 return window.trpZELkorMwhkkpShF5PvT8YnqRCupnLTNG(
@@ -4069,7 +4917,7 @@
                         <div class="text-[11px] font-extrabold text-brand-gold">${crossLabel}</div>
                         <div class="text-xs font-bold text-white mt-0.5">${crossTitle} — <span class="text-brand-gold">${crossDeal.price || ''}</span></div>
                     </div>
-                    <a href="${crossUrl}"
+                    <a href="${crossUrl}" rel="sponsored noopener noreferrer"
                         onclick="window.hideDealSpotlight(); return window.trpZELkorMwhkkpShF5PvT8YnqRCupnLTNG('${crossUrl.replace(/'/g, "\\'")}', '${crossType}', '${String(crossTitle).replace(/'/g, "\\'")}', '${crossDeal.partner || 'cross'}', '${crossDeal.cityEn || crossDeal.destCityEn || ''}', 'cross_sell', '${crossDeal.dealId || ''}', event)"
                         class="px-4 py-2 rounded-full bg-brand-gold text-black text-xs font-extrabold hover:opacity-90 transition shrink-0">
                         ${dict.spotlight_cross_btn} <i class="fas fa-arrow-right mx-1 text-[10px]"></i>
@@ -4099,8 +4947,8 @@
             }
         });
     </script>
-<!-- ========================================================================= -->
-    <!-- الجزء 4 من 4: استعادة العروض والمدونة عبر Edge + منع قص الأزرار + حركة 360° -->
+    <!-- ========================================================================= -->
+    <!-- الجزء 4 من 4: استعادة العروض والمدونة عبر Edge + إصلاح الخريطة الجذري + 360° -->
     <!-- ========================================================================= -->
     <style>
         /* إلغاء الواجهة الشفافة والخط العلوي أعلى الخريطة وإبقاء أزرار التحكم فقط */
@@ -4468,7 +5316,11 @@
 
             const getDeepDict = () => {
                 const lang = document.documentElement.lang || 'tr';
-                return DEEP_I18N[lang] || (lang === 'fa' ? DEEP_I18N.ar : DEEP_I18N.en);
+                if (DEEP_I18N[lang]) return DEEP_I18N[lang];
+                if (lang === 'fa') return DEEP_I18N.ar;
+                if (lang === 'kk') return DEEP_I18N.ru;
+                if (lang === 'az' || lang === 'ku') return DEEP_I18N.tr;
+                return DEEP_I18N.en;
             };
             const getUiDict = () => {
                 const lang = document.documentElement.lang || 'tr';
@@ -4509,20 +5361,41 @@
                 "Denizli": "دينيزلي (باموكالي)", "Erzurum": "أرضروم", "Bolu": "بولو (أبانت)", "Kocaeli": "كوجالي"
             };
 
+            const RU_PROVINCES = {
+                "Tüm Türkiye": "Вся Турция", "İstanbul": "Стамбул", "Antalya": "Анталья",
+                "İzmir": "Измир", "Bursa": "Бурса", "Trabzon": "Трабзон", "Ankara": "Анкара",
+                "Muğla": "Мугла (Бодрум и Фетхие)", "Nevşehir": "Невшехир (Каппадокия)", "Sakarya": "Сакарья (Сапанджа)",
+                "Rize": "Ризе", "Yalova": "Ялова", "Gaziantep": "Газиантеп", "Konya": "Конья",
+                "Adana": "Адана", "Mersin": "Мерсин", "Samsun": "Самсун", "Kayseri": "Кайсери",
+                "Eskişehir": "Эскишехир", "Denizli": "Денизли (Памуккале)", "Aydın": "Айдын (Кушадасы)",
+                "Erzurum": "Эрзурум", "Çanakkale": "Чанаккале", "Bolu": "Болу"
+            };
+
             function formatDestName(rawName, lang) {
-                if (rawName === 'Tüm Türkiye' || rawName === 'All Turkey') return getDeepDict().all_turkey;
-                if (lang === 'ar' && AR_PROVINCES[rawName]) return AR_PROVINCES[rawName];
+                const dict = getUiDict();
+                if (rawName === 'Tüm Türkiye' || rawName === 'All Turkey') return dict.c_all_tr || getDeepDict().all_turkey;
+                if ((lang === 'ar' || lang === 'fa') && AR_PROVINCES[rawName]) return AR_PROVINCES[rawName];
+                if ((lang === 'ru' || lang === 'kk') && RU_PROVINCES[rawName]) return RU_PROVINCES[rawName];
                 return safeTranslate(rawName, lang);
             }
 
             function localizeTurkeySelects() {
                 const lang = document.documentElement.lang || 'tr';
+                const dict = getUiDict();
                 ['hc-dest', 'fc-from-tr-city', 'fc-to-tr-city'].forEach(selId => {
                     const sel = document.getElementById(selId);
                     if (!sel) return;
                     Array.from(sel.options).forEach(opt => {
                         if (!opt.dataset.origLabel) opt.dataset.origLabel = opt.textContent;
-                        opt.textContent = (lang === 'ar' && AR_PROVINCES[opt.value]) ? AR_PROVINCES[opt.value] : opt.dataset.origLabel;
+                        if (opt.value === 'Tüm Türkiye') {
+                            opt.textContent = dict.c_all_tr || opt.dataset.origLabel;
+                        } else if ((lang === 'ar' || lang === 'fa') && AR_PROVINCES[opt.value]) {
+                            opt.textContent = AR_PROVINCES[opt.value];
+                        } else if ((lang === 'ru' || lang === 'kk') && RU_PROVINCES[opt.value]) {
+                            opt.textContent = RU_PROVINCES[opt.value];
+                        } else {
+                            opt.textContent = safeTranslate(opt.dataset.origLabel, lang);
+                        }
                     });
                 });
             }
@@ -4541,7 +5414,10 @@
 
             const origChangeLang = window.changeLanguage;
             if (typeof origChangeLang === 'function') {
-                window.changeLanguage = function(lang) { origChangeLang(lang); localizeTurkeySelects(); };
+                window.changeLanguage = function(lang) {
+                    origChangeLang(lang);
+                    localizeTurkeySelects();
+                };
             }
 
             let fbAuth = null, fbDb = null;
@@ -4784,7 +5660,7 @@
                 } else outEl.textContent = '';
             };
 
-            // 3. عرض عروض الفنادق والطيران أسفل المساعد
+            // 3. عرض عروض الفنادق والطيران أسفل المساعد (مع وسم sponsored القياسي)
             window.renderHotels = function() {
                 try {
                     const container = resolveContainer(['hotels-container', 'hotels-grid', 'hotel-deals-grid'], 'hotels-section');
@@ -4805,7 +5681,7 @@
                         const savBadge = h.savingsPct ? `<span class="absolute top-3 left-3 bg-brand-gold text-black text-[10px] font-black px-2.5 py-1 rounded-full shadow-md">🔥 -${escHtml(h.savingsPct)}%</span>` : '';
                         return `
                         <div class="gold-animated-frame"><div class="ultra-luxury-card group">
-                            <a href="${escHtml(h.affiliateUrl)}" target="_blank" rel="noopener noreferrer" onclick="${bookClick(h.affiliateUrl, titleDisp, h.partner || 'klook', h.cityEn || h.city || '', dealId)}" class="flex-1 flex flex-col">
+                            <a href="${escHtml(h.affiliateUrl)}" target="_blank" rel="sponsored noopener noreferrer" onclick="${bookClick(h.affiliateUrl, titleDisp, h.partner || 'klook', h.cityEn || h.city || '', dealId)}" class="flex-1 flex flex-col">
                                 <div class="img-frame">
                                     <img src="${escHtml(h.image || SAFE_IMG_FALLBACK)}" alt="${escHtml(titleDisp)}" loading="lazy" decoding="async" onerror="window.handleDealImgError(this, '${escJs(h.localImage || '')}', '${escJs(h.remoteImage || '')}')" class="w-full h-full object-contain">
                                     ${savBadge}
@@ -4848,7 +5724,7 @@
                         const segLabel = f.segment === 'domestic_tr' ? '🇹🇷 DOMESTIC' : (f.segment === 'russia_tr' ? '🇷🇺 ⇄ 🇹🇷' : '🌍 ⇄ 🇹🇷');
                         return `
                         <div class="gold-animated-frame"><div class="ultra-luxury-card group">
-                            <a href="${escHtml(f.affiliateUrl)}" target="_blank" rel="noopener noreferrer" onclick="${bookClick(f.affiliateUrl, routeTitle, f.destCityEn || f.destination || '', dealId)}" class="flex flex-col justify-between h-full">
+                            <a href="${escHtml(f.affiliateUrl)}" target="_blank" rel="sponsored noopener noreferrer" onclick="${bookClick(f.affiliateUrl, routeTitle, f.destCityEn || f.destination || '', dealId)}" class="flex flex-col justify-between h-full">
                                 <div class="img-frame">
                                     <img src="${escHtml(f.image || SAFE_IMG_FALLBACK)}" alt="${escHtml(routeTitle)}" loading="lazy" decoding="async" onerror="window.handleDealImgError(this, '${escJs(f.localImage || '')}', '${escJs(f.remoteImage || '')}')" class="w-full h-full object-contain">
                                     <span class="absolute top-3 left-3 bg-black/75 border border-brand-gold/55 text-brand-gold text-[10px] font-extrabold px-2.5 py-1 rounded-full">${escHtml(segLabel)}</span>
@@ -4983,7 +5859,9 @@
                 if (okEl) okEl.classList.remove('hidden');
             };
 
-            // 5. محرك الخريطة النظيفة + البحث العميق 20 ثانية
+            // =====================================================================
+            // 5. محرك الخريطة السريعة (إنهاء المربعات السوداء نهائياً عبر CDN + SVG + ResizeObserver)
+            // =====================================================================
             function clearRadarTimers() {
                 (window._radarTimers || []).forEach(t => clearTimeout(t));
                 window._radarTimers = [];
@@ -5015,6 +5893,7 @@
             document.addEventListener('keydown', e => {
                 if (e.key === 'Escape') {
                     if (window.cancelBookingRedirect) window.cancelBookingRedirect();
+                    if (window.hideLegalModal) window.hideLegalModal();
                     window.hideArticleModal();
                     if (window.hideDealSpotlight) window.hideDealSpotlight();
                     const ov = document.getElementById('cinematic-overlay');
@@ -5022,35 +5901,122 @@
                 }
             });
 
+            let mapSvgRenderer = null;
+            let mapResizeObserver = null;
+
+            function forceRefreshMapLayout() {
+                if (!window.leafletMapInstance) return;
+                const ping = () => {
+                    if (window.leafletMapInstance) {
+                        try { window.leafletMapInstance.invalidateSize(true); } catch (e) {}
+                    }
+                };
+                ping();
+                requestAnimationFrame(ping);
+                setTimeout(ping, 120);
+                setTimeout(ping, 360);
+            }
+
             window.switchGoogleMapLayer = function(mode) {
                 window.currentMapMode = (mode === 'hybrid') ? 'hybrid' : 'streets';
                 const btnS = document.getElementById('btn-map-streets'), btnH = document.getElementById('btn-map-hybrid');
                 if (btnS) btnS.classList.toggle('active', window.currentMapMode === 'streets');
                 if (btnH) btnH.classList.toggle('active', window.currentMapMode === 'hybrid');
+
                 if (window.leafletMapInstance && typeof L !== 'undefined' && window.GOOGLE_REAL_MAP_LAYERS) {
-                    if (window.activeTileLayer) window.leafletMapInstance.removeLayer(window.activeTileLayer);
-                    window.activeTileLayer = L.tileLayer(window.GOOGLE_REAL_MAP_LAYERS[window.currentMapMode], {
-                        maxZoom: 17, subdomains: ['mt0', 'mt1', 'mt2', 'mt3'], updateWhenIdle: true, keepBuffer: 2, attribution: 'Google Maps'
-                    }).addTo(window.leafletMapInstance);
+                    if (window.activeTileLayer) {
+                        window.leafletMapInstance.removeLayer(window.activeTileLayer);
+                        window.activeTileLayer = null;
+                    }
+                    if (window.activeTileLabelsLayer) {
+                        window.leafletMapInstance.removeLayer(window.activeTileLabelsLayer);
+                        window.activeTileLabelsLayer = null;
+                    }
+
+                    if (window.currentMapMode === 'hybrid') {
+                        window.activeTileLayer = L.tileLayer(window.GOOGLE_REAL_MAP_LAYERS.hybrid, {
+                            maxZoom: 18,
+                            updateWhenIdle: false,
+                            updateWhenZooming: false,
+                            keepBuffer: 4,
+                            crossOrigin: true,
+                            attribution: 'Esri Satellite'
+                        }).addTo(window.leafletMapInstance);
+
+                        if (window.GOOGLE_REAL_MAP_LAYERS.hybridLabels) {
+                            window.activeTileLabelsLayer = L.tileLayer(window.GOOGLE_REAL_MAP_LAYERS.hybridLabels, {
+                                subdomains: 'abcd',
+                                maxZoom: 18,
+                                updateWhenIdle: false,
+                                keepBuffer: 3,
+                                crossOrigin: true,
+                                pane: 'overlayPane'
+                            }).addTo(window.leafletMapInstance);
+                        }
+                    } else {
+                        let fallbackTriggered = false;
+                        window.activeTileLayer = L.tileLayer(window.GOOGLE_REAL_MAP_LAYERS.streets, {
+                            subdomains: 'abcd',
+                            maxZoom: 19,
+                            updateWhenIdle: false,
+                            updateWhenZooming: false,
+                            keepBuffer: 4,
+                            crossOrigin: true,
+                            attribution: '&copy; OpenStreetMap &copy; CARTO'
+                        }).addTo(window.leafletMapInstance);
+
+                        window.activeTileLayer.on('tileerror', () => {
+                            if (fallbackTriggered || !window.leafletMapInstance || window.currentMapMode !== 'streets') return;
+                            fallbackTriggered = true;
+                            try {
+                                window.leafletMapInstance.removeLayer(window.activeTileLayer);
+                                window.activeTileLayer = L.tileLayer(window.GOOGLE_REAL_MAP_LAYERS.streetsFallback, {
+                                    maxZoom: 19,
+                                    updateWhenIdle: false,
+                                    keepBuffer: 3,
+                                    attribution: '&copy; OpenStreetMap'
+                                }).addTo(window.leafletMapInstance);
+                            } catch (e) {}
+                        });
+                    }
+                    forceRefreshMapLayout();
                 }
             };
 
             function ensureLeafletMap(centerLatLng, zoom) {
                 const mapEl = document.getElementById('concierge-real-map');
                 if (!mapEl || typeof L === 'undefined') return null;
+
                 if (!window.leafletMapInstance) {
+                    mapSvgRenderer = L.svg({ padding: 0.5 });
                     window.leafletMapInstance = L.map('concierge-real-map', {
-                        center: centerLatLng, zoom, preferCanvas: true, fadeAnimation: false, markerZoomAnimation: false, zoomControl: false, attributionControl: true
+                        center: centerLatLng,
+                        zoom,
+                        preferCanvas: false,
+                        fadeAnimation: true,
+                        markerZoomAnimation: false,
+                        zoomControl: false,
+                        attributionControl: true
                     });
                     window.switchGoogleMapLayer(window.currentMapMode);
                     window.leafletMarkersLayer = L.layerGroup().addTo(window.leafletMapInstance);
+
+                    if (typeof ResizeObserver !== 'undefined' && !mapResizeObserver) {
+                        mapResizeObserver = new ResizeObserver(() => {
+                            if (window.leafletMapInstance) {
+                                try { window.leafletMapInstance.invalidateSize(false); } catch (e) {}
+                            }
+                        });
+                        mapResizeObserver.observe(mapEl);
+                    }
                 } else {
                     window.leafletMapInstance.stop();
                     window.leafletMapInstance.closePopup();
                     window.leafletMarkersLayer.clearLayers();
                     window.leafletMapInstance.setView(centerLatLng, zoom, { animate: false });
                 }
-                requestAnimationFrame(() => { if (window.leafletMapInstance) window.leafletMapInstance.invalidateSize(false); });
+
+                forceRefreshMapLayout();
                 return window.leafletMapInstance;
             }
 
@@ -5058,8 +6024,13 @@
                 if (!map || !window.leafletMarkersLayer || typeof L === 'undefined' || !window.TURKEY_BORDER_POLYGON) return;
                 const worldOuter = [[-85, -180], [-85, 180], [85, 180], [85, -180]];
                 const turkeyHole = window.TURKEY_BORDER_POLYGON;
-                L.polygon([worldOuter, turkeyHole], { stroke: false, fillColor: '#04070F', fillOpacity: 0.96, interactive: false }).addTo(window.leafletMarkersLayer);
-                L.polyline([...turkeyHole, turkeyHole[0]], { color: '#D4AF37', weight: 2.2, opacity: 0.95, interactive: false }).addTo(window.leafletMarkersLayer);
+                const svgOpt = mapSvgRenderer ? { renderer: mapSvgRenderer } : {};
+                L.polygon([worldOuter, turkeyHole], Object.assign({
+                    stroke: false, fillColor: '#060B18', fillOpacity: 0.88, interactive: false
+                }, svgOpt)).addTo(window.leafletMarkersLayer);
+                L.polyline([...turkeyHole, turkeyHole[0]], Object.assign({
+                    color: '#D4AF37', weight: 2.2, opacity: 0.95, interactive: false
+                }, svgOpt)).addTo(window.leafletMarkersLayer);
                 map.setMaxBounds([[32.0, 22.0], [45.0, 48.0]]);
                 map.setMinZoom(5);
             }
@@ -5206,7 +6177,7 @@
                         </div>
                         <div class="flex items-center justify-between gap-2 pt-2 border-t border-white/15">
                             <span class="font-luxury text-xs sm:text-sm font-black text-brand-goldLight">${escHtml(c.price)}</span>
-                            <a href="${escHtml(c.url)}" target="_blank" rel="noopener noreferrer" onclick="window.markOfferChecked(${idx})"
+                            <a href="${escHtml(c.url)}" target="_blank" rel="sponsored noopener noreferrer" onclick="window.markOfferChecked(${idx})"
                                class="px-3.5 py-1.5 rounded-full bg-brand-gold text-black text-[11px] font-black hover:opacity-90 transition inline-flex items-center gap-1.5 shrink-0">
                                 <i class="${escHtml(c.icon || 'fas fa-external-link-alt')} text-[10px]"></i><span>${escHtml(c.cta)}</span>
                             </a>
@@ -5257,6 +6228,7 @@
                     L.marker([pInfo.lat, pInfo.lng], {
                         icon: L.divIcon({ className: '', html: `<div class="relative"><div class="radar-pulse-ring"></div><div class="radar-target-dot"></div><div class="radar-country-label">📍 ${escHtml(destLabel)}</div></div>`, iconSize: [0, 0] })
                     }).addTo(window.leafletMarkersLayer);
+                    forceRefreshMapLayout();
                 }
 
                 const [timerDone, apiRes] = await Promise.all([
@@ -5398,7 +6370,8 @@
                         const t = i / STEPS;
                         curvePts.push([(1 - t) * (1 - t) * orig.lat + 2 * (1 - t) * t * ctrlLat + t * t * dest.lat, (1 - t) * (1 - t) * orig.lng + 2 * (1 - t) * t * ctrlLng + t * t * dest.lng]);
                     }
-                    L.polyline(curvePts, { color: '#D4AF37', weight: 3.2, dashArray: '8, 6', opacity: 0.96 }).addTo(window.leafletMarkersLayer);
+                    const svgOpt = mapSvgRenderer ? { renderer: mapSvgRenderer } : {};
+                    L.polyline(curvePts, Object.assign({ color: '#D4AF37', weight: 3.2, dashArray: '8, 6', opacity: 0.96 }, svgOpt)).addTo(window.leafletMarkersLayer);
 
                     const jetMarker = L.marker(curvePts[0], {
                         zIndexOffset: 1000,
@@ -5408,6 +6381,8 @@
                             iconSize: [42, 42], iconAnchor: [21, 21]
                         })
                     }).addTo(window.leafletMarkersLayer);
+
+                    forceRefreshMapLayout();
 
                     if (window.ConciergeAudio) window.ConciergeAudio.playTakeoff();
                     let animStart = null;
@@ -5541,8 +6516,12 @@
             function handleUrlDeepLinks() {
                 try {
                     const params = new URLSearchParams(window.location.search);
+                    const legalParam = params.get('legal');
                     const dealParam = params.get('deal'), articleParam = params.get('article');
-                    if (dealParam && !window._deepLinkHandled && (window.HOTELS_DATA.length || window.FLIGHTS_DATA.length)) {
+                    if (legalParam && !window._legalDeepLinkHandled && typeof window.openLegalModal === 'function') {
+                        window._legalDeepLinkHandled = true;
+                        window.openLegalModal(legalParam);
+                    } else if (dealParam && !window._deepLinkHandled && (window.HOTELS_DATA.length || window.FLIGHTS_DATA.length)) {
                         window._deepLinkHandled = true;
                         if (window.openDealSpotlightById) window.openDealSpotlightById(dealParam);
                     } else if (articleParam && window.ARTICLES_MAP[articleParam] && !window._deepLinkHandled) {
@@ -5560,6 +6539,7 @@
                 prepareMapOverlayShell();
                 try { window.switchGoogleMapLayer(window.currentMapMode); } catch (e) {}
                 localizeTurkeySelects();
+                handleUrlDeepLinks();
                 const ts = Date.now();
 
                 let dealsReady = false;
