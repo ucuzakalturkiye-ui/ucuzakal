@@ -2139,7 +2139,7 @@
             </p>
         </div>
     </footer>
-    <!-- ========================================================================= -->
+<!-- ========================================================================= -->
     <!-- الجزء 2 من 4: الدول الـ 36 بـ 11 لغة + خوادم الخرائط السريعة + الشركاء -->
     <!-- ========================================================================= -->
     <script>
@@ -2180,12 +2180,12 @@
             imgEl.src = window.FALLBACK_DEAL_IMG;
         };
 
-        // خوادم خرائط CDN عالمية فائقة السرعة ومستقرة (تنهي المربعات السوداء والبطء نهائياً)
+        // خوادم خرائط مجانية 100% بدون مفتاح API (Esri ArcGIS + OpenStreetMap)
         window.GOOGLE_REAL_MAP_LAYERS = {
-            streets: 'https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png',
+            streets: 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',
             streetsFallback: 'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
             hybrid: 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
-            hybridLabels: 'https://{s}.basemaps.cartocdn.com/rastertiles/voyager_only_labels/{z}/{x}/{y}{r}.png'
+            hybridLabels: 'https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}'
         };
 
         window.UCUZAKAL_AGENT_CONFIG = {
@@ -4947,7 +4947,7 @@
             }
         });
     </script>
-    <!-- ========================================================================= -->
+<!-- ========================================================================= -->
     <!-- الجزء 4 من 4: استعادة العروض والمدونة عبر Edge + إصلاح الخريطة الجذري + 360° -->
     <!-- ========================================================================= -->
     <style>
