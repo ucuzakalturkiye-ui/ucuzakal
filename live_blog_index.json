@@ -1,6 +1,44 @@
 {
-  "updatedAt": "2026-12-03T19:34:44.579996+00:00",
+  "updatedAt": "2026-12-04T14:41:45.191780+00:00",
   "posts": [
+    {
+      "slug": "flight-moskova-istanbul-en-ucuz-gunler",
+      "category": "flight",
+      "clusterAngle": "cheapest_dates",
+      "templateType": "flight_blog",
+      "status": "published",
+      "city": "İstanbul",
+      "cityEn": "Istanbul",
+      "cities": {
+        "tr": "İstanbul",
+        "ar": "إسطنبول",
+        "ru": "Стамбул",
+        "en": "Istanbul"
+      },
+      "title": "Moskova ➔ İstanbul En Ucuz Uçak Bileti Günleri (2026): $60'dan Başlayan %14 Fırsat",
+      "excerpt": "Haftanın en ucuz kalkış günleri, 21–45 gün erken rezervasyon penceresi ve fiyat dalgalanma analizi. Bu güncel 2026 Moskova ➔ İstanbul rehberinde $60 başlangıçlı canlı fırsatla %14 tasarruf etmenin ve İstanbul ucuz uçak bileti odaklı doğru seçimi yapmanın net adımlarını topladık.",
+      "titles": {
+        "tr": "Moskova ➔ İstanbul En Ucuz Uçak Bileti Günleri (2026): $60'dan Başlayan %14 Fırsat",
+        "ar": "أرخص أيام وشهور حجز طيران موسكو ← إسطنبول (2026): أسعار حية من $60 وتوفير 14%",
+        "ru": "Самые дешевые дни для перелета Москва ➔ Стамбул (2026): билеты от $60 (-14%)",
+        "en": "Cheapest Days to Book Moscow ➔ Istanbul Flights (2026): Live Fares from $60"
+      },
+      "excerpts": {
+        "tr": "Haftanın en ucuz kalkış günleri, 21–45 gün erken rezervasyon penceresi ve fiyat dalgalanma analizi. Bu güncel 2026 Moskova ➔ İstanbul rehberinde $60 başlangıçlı canlı fırsatla %14 tasarruf etmenin ve İstanbul ucuz uçak bileti odaklı doğru seçimi yapmanın net adımlarını topladık.",
+        "ar": "تحليل أرخص أيام الأسبوع للطيران، نافذة الحجز الذهبية قبل 3–6 أسابيع، وكيفية اقتناص المقاعد المخفّضة. في هذا الدليل الميداني لعام 2026 حول موسكو ← إسطنبول، نضع بين يديك بيانات حية تبدأ من $60 وتوفير يصل إلى 14% حول أرخص تذاكر طيران إلى إسطنبول.",
+        "ru": "Анализ лучших дней недели для вылета и оптимального окна покупки за 3–6 недель. В этом практическом гиде 2026 года по направлению Москва ➔ Стамбул собраны живые тарифы от $60, экономия до 14% и разбор темы «авиабилеты москва стамбул».",
+        "en": "Weekly fare-drop patterns, 21–45 day booking windows, and single-seat pricing tactics. In this 2026 guide to Moscow ➔ Istanbul, we break down live pricing from $60 (up to 14% savings) and actionable insights on cheapest days to fly to istanbul."
+      },
+      "heroImage": "https://ucuzakal.pages.dev/assets/blog/images/flight-moskova-istanbul-en-ucuz-gunler/hero.webp?v=d88112fc8d",
+      "heroHash": "d88112fc8d",
+      "jsonUrl": "https://ucuzakal.pages.dev/assets/blog/posts/flight-moskova-istanbul-en-ucuz-gunler.json",
+      "affiliateUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FVKO0712IST1",
+      "price": "$60",
+      "wordCountTr": 973,
+      "readingTimeMin": 8,
+      "publishedAt": "2026-12-04T14:41:45.191780+00:00",
+      "updatedAt": "2026-12-04T14:41:45.191780+00:00"
+    },
     {
       "slug": "hotel-trabzon-4-gunluk-gezi-plani",
       "category": "hotel",
@@ -1636,5 +1674,5 @@
       "updatedAt": "2026-11-28T06:59:13.020390+00:00"
     }
   ],
-  "totalPosts": 43
+  "totalPosts": 44
 }
