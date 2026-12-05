@@ -3,9 +3,35 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://ucuzakal.pages.dev/blog/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://ucuzakal.pages.dev/blog/hotel-antalya-aile-apart-resort/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/hotel-antalya-aile-apart-resort/hero.webp?v=11a14cdbeb</image:loc>
+      <image:title>Antalya Aile Tatili (2026): Apart Daire mi, Resort mu? $50&#x27;dan Başlayan Seçenekler</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/hotel-antalya-aile-apart-resort/sec_1.webp?v=f26b2b3dec</image:loc>
+      <image:title>Antalya en iyi konaklama bölgeleri ve şehir manzarası</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/hotel-antalya-aile-apart-resort/sec_2.webp?v=6afec547d0</image:loc>
+      <image:title>Antalya lüks otel, resort ve apart daire seçenekleri</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/hotel-antalya-aile-apart-resort/sec_3.webp?v=57589daab9</image:loc>
+      <image:title>Antalya öne çıkan duraklar ve gezi rotası</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/hotel-antalya-aile-apart-resort/sec_4.webp?v=b772b47d10</image:loc>
+      <image:title>Antalya yerel gastronomi ve geleneksel Türk mutfağı</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://ucuzakal.pages.dev/blog/flight-moskova-istanbul-en-ucuz-gunler/</loc>

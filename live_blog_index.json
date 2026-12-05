@@ -1,6 +1,44 @@
 {
-  "updatedAt": "2026-12-04T14:41:45.191780+00:00",
+  "updatedAt": "2026-12-05T15:27:28.422191+00:00",
   "posts": [
+    {
+      "slug": "hotel-antalya-aile-apart-resort",
+      "category": "hotel",
+      "clusterAngle": "family_apart",
+      "templateType": "hotel_blog",
+      "status": "published",
+      "city": "Antalya",
+      "cityEn": "Antalya",
+      "cities": {
+        "tr": "Antalya",
+        "ar": "أنطاليا",
+        "ru": "Анталья",
+        "en": "Antalya"
+      },
+      "title": "Antalya Aile Tatili (2026): Apart Daire mi, Resort mu? $50'dan Başlayan Seçenekler",
+      "excerpt": "Çocuklu aileler ve 4+ kişilik gruplar için mutfaklı rezidans, her şey dahil resort ve otel maliyet kıyası. Bu güncel 2026 Antalya rehberinde $50 başlangıçlı canlı fırsatla %19 tasarruf etmenin ve Antalya her şey dahil oteller odaklı doğru seçimi yapmanın net adımlarını topladık.",
+      "titles": {
+        "tr": "Antalya Aile Tatili (2026): Apart Daire mi, Resort mu? $50'dan Başlayan Seçenekler",
+        "ar": "فنادق أم شقق فندقية أم منتجعات في أنطاليا (2026)؟ دليل العائلات من $50",
+        "ru": "Апартаменты, отель или курорт в Анталье (2026): гид для семей от $50",
+        "en": "Antalya Family Stay Guide (2026): Apartments vs. Resorts from $50"
+      },
+      "excerpts": {
+        "tr": "Çocuklu aileler ve 4+ kişilik gruplar için mutfaklı rezidans, her şey dahil resort ve otel maliyet kıyası. Bu güncel 2026 Antalya rehberinde $50 başlangıçlı canlı fırsatla %19 tasarruf etmenin ve Antalya her şey dahil oteller odaklı doğru seçimi yapmanın net adımlarını topladık.",
+        "ar": "مقارنة عملية بالأرقام للعائلات العربية بين الشقق الفندقية المزوّدة بمطبخ والمنتجعات الشاملة والفنادق المركزية. في هذا الدليل الميداني لعام 2026 حول أنطاليا، نضع بين يديك بيانات حية تبدأ من $50 وتوفير يصل إلى 19% حول منتجعات أنطاليا 5 نجوم.",
+        "ru": "Практическое сравнение апарт-отелей с кухней, курортов и городских отелей для семей с детьми. В этом практическом гиде 2026 года по направлению Анталья собраны живые тарифы от $50, экономия до 19% и разбор темы «лучшие отели Антальи всё включено».",
+        "en": "Real cost comparison of serviced apartments, all-inclusive resorts, and central hotels for families. In this 2026 guide to Antalya, we break down live pricing from $50 (up to 19% savings) and actionable insights on best all inclusive resorts in Antalya."
+      },
+      "heroImage": "https://ucuzakal.pages.dev/assets/blog/images/hotel-antalya-aile-apart-resort/hero.webp?v=11a14cdbeb",
+      "heroHash": "11a14cdbeb",
+      "jsonUrl": "https://ucuzakal.pages.dev/assets/blog/posts/hotel-antalya-aile-apart-resort.json",
+      "affiliateUrl": "https://tp.media/r?campaign_id=137&marker=798779&p=4110&trs=597953&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DAntalya%2520Turkey%2520hotel%26type%3Dhotel",
+      "price": "$50",
+      "wordCountTr": 1005,
+      "readingTimeMin": 8,
+      "publishedAt": "2026-12-05T15:27:28.422191+00:00",
+      "updatedAt": "2026-12-05T15:27:28.422191+00:00"
+    },
     {
       "slug": "flight-moskova-istanbul-en-ucuz-gunler",
       "category": "flight",
@@ -1674,5 +1712,5 @@
       "updatedAt": "2026-11-28T06:59:13.020390+00:00"
     }
   ],
-  "totalPosts": 44
+  "totalPosts": 45
 }
