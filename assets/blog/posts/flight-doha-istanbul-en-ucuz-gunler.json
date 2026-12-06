@@ -1,0 +1,424 @@
+{
+  "slug": "flight-doha-istanbul-en-ucuz-gunler",
+  "category": "flight",
+  "clusterAngle": "cheapest_dates",
+  "evergreenVersion": "6.0",
+  "marketBrainCycle": 6,
+  "templateType": "flight_blog",
+  "originalLanguage": "tr",
+  "status": "published",
+  "publishedAt": "2026-12-06T15:29:27.181325+00:00",
+  "updatedAt": "2026-12-06T15:29:27.181325+00:00",
+  "city": "İstanbul",
+  "cityEn": "Istanbul",
+  "cities": {
+    "tr": "İstanbul",
+    "ar": "إسطنبول",
+    "ru": "Стамбул",
+    "en": "Istanbul"
+  },
+  "wordCountTr": 861,
+  "wordCounts": {
+    "tr": 861,
+    "ar": 1003,
+    "ru": 732,
+    "en": 763
+  },
+  "readingTimeMin": 8,
+  "externalAiPct": 14.0,
+  "heroImage": {
+    "publicUrl": "https://ucuzakal.pages.dev/assets/blog/images/flight-doha-istanbul-en-ucuz-gunler/hero.webp?v=ba6066e02d",
+    "localPath": "assets/blog/images/flight-doha-istanbul-en-ucuz-gunler/hero.webp",
+    "hash": "ba6066e02d",
+    "width": 1280,
+    "height": 720,
+    "aspect": "16:9",
+    "source": "UcuzaKal Curated Library",
+    "credit": "UcuzaKal",
+    "alt": "Istanbul Turkey Luxury Travel Guide",
+    "alts": {
+      "tr": "Doha ➔ İstanbul Uçuş Rehberi: En Doğru Rezervasyon Zamanı ve Rota Planlaması",
+      "ar": "دليل السفر الجوي على خط الدوحة ← إسطنبول: أفضل توقيت للحجز وتخطيط الرحلة",
+      "ru": "Гид по перелету Доха ➔ Стамбул: оптимальное время бронирования и выбор дней",
+      "en": "Doha ➔ Istanbul Flight Planning Guide: Best Booking Windows & Route Timing"
+    }
+  },
+  "sectionImages": [
+    {
+      "publicUrl": "https://ucuzakal.pages.dev/assets/blog/images/flight-doha-istanbul-en-ucuz-gunler/sec_1.webp?v=97ff3addab",
+      "localPath": "assets/blog/images/flight-doha-istanbul-en-ucuz-gunler/sec_1.webp",
+      "hash": "97ff3addab",
+      "width": 1200,
+      "height": 675,
+      "aspect": "16:9",
+      "source": "UcuzaKal Curated Library",
+      "credit": "UcuzaKal",
+      "alt": "İstanbul uçuş ve havalimanı terminali rehberi",
+      "alts": {
+        "tr": "İstanbul uçuş ve havalimanı terminali rehberi",
+        "ar": "دليل صالات المطار والرحلات الجوية نحو إسطنبول",
+        "ru": "Терминал аэропорта и авиарейсы в Стамбул",
+        "en": "Airport terminal and flight guide for Istanbul"
+      },
+      "captions": {
+        "tr": "İstanbul uçuş ve havalimanı terminali rehberi",
+        "ar": "دليل صالات المطار والرحلات الجوية نحو إسطنبول",
+        "ru": "Терминал аэропорта и авиарейсы в Стамбул",
+        "en": "Airport terminal and flight guide for Istanbul"
+      }
+    },
+    {
+      "publicUrl": "https://ucuzakal.pages.dev/assets/blog/images/flight-doha-istanbul-en-ucuz-gunler/sec_2.webp?v=be696e7be7",
+      "localPath": "assets/blog/images/flight-doha-istanbul-en-ucuz-gunler/sec_2.webp",
+      "hash": "be696e7be7",
+      "width": 1200,
+      "height": 675,
+      "aspect": "16:9",
+      "source": "UcuzaKal Curated Library",
+      "credit": "UcuzaKal",
+      "alt": "İstanbul varış sonrası şehir merkezi ve ulaşım",
+      "alts": {
+        "tr": "İstanbul varış sonrası şehir merkezi ve ulaşım",
+        "ar": "معالم إسطنبول والمواصلات السريعة من المطار",
+        "ru": "Центр города Стамбул и транспорт после прилета",
+        "en": "Istanbul city center highlights and airport transfers"
+      },
+      "captions": {
+        "tr": "İstanbul varış sonrası şehir merkezi ve ulaşım",
+        "ar": "معالم إسطنبول والمواصلات السريعة من المطار",
+        "ru": "Центр города Стамбул и транспорт после прилета",
+        "en": "Istanbul city center highlights and airport transfers"
+      }
+    },
+    {
+      "publicUrl": "https://ucuzakal.pages.dev/assets/blog/images/flight-doha-istanbul-en-ucuz-gunler/sec_3.webp?v=9e523f5ea9",
+      "localPath": "assets/blog/images/flight-doha-istanbul-en-ucuz-gunler/sec_3.webp",
+      "hash": "9e523f5ea9",
+      "width": 1200,
+      "height": 675,
+      "aspect": "16:9",
+      "source": "UcuzaKal Curated Library",
+      "credit": "UcuzaKal",
+      "alt": "İstanbul gezi rotası ve en güzel manzaralar",
+      "alts": {
+        "tr": "İstanbul gezi rotası ve en güzel manzaralar",
+        "ar": "أجمل الإطلالات والمعالم السياحية في إسطنبول",
+        "ru": "Панорамные виды и лучшие маршруты в городе Стамбул",
+        "en": "Scenic landmarks and itinerary in Istanbul"
+      },
+      "captions": {
+        "tr": "İstanbul gezi rotası ve en güzel manzaralar",
+        "ar": "أجمل الإطلالات والمعالم السياحية في إسطنبول",
+        "ru": "Панорамные виды и лучшие маршруты в городе Стамбул",
+        "en": "Scenic landmarks and itinerary in Istanbul"
+      }
+    },
+    {
+      "publicUrl": "https://ucuzakal.pages.dev/assets/blog/images/flight-doha-istanbul-en-ucuz-gunler/sec_4.webp?v=de8de29c6a",
+      "localPath": "assets/blog/images/flight-doha-istanbul-en-ucuz-gunler/sec_4.webp",
+      "hash": "de8de29c6a",
+      "width": 1200,
+      "height": 675,
+      "aspect": "16:9",
+      "source": "UcuzaKal Curated Library",
+      "credit": "UcuzaKal",
+      "alt": "İstanbul yerel Türk mutfağı ve lezzetler",
+      "alts": {
+        "tr": "İstanbul yerel Türk mutfağı ve lezzetler",
+        "ar": "تجربة المطبخ والحلويات التركية في إسطنبول",
+        "ru": "Турецкая кухня и сладости в городе Стамбул",
+        "en": "Local Turkish food and sweets in Istanbul"
+      },
+      "captions": {
+        "tr": "İstanbul yerel Türk mutfağı ve lezzetler",
+        "ar": "تجربة المطبخ والحلويات التركية في إسطنبول",
+        "ru": "Турецкая кухня и сладости в городе Стамбул",
+        "en": "Local Turkish food and sweets in Istanbul"
+      }
+    }
+  ],
+  "deal": {
+    "price": "$129",
+    "savingsPct": 46,
+    "affiliateUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FDOH0701SAW1",
+    "partner": "UcuzaKal",
+    "routeLabel": "Doha ➔ İstanbul"
+  },
+  "keywords": [
+    "İstanbul uçuş rehberi",
+    "İstanbul Havalimanı ulaşım",
+    "İstanbul direkt uçuşlar",
+    "Türkiye seyahat planlaması",
+    "Doha ➔ İstanbul rehberi",
+    "İstanbul uçuş kılavuzu",
+    "طيران الدوحة اسطنبول",
+    "دليل الطيران إلى إسطنبول",
+    "مواصلات مطار إسطنبول الجديد",
+    "شروط الأمتعة السفر إلى تركيا",
+    "Istanbul flight guide",
+    "Istanbul Airport to city center",
+    "direct flights to Istanbul",
+    "Turkey arrival logistics",
+    "когда лучше покупать авиабилеты в стамбул",
+    "перелет в Стамбул гид",
+    "как добраться из аэропорта Стамбула"
+  ],
+  "keywordsByLang": {
+    "tr": [
+      "İstanbul uçuş rehberi",
+      "İstanbul Havalimanı ulaşım",
+      "İstanbul direkt uçuşlar",
+      "Türkiye seyahat planlaması",
+      "Doha ➔ İstanbul rehberi",
+      "İstanbul uçuş kılavuzu",
+      "UcuzaKal Türkiye",
+      "stanbul",
+      "görülmesi",
+      "gereken",
+      "tarihi"
+    ],
+    "ar": [
+      "طيران الدوحة اسطنبول",
+      "دليل الطيران إلى إسطنبول",
+      "مواصلات مطار إسطنبول الجديد",
+      "شروط الأمتعة السفر إلى تركيا",
+      "أفضل وقت لحجز طيران إسطنبول",
+      "دليل الدوحة ← إسطنبول",
+      "طيران الدوحة ← إسطنبول",
+      "السياحة في تركيا",
+      "UcuzaKal"
+    ],
+    "ru": [
+      "когда лучше покупать авиабилеты в стамбул",
+      "перелет в Стамбул гид",
+      "как добраться из аэропорта Стамбула",
+      "прямые рейсы в Стамбул",
+      "правила багажа в Турцию",
+      "гид Доха ➔ Стамбул",
+      "перелет Доха ➔ Стамбул",
+      "Турция",
+      "UcuzaKal"
+    ],
+    "en": [
+      "Istanbul flight guide",
+      "Istanbul Airport to city center",
+      "direct flights to Istanbul",
+      "Turkey arrival logistics",
+      "Doha ➔ Istanbul travel guide",
+      "Türkiye travel",
+      "UcuzaKal"
+    ]
+  },
+  "hreflang": {
+    "tr": "https://ucuzakal.pages.dev/blog/flight-doha-istanbul-en-ucuz-gunler/?lang=tr",
+    "ar": "https://ucuzakal.pages.dev/blog/flight-doha-istanbul-en-ucuz-gunler/?lang=ar",
+    "ru": "https://ucuzakal.pages.dev/blog/flight-doha-istanbul-en-ucuz-gunler/?lang=ru",
+    "en": "https://ucuzakal.pages.dev/blog/flight-doha-istanbul-en-ucuz-gunler/?lang=en",
+    "x-default": "https://ucuzakal.pages.dev/blog/flight-doha-istanbul-en-ucuz-gunler/"
+  },
+  "schemas": {
+    "article": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Doha ➔ İstanbul Uçuş Rehberi: En Doğru Rezervasyon Zamanı ve Rota Planlaması",
+      "description": "Doha ➔ İstanbul Uçuş Rehberi: En Doğru Rezervasyon Zamanı ve Rota Planlaması — UcuzaKal kapsamlı semt, ulaşım ve uzman seyahat rehberi.",
+      "articleSection": "Uçuş Rehberi",
+      "keywords": "İstanbul uçuş rehberi, İstanbul Havalimanı ulaşım, İstanbul direkt uçuşlar, Türkiye seyahat planlaması, Doha ➔ İstanbul rehberi, İstanbul uçuş kılavuzu, UcuzaKal Türkiye, stanbul, görülmesi, gereken, tarihi",
+      "wordCount": 861,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://ucuzakal.pages.dev/assets/blog/images/flight-doha-istanbul-en-ucuz-gunler/hero.webp?v=ba6066e02d",
+          "width": 1280,
+          "height": 720,
+          "caption": "Doha ➔ İstanbul Uçuş Rehberi: En Doğru Rezervasyon Zamanı ve Rota Planlaması"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://ucuzakal.pages.dev/assets/blog/images/flight-doha-istanbul-en-ucuz-gunler/sec_1.webp?v=97ff3addab",
+          "width": 1200,
+          "height": 675,
+          "caption": "İstanbul uçuş ve havalimanı terminali rehberi"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://ucuzakal.pages.dev/assets/blog/images/flight-doha-istanbul-en-ucuz-gunler/sec_2.webp?v=be696e7be7",
+          "width": 1200,
+          "height": 675,
+          "caption": "İstanbul varış sonrası şehir merkezi ve ulaşım"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://ucuzakal.pages.dev/assets/blog/images/flight-doha-istanbul-en-ucuz-gunler/sec_3.webp?v=9e523f5ea9",
+          "width": 1200,
+          "height": 675,
+          "caption": "İstanbul gezi rotası ve en güzel manzaralar"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://ucuzakal.pages.dev/assets/blog/images/flight-doha-istanbul-en-ucuz-gunler/sec_4.webp?v=de8de29c6a",
+          "width": 1200,
+          "height": 675,
+          "caption": "İstanbul yerel Türk mutfağı ve lezzetler"
+        }
+      ],
+      "datePublished": "2026-12-06T15:29:27.181325+00:00",
+      "dateModified": "2026-12-06T15:29:49.011713+00:00",
+      "inLanguage": "tr-TR",
+      "author": {
+        "@type": "Organization",
+        "name": "UcuzaKal Türkiye Editorial",
+        "url": "https://ucuzakal.pages.dev"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "UcuzaKal Türkiye",
+        "url": "https://ucuzakal.pages.dev"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://ucuzakal.pages.dev/blog/flight-doha-istanbul-en-ucuz-gunler/"
+      }
+    },
+    "faq": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Doha ➔ İstanbul hattında uçuş planlamak için en ideal günler hangileridir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Salı, Çarşamba ve Cumartesi kalkışları hafta sonu zirvesine kıyasla hem daha sakin terminal deneyimi hem de daha dengeli koltuk müsaitliği sunar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Doha ➔ İstanbul güzergâhında direkt uçuş mu aktarmalı uçuş mu tercih edilmeli?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Direkt uçuşlar yolculuğu saatlerce kısaltır ve bagaj transfer riskini ortadan kaldırır. Aktarmalı seçenekler yalnızca esnek takvime sahip yolcular için anlamlıdır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Pegasus Airlines • PC7119 ve diğer havayollarında bagaj kurallarına nasıl dikkat edilmeli?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ekonomik (Light) biletlerde genellikle 8 kg kabin bagajı yer alır. 20–30 kg kayıtlı bagajı online biletleme sırasında eklemek havalimanı gişesine göre çok daha avantajlıdır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "İstanbul havalimanından merkeze en hızlı ulaşım nasıl sağlanır?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "İstanbul Havalimanı (IST) ve Sabiha Gökçen Havalimanı (SAW) varışlarında M11 Gayrettepe-İstanbul Havalimanı metrosu, Havaist ekspres otobüsleri ve M4 Kadıköy-Sabiha Gökçen metrosu en dakik seçeneklerdir. Şehir içi ulaşımda İstanbulkart büyük kolaylık sunar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kartla ödeme yaparken hangi para birimi seçilmelidir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "POS ve ATM ekranlarında her zaman yerel para birimi (TRY) seçilerek gizli dinamik kur komisyonlarından kaçınılmalıdır."
+          }
+        }
+      ]
+    },
+    "breadcrumb": {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "UcuzaKal",
+          "item": "https://ucuzakal.pages.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Uçuş Rehberi",
+          "item": "https://ucuzakal.pages.dev/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Doha ➔ İstanbul Uçuş Rehberi: En Doğru Rezervasyon Zamanı ve Rota Planlaması",
+          "item": "https://ucuzakal.pages.dev/blog/flight-doha-istanbul-en-ucuz-gunler/"
+        }
+      ]
+    }
+  },
+  "i18n": {
+    "tr": {
+      "title": "Doha ➔ İstanbul Uçuş Rehberi: En Doğru Rezervasyon Zamanı ve Rota Planlaması",
+      "metaDesc": "Doha ➔ İstanbul Uçuş Rehberi: En Doğru Rezervasyon Zamanı ve Rota Planlaması — UcuzaKal kapsamlı semt, ulaşım ve uzman seyahat rehberi.",
+      "excerpt": "Haftalık uçuş yoğunluğu, erken rezervasyon penceresi ve sezonlara göre rota planlama stratejisi. Doha ➔ İstanbul için hazırlanan bu kapsamlı başucu rehberi; doğru konum seçimi, havalimanı bağlantıları, mevsim dengesi ve İstanbul uçuş rehberi odaklı saha notlarını bir araya getirir.",
+      "keywords": [
+        "İstanbul uçuş rehberi",
+        "İstanbul Havalimanı ulaşım",
+        "İstanbul direkt uçuşlar",
+        "Türkiye seyahat planlaması",
+        "Doha ➔ İstanbul rehberi",
+        "İstanbul uçuş kılavuzu",
+        "UcuzaKal Türkiye",
+        "stanbul",
+        "görülmesi",
+        "gereken",
+        "tarihi"
+      ],
+      "html": "<div class=\"uk-takeaways\" style=\"background:rgba(232,197,90,0.08);border:1px solid rgba(232,197,90,0.35);border-radius:16px;padding:18px 22px;margin:0 0 24px;\">\n          <strong style=\"color:#f5d678;display:block;margin-bottom:10px;font-size:1.05rem;\">✨ Destinasyon Özet Kartı — Editör Rehberi</strong>\n          <p style=\"margin:0 0 12px;line-height:1.8;\"><strong>Özet rehber: Doha ➔ İstanbul rotasında 3–6 hafta önceden yapılan planlama, gündüz inişi ve online bagaj paketiyle en konforlu ve dengeli yolculuğu sağlar.</strong></p>\n          <ul style=\"margin:0;padding-inline-start:20px;line-height:1.8;\">\n            <li><strong>Ana Havalimanları:</strong> İstanbul Havalimanı (IST) ve Sabiha Gökçen Havalimanı (SAW).</li>\n            <li><strong>Havalimanı Ulaşımı:</strong> M11 Gayrettepe-İstanbul Havalimanı metrosu, Havaist ekspres otobüsleri ve M4 Kadıköy-Sabiha Gökçen metrosu.</li>\n            <li><strong>Önerilen Şehir Kartı:</strong> İstanbulkart.</li>\n            <li><strong>Günlük Kişi Başı Bütçe:</strong> $65–$95 (Ekonomik) | $130–$210 (Orta-Üst) | $320+ (Lüks).</li>\n          </ul>\n        </div>\n<p class=\"uk-lead\" style=\"font-size:1.12rem;line-height:1.85;font-weight:500;\">Haftalık uçuş yoğunluğu, erken rezervasyon penceresi ve sezonlara göre rota planlama stratejisi. Doha ➔ İstanbul için hazırlanan bu kapsamlı başucu rehberi; doğru konum seçimi, havalimanı bağlantıları, mevsim dengesi ve İstanbul uçuş rehberi odaklı saha notlarını bir araya getirir.</p>\n<div class=\"uk-fit-verdict\" style=\"background:rgba(15,23,42,0.55);border:1px solid rgba(148,163,184,0.28);border-radius:14px;padding:16px 20px;margin:20px 0;line-height:1.75;\"><p style=\"margin:0 0 10px;\"><strong style=\"color:#4ade80;\">✅ Kimler İçin İdeal?</strong> ±2 gün esnekliğe sahip, havalimanı transferini ve bagaj kurallarını baştan netleştirmek isteyen yolcular için ideal.</p><p style=\"margin:0;\"><strong style=\"color:#f5d678;\">⚠️ Dürüst Editör Notu (Kimler Dikkat Etmeli?)</strong> 20 kg valizle seyahat ediyorsanız yalnızca kabin bagajlı Light tarifeyi seçmeyin; havalimanı bagaj ücretleri toplam maliyeti hızla artırır.</p></div>\n<h2>📅 Doha ➔ İstanbul Hattında Akıllı Takvim ve Rezervasyon Penceresi</h2><p>Salı, Çarşamba ve Cumartesi kalkışları hafta sonu yoğunluğundan uzak daha sakin bir havalimanı deneyimi ve daha geniş koltuk seçeneği sunar.</p>\n<aside class=\"uk-deal-box\" data-mode=\"flight\" style=\"border:1px solid rgba(232,197,90,0.48);background:linear-gradient(135deg,#0f172a,#1e293b);color:#f8fafc;padding:22px;border-radius:16px;margin:26px 0;\"><div class=\"uk-deal-badge\" style=\"color:#e8c55a;font-weight:800;font-size:0.95rem;margin-bottom:6px;\">✨ UcuzaKal Canlı Uçuş Karşılaştırması</div><div class=\"uk-deal-title\" style=\"font-size:1.18rem;font-weight:800;margin-bottom:8px;\">Doha ➔ İstanbul</div><p style=\"margin:0 0 16px;opacity:0.94;line-height:1.7;\">Güncel canlı seçenekler <strong>$129</strong> seviyesinden başlıyor — anlık müsaitliği doğrudan kontrol edin.</p><a href=\"https://tp.media/r?campaign_id=100&amp;marker=798779&amp;p=4114&amp;trs=597953&amp;u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FDOH0701SAW1\" target=\"_blank\" rel=\"nofollow sponsored noopener\" class=\"uk-deal-cta\" style=\"display:inline-block;background:#e8c55a;color:#0b1120;font-weight:800;padding:12px 24px;border-radius:10px;text-decoration:none;\">Canlı Seçenekleri İncele ➔</a></aside>\n<h2 id=\"bolum-1\">1. İstanbul Seyahat Stratejisi ve Mevsim Takvimi</h2>\n        <p>Nisan–Haziran ve Eylül–Kasım ayları hem ılıman hava hem de sakin müze sıraları sunar. Temmuz–Ağustos deniz ve festival zirvesi, Ocak–Mart ise kültür ve gastronomi kaçamakları için en avantajlı dönemdir.</p>\n        <p><strong>UcuzaKal Editör Notu:</strong> İstanbul seyahatinde fark yaratan detay; yalnızca ilk ekrandaki seçeneğe odaklanmak yerine semt dokusu, toplu taşıma bağlantısı ve günlük rota akışını birlikte planlamaktır.</p>\n<figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/flight-doha-istanbul-en-ucuz-gunler/sec_1.webp?v=97ff3addab\" alt=\"İstanbul uçuş ve havalimanı terminali rehberi\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>İstanbul uçuş ve havalimanı terminali rehberi</figcaption></figure>\n<h2 id=\"bolum-2\">2. Doha ➔ İstanbul Hattında Uçuş Sınıfları, Bagaj ve Direkt/Aktarmalı Karşılaştırma</h2>\n        <p>Doha ➔ İstanbul rotasında bilet seçerken yalnızca baz ücrete değil; bagaj hakkına, iniş saatine ve havalimanı bağlantısına birlikte bakmak yolculuk kalitesini belirler:</p>\n        <div class=\"table-wrap\" style=\"overflow-x:auto;\">\n        <table class=\"uk-compare-table\">\n          <thead><tr><th>Uçuş Kategorisi</th><th>Bagaj &amp; Esneklik</th><th>Öne Çıkan Avantaj</th><th>Kimler İçin İdeal?</th></tr></thead>\n          <tbody>\n            <tr><td><strong>Doğrudan Ekonomik (Light)</strong></td><td>8 kg kabin bagajı</td><td>En hızlı ve aktarmasız varış</td><td>3–5 günlük şehir gezginleri</td></tr>\n            <tr><td><strong>Standart Tam Hizmet</strong></td><td>20–30 kg kayıtlı bagaj + kabin</td><td>Havalimanında ek ücret sürprizi yok</td><td>Aileler ve uzun tatiller</td></tr>\n            <tr><td><strong>Tek Aktarmalı Rota</strong></td><td>Havayoluna göre değişken</td><td>Geniş kalkış saati seçeneği</td><td>Esnek programa sahip yolcular</td></tr>\n            <tr><td><strong>Esnek Sınıf (Flex)</strong></td><td>Tam bagaj + tarih değişikliği</td><td>Cezasız plan güncellemesi</td><td>İş seyahatleri</td></tr>\n          </tbody>\n        </table>\n        </div>\n        \n<h2 id=\"bolum-3\">3. Gerçekçi İstanbul Günlük Bütçe Planı ve Akıllı Seyahat İpuçları</h2>\n        <div class=\"table-wrap\" style=\"overflow-x:auto;\">\n        <table class=\"uk-compare-table\">\n          <thead><tr><th>Harcama Kalemi</th><th>Ekonomik Plan ($65–$95)</th><th>Konforlu Plan ($130–$210)</th><th>Lüks Plan ($320+)</th></tr></thead>\n          <tbody>\n            <tr><td><strong>Konaklama (Kişi Başı)</strong></td><td>$28 – $45</td><td>$55 – $95</td><td>$150+</td></tr>\n            <tr><td><strong>Yeme &amp; İçme</strong></td><td>$18 – $28</td><td>$38 – $65</td><td>$95+</td></tr>\n            <tr><td><strong>Şehir İçi Ulaşım</strong></td><td>$4 – $7 (İstanbulkart)</td><td>$12 – $22</td><td>$45+</td></tr>\n            <tr><td><strong>Kültür ve Aktiviteler</strong></td><td>$12 – $18</td><td>$25 – $40</td><td>$70+</td></tr>\n          </tbody>\n        </table>\n        </div>\n        <ol>\n          <li><strong>Yerel Para Birimiyle (TRY) Ödeme:</strong> POS ve ATM'lerde dinamik kur çevirimini reddedin.</li>\n          <li><strong>Resmi Şehir Kartı:</strong> İstanbulkart ile metro, tramvay ve vapur aktarmalarını hızlandırın.</li>\n          <li><strong>Erken Saat Stratejisi:</strong> Ana müze ve tarihi meydanları 09:00'dan önce ziyaret edin.</li>\n          <li><strong>İniş Öncesi eSIM:</strong> Havalimanı sırasına girmeden kesintisiz internetle yola çıkın.</li>\n        </ol>\n<figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/flight-doha-istanbul-en-ucuz-gunler/sec_2.webp?v=be696e7be7\" alt=\"İstanbul varış sonrası şehir merkezi ve ulaşım\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>İstanbul varış sonrası şehir merkezi ve ulaşım</figcaption></figure>\n<h2 id=\"bolum-4\">4. Havalimanı Transferi ve Mutlaka Görülmesi Gereken Duraklar</h2>\n        <p>İstanbul varışlarında <strong>İstanbul Havalimanı (IST) ve Sabiha Gökçen Havalimanı (SAW)</strong> üzerinden <strong>M11 Gayrettepe-İstanbul Havalimanı metrosu, Havaist ekspres otobüsleri ve M4 Kadıköy-Sabiha Gökçen metrosu</strong> ile merkeze kolayca ulaşabilirsiniz.</p>\n        <ul><li><strong>Ayasofya-i Kebir ve Sultanahmet Meydanı</strong></li><li><strong>Topkapı Sarayı ve Gülhane Parkı</strong></li><li><strong>Boğaz Gün Batımı Vapur Turu</strong></li><li><strong>Galata Kulesi ve Karaköy Sahili</strong></li><li><strong>Kapalıçarşı ve Mısır Çarşısı</strong></li><li><strong>Dolmabahçe Sarayı</strong></li><li><strong>Balat ve Kuzguncuk Tarihi Sokakları</strong></li></ul>\n<figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/flight-doha-istanbul-en-ucuz-gunler/sec_3.webp?v=9e523f5ea9\" alt=\"İstanbul gezi rotası ve en güzel manzaralar\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>İstanbul gezi rotası ve en güzel manzaralar</figcaption></figure>\n<h2 id=\"bolum-5\">5. İstanbul Gastronomi Rehberi ve Yerel Lezzetler</h2>\n        <ul><li>Boğaz kenarında serpme Türk kahvaltısı</li><li>Eminönü balık-ekmek ve Karaköy fıstıklı baklavası</li><li>Osmanlı mutfağı güveçleri ve odun ateşinde kebap</li><li>Moda ve Beyoğlu nitelikli kahvecileri</li></ul>\n<figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/flight-doha-istanbul-en-ucuz-gunler/sec_4.webp?v=de8de29c6a\" alt=\"İstanbul yerel Türk mutfağı ve lezzetler\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>İstanbul yerel Türk mutfağı ve lezzetler</figcaption></figure>\n<h2 id=\"bolum-6\">6. Sıkça Sorulan Sorular (SSS — İstanbul)</h2>\n        <div class=\"uk-faq-wrap\"><div class=\"uk-faq-item\"><h3>Doha ➔ İstanbul hattında uçuş planlamak için en ideal günler hangileridir?</h3><p>Salı, Çarşamba ve Cumartesi kalkışları hafta sonu zirvesine kıyasla hem daha sakin terminal deneyimi hem de daha dengeli koltuk müsaitliği sunar.</p></div><div class=\"uk-faq-item\"><h3>Doha ➔ İstanbul güzergâhında direkt uçuş mu aktarmalı uçuş mu tercih edilmeli?</h3><p>Direkt uçuşlar yolculuğu saatlerce kısaltır ve bagaj transfer riskini ortadan kaldırır. Aktarmalı seçenekler yalnızca esnek takvime sahip yolcular için anlamlıdır.</p></div><div class=\"uk-faq-item\"><h3>Pegasus Airlines • PC7119 ve diğer havayollarında bagaj kurallarına nasıl dikkat edilmeli?</h3><p>Ekonomik (Light) biletlerde genellikle 8 kg kabin bagajı yer alır. 20–30 kg kayıtlı bagajı online biletleme sırasında eklemek havalimanı gişesine göre çok daha avantajlıdır.</p></div><div class=\"uk-faq-item\"><h3>İstanbul havalimanından merkeze en hızlı ulaşım nasıl sağlanır?</h3><p>İstanbul Havalimanı (IST) ve Sabiha Gökçen Havalimanı (SAW) varışlarında M11 Gayrettepe-İstanbul Havalimanı metrosu, Havaist ekspres otobüsleri ve M4 Kadıköy-Sabiha Gökçen metrosu en dakik seçeneklerdir. Şehir içi ulaşımda İstanbulkart büyük kolaylık sunar.</p></div><div class=\"uk-faq-item\"><h3>Kartla ödeme yaparken hangi para birimi seçilmelidir?</h3><p>POS ve ATM ekranlarında her zaman yerel para birimi (TRY) seçilerek gizli dinamik kur komisyonlarından kaçınılmalıdır.</p></div></div>\n<aside class=\"uk-deal-box\" data-mode=\"flight\" style=\"border:1px solid rgba(232,197,90,0.48);background:linear-gradient(135deg,#0f172a,#1e293b);color:#f8fafc;padding:22px;border-radius:16px;margin:26px 0;\"><div class=\"uk-deal-badge\" style=\"color:#e8c55a;font-weight:800;font-size:0.95rem;margin-bottom:6px;\">✨ UcuzaKal Canlı Uçuş Karşılaştırması</div><div class=\"uk-deal-title\" style=\"font-size:1.18rem;font-weight:800;margin-bottom:8px;\">Doha ➔ İstanbul</div><p style=\"margin:0 0 16px;opacity:0.94;line-height:1.7;\">Güncel canlı seçenekler <strong>$129</strong> seviyesinden başlıyor — anlık müsaitliği doğrudan kontrol edin.</p><a href=\"https://tp.media/r?campaign_id=100&amp;marker=798779&amp;p=4114&amp;trs=597953&amp;u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FDOH0701SAW1\" target=\"_blank\" rel=\"nofollow sponsored noopener\" class=\"uk-deal-cta\" style=\"display:inline-block;background:#e8c55a;color:#0b1120;font-weight:800;padding:12px 24px;border-radius:10px;text-decoration:none;\">Müsaitliği ve Tarihleri Gör ➔</a></aside>\n<section class=\"uk-internal-links\"><h3>Keşfetmeye Devam Edin: İlgili Türkiye Rehberleri</h3><ul><li><a href=\"https://ucuzakal.pages.dev/blog/hotel-istanbul-4-gunluk-gezi-plani/\" style=\"color:#e8c55a;text-decoration:underline;\">İstanbul 4 Günlük Kusursuz Gezi Planı: Duraklar, Ulaşım ve Konaklama Üssü</a></li><li><a href=\"https://ucuzakal.pages.dev/blog/hotel-istanbul-ucuz-donem-butce-ucuz-donem-butce-20261127/\" style=\"color:#e8c55a;text-decoration:underline;\">İstanbul&#x27;a Ne Zaman Gidilir? Mevsim Takvimi ve Akıllı Bütçe Rehberi</a></li><li><a href=\"https://ucuzakal.pages.dev/blog/flight-moskova-istanbul-en-ucuz-gunler/\" style=\"color:#e8c55a;text-decoration:underline;\">Moskova ➔ İstanbul Uçuş Rehberi: En Doğru Rezervasyon Zamanı ve Rota Planlaması</a></li><li><a href=\"https://ucuzakal.pages.dev/blog/flight-dubai-istanbul-en-ucuz-gunler/\" style=\"color:#e8c55a;text-decoration:underline;\">Dubai ➔ İstanbul Uçuş Rehberi: En Doğru Rezervasyon Zamanı ve Rota Planlaması</a></li></ul></section>\n<section class=\"uk-seo-tags\" style=\"margin-top:26px;padding-top:18px;border-top:1px solid rgba(148,163,184,0.18);\"><strong style=\"display:block;font-size:0.9rem;color:#94a3b8;margin-bottom:8px;\">İlgili Seyahat Konuları</strong><div><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#İstanbul uçuş rehberi</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#İstanbul Havalimanı ulaşım</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#İstanbul direkt uçuşlar</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#Türkiye seyahat planlaması</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#Doha ➔ İstanbul rehberi</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#İstanbul uçuş kılavuzu</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#UcuzaKal Türkiye</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#stanbul</span></div></section>"
+    },
+    "ar": {
+      "title": "دليل السفر الجوي على خط الدوحة ← إسطنبول: أفضل توقيت للحجز وتخطيط الرحلة",
+      "metaDesc": "دليل السفر الجوي على خط الدوحة ← إسطنبول: أفضل توقيت للحجز وتخطيط الرحلة — دليل UcuzaKal المرجعي الشامل للأحياء والمواصلات ونصائح الخبراء.",
+      "excerpt": "دليل شامل حول أنسب أيام الأسبوع للطيران، نافذة الحجز المثالية، وتفادي أوقات الذروة الموسمية. يأخذك هذا الدليل المرجعي الشامل حول الدوحة ← إسطنبول في جولة دقيقة تغطي اختيار الموقع المثالي، تفاصيل المواصلات، وأهم النصائح الميدانية حول طيران الدوحة اسطنبول.",
+      "keywords": [
+        "طيران الدوحة اسطنبول",
+        "دليل الطيران إلى إسطنبول",
+        "مواصلات مطار إسطنبول الجديد",
+        "شروط الأمتعة السفر إلى تركيا",
+        "أفضل وقت لحجز طيران إسطنبول",
+        "دليل الدوحة ← إسطنبول",
+        "طيران الدوحة ← إسطنبول",
+        "السياحة في تركيا",
+        "UcuzaKal"
+      ],
+      "html": "\n        <div dir=\"rtl\" class=\"uk-rtl-article\">\n          <div class=\"uk-takeaways\" style=\"background:rgba(232,197,90,0.08);border:1px solid rgba(232,197,90,0.35);border-radius:16px;padding:18px 22px;margin:0 0 24px;\">\n            <strong style=\"color:#f5d678;display:block;margin-bottom:10px;font-size:1.05rem;\">✨ بطاقة الوجهة السريعة — دليل الخبراء</strong>\n            <p style=\"margin:0 0 12px;line-height:1.8;\"><strong>الخلاصة الميدانية: خط الدوحة ← إسطنبول يمنحك أفضل توازن عند الحجز قبل 3–6 أسابيع واختيار توقيت وصول نهاري يتيح استخدام مواصلات المطار المباشرة دون تكلفة إضافية.</strong></p>\n            <ul style=\"margin:0;padding-inline-start:20px;line-height:1.85;\">\n              <li><strong>المطارات الرئيسية:</strong> مطار إسطنبول الدولي (IST) ومطار صبيحة كوكجن (SAW).</li>\n              <li><strong>وسائل الوصول الأسرع:</strong> مترو المطار السريع M11 نحو غايريت تبه، حافلات هافايست (Havaist) المباشرة، ومترو M4 من مطار صبيحة إلى كاديكوي.</li>\n              <li><strong>بطاقة المواصلات المحلية:</strong> بطاقة إسطنبول كارت (Istanbulkart).</li>\n              <li><strong>الميزانية اليومية التقديرية للفرد:</strong> $65–$95 (اقتصادي) | $130–$210 (مريح) | $320+ (فاخر).</li>\n            </ul>\n          </div>\n\n          <p class=\"uk-lead\" style=\"font-size:1.12rem;line-height:1.95;font-weight:500;\">دليل شامل حول أنسب أيام الأسبوع للطيران، نافذة الحجز المثالية، وتفادي أوقات الذروة الموسمية. يأخذك هذا الدليل المرجعي الشامل حول الدوحة ← إسطنبول في جولة دقيقة تغطي اختيار الموقع المثالي، تفاصيل المواصلات، وأهم النصائح الميدانية حول طيران الدوحة اسطنبول.</p>\n          <div class=\"uk-fit-verdict\" style=\"background:rgba(15,23,42,0.55);border:1px solid rgba(148,163,184,0.28);border-radius:14px;padding:16px 20px;margin:20px 0;line-height:1.75;\"><p style=\"margin:0 0 10px;\"><strong style=\"color:#4ade80;\">✅ لمن يناسب هذا الاختيار؟</strong> مثالي للمسافرين والعائلات الباحثين عن رحلة مريحة ومباشرة على خط الدوحة ← إسطنبول مع تخطيط واضح للأمتعة والوصول إلى الفندق.</p><p style=\"margin:0;\"><strong style=\"color:#f5d678;\">⚠️ ملاحظة صريحة من الخبراء قبل الحجز</strong> تجنّب تذاكر المقصورة فقط (Light) إذا كنت تحمل حقيبة مشحونة 20 كغ أو رحلات الهبوط المتأخر دون حجز توصيل ثابت مسبقاً.</p></div>\n          <h2>📅 التوقيت المثالي لتخطيط رحلتك على خط الدوحة ← إسطنبول</h2><p>تتميّز رحلات منتصف الأسبوع (الثلاثاء والأربعاء والسبت) على مسار <strong>الدوحة ← إسطنبول</strong> بازدحام أقل في المطارات وخيارات مقاعد أوسع مقارنة بنهاية الأسبوع، خصوصاً عند التخطيط قبل 3 إلى 6 أسابيع.</p>\n          <aside class=\"uk-deal-box\" data-mode=\"flight\" style=\"border:1px solid rgba(232,197,90,0.48);background:linear-gradient(135deg,#0f172a,#1e293b);color:#f8fafc;padding:22px;border-radius:16px;margin:26px 0;\"><div class=\"uk-deal-badge\" style=\"color:#e8c55a;font-weight:800;font-size:0.95rem;margin-bottom:6px;\">✨ التحقق المباشر من الرحلات عبر UcuzaKal</div><div class=\"uk-deal-title\" style=\"font-size:1.18rem;font-weight:800;margin-bottom:8px;\">الدوحة ← إسطنبول</div><p style=\"margin:0 0 16px;opacity:0.94;line-height:1.7;\">تتوفر خيارات حية محدثة تبدأ من <strong>$129</strong> — استعرض التوافر المباشر وقارن حسب تواريخ رحلتك.</p><a href=\"https://tp.media/r?campaign_id=100&amp;marker=798779&amp;p=4114&amp;trs=597953&amp;u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FDOH0701SAW1\" target=\"_blank\" rel=\"nofollow sponsored noopener\" class=\"uk-deal-cta\" style=\"display:inline-block;background:#e8c55a;color:#0b1120;font-weight:800;padding:12px 24px;border-radius:10px;text-decoration:none;\">استعرض التوافر المباشر ←</a></aside>\n\n          <h2 id=\"sec-1\">1. استراتيجية التوقيت والفصول الأربعة في إسطنبول</h2>\n          <p>يُعد الربيع (أبريل–يونيو) والخريف (سبتمبر–نوفمبر) أفضل فصول الزيارة لاعتدال الطقس وهدوء المعالم مقارنة بذروة الصيف، فيما يمنحك الشتاء أجواءً ثقافية دافئة ومعدلات إقامة أكثر هدوءاً.</p>\n          <p><strong>رؤية محرري UcuzaKal:</strong> الفرق بين رحلة عادية وتجربة لا تُنسى في إسطنبول يبدأ بفهم خريطة الأحياء وإيقاع المواصلات اليومية وتوزيع ميزانيتك بذكاء بين السكن والموقع والتجارب الأصيلة.</p>\n          <figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/flight-doha-istanbul-en-ucuz-gunler/sec_1.webp?v=97ff3addab\" alt=\"دليل صالات المطار والرحلات الجوية نحو إسطنبول\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>دليل صالات المطار والرحلات الجوية نحو إسطنبول</figcaption></figure>\n\n          <h2 id=\"sec-2\">2. مقارنة فئات الطيران ومسار الدوحة ← إسطنبول</h2>\n          \n            <p>تختلف تجربة السفر على مسار <strong>الدوحة ← إسطنبول</strong> حسب فئة التذكرة والأمتعة وتوقيت الهبوط. الجدول التالي يوضح الفوارق العملية لاختيار الفئة المناسبة لرحلتك:</p>\n            <div class=\"table-wrap\" style=\"overflow-x:auto;\">\n            <table class=\"uk-compare-table\">\n              <thead><tr><th>فئة التذكرة</th><th>الأمتعة المشمولة</th><th>الميزة الرئيسية</th><th>الأنسب لـ</th></tr></thead>\n              <tbody>\n                <tr><td><strong>مباشرة خفيفة (Light)</strong></td><td>حقيبة مقصورة 8 كغ</td><td>وصول سريع دون توقف</td><td>الرحلات القصيرة (3–5 أيام)</td></tr>\n                <tr><td><strong>قياسية شاملة الأمتعة</strong></td><td>حقيبة مشحونة 20–30 كغ + مقصورة</td><td>راحة كاملة دون رسوم مفاجئة بالمطار</td><td>العائلات والرحلات الطويلة</td></tr>\n                <tr><td><strong>رحلة بتوقف واحد</strong></td><td>حسب شركة الطيران</td><td>مرونة أكبر في مواعيد الإقلاع</td><td>المسافرون ذوو الجدول المرن</td></tr>\n                <tr><td><strong>الفئة المرنة (Flex)</strong></td><td>أمتعة كاملة + تعديل مرن</td><td>تغيير التاريخ دون غرامات عالية</td><td>رحلات العمل والمواعيد المتغيرة</td></tr>\n              </tbody>\n            </table>\n            </div>\n            \n\n          <h2 id=\"sec-3\">3. تخطيط الميزانية اليومية وأهم نصائح السفر الذكي</h2>\n          <div class=\"table-wrap\" style=\"overflow-x:auto;\">\n          <table class=\"uk-compare-table\">\n            <thead><tr><th>بند المصروف</th><th>الخطة الاقتصادية ($65–$95)</th><th>الخطة المريحة ($130–$210)</th><th>التجربة الفاخرة ($320+)</th></tr></thead>\n            <tbody>\n              <tr><td><strong>الإقامة (حصة الفرد)</strong></td><td>$28 – $45</td><td>$55 – $95</td><td>$150+</td></tr>\n              <tr><td><strong>الطعام والمقاهي</strong></td><td>$18 – $28</td><td>$38 – $65</td><td>$95+</td></tr>\n              <tr><td><strong>المواصلات اليومية</strong></td><td>$4 – $7</td><td>$12 – $22</td><td>$45+</td></tr>\n              <tr><td><strong>الأنشطة والمعالم</strong></td><td>$12 – $18</td><td>$25 – $40</td><td>$70+</td></tr>\n            </tbody>\n          </table>\n          </div>\n          <ol>\n            <li><strong>ادفع بالليرة التركية دائماً (TRY):</strong> ارفض التحويل الفوري لعملة بلدك عند أجهزة الدفع لتفادي عمولات خفية.</li>\n            <li><strong>استخرج بطاقة إسطنبول كارت (Istanbulkart) فور الوصول:</strong> تسهّل استخدام المترو والترام والعبّارات بتكلفة منخفضة.</li>\n            <li><strong>ابدأ جولات المعالم قبل 09:00 صباحاً:</strong> تتفادى الطوابير وتلتقط صوراً هادئة بإضاءة مثالية.</li>\n            <li><strong>جهّز شريحة eSIM قبل الإقلاع:</strong> تضمن اتصالاً فورياً للخرائط والمواصلات لحظة الهبوط.</li>\n          </ol>\n          <figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/flight-doha-istanbul-en-ucuz-gunler/sec_2.webp?v=be696e7be7\" alt=\"معالم إسطنبول والمواصلات السريعة من المطار\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>معالم إسطنبول والمواصلات السريعة من المطار</figcaption></figure>\n\n          <h2 id=\"sec-4\">4. المواصلات من المطار وأبرز معالم إسطنبول</h2>\n          <p>تبدأ رحلتك عبر <strong>مطار إسطنبول الدولي (IST) ومطار صبيحة كوكجن (SAW)</strong> مع شبكة نقل موثوقة تشمل <strong>مترو المطار السريع M11 نحو غايريت تبه، حافلات هافايست (Havaist) المباشرة، ومترو M4 من مطار صبيحة إلى كاديكوي</strong>. احرص على تضمين هذه المحطات الأساسية في برنامجك:</p>\n          <ul><li><strong>مسجد آيا صوفيا وميدان السلطان أحمد</strong></li><li><strong>قصر توبكابي وحديقة غولهانه</strong></li><li><strong>رحلة العبّارة في مضيق البوسفور عند الغروب</strong></li><li><strong>برج غلطة وممشى كاراكوي</strong></li><li><strong>البازار الكبير وسوق التوابل المصري</strong></li><li><strong>قصر دولمة بهجة على البوسفور</strong></li><li><strong>أحياء بلاط وكوزغونجوك الملونة</strong></li></ul>\n          <figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/flight-doha-istanbul-en-ucuz-gunler/sec_3.webp?v=9e523f5ea9\" alt=\"أجمل الإطلالات والمعالم السياحية في إسطنبول\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>أجمل الإطلالات والمعالم السياحية في إسطنبول</figcaption></figure>\n\n          <h2 id=\"sec-5\">5. المطبخ المحلي وأشهر الأطباق والحلويات الأصيلة</h2>\n          <ul><li>الفطور التركي المتكامل بإطلالة على مضيق البوسفور</li><li>شطيرة السمك الطازج في أمينونو وبقلاوة كاراكوي بالفستق</li><li>المشويات العثمانية وطواجن الفخار والكباب التركي الأصيل</li><li>القهوة التركية المختصة والحلويات التقليدية في بيوغلو ومودا</li></ul>\n          <figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/flight-doha-istanbul-en-ucuz-gunler/sec_4.webp?v=de8de29c6a\" alt=\"تجربة المطبخ والحلويات التركية في إسطنبول\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>تجربة المطبخ والحلويات التركية في إسطنبول</figcaption></figure>\n\n          <h2 id=\"sec-6\">6. الأسئلة الشائعة حول الدوحة ← إسطنبول</h2>\n          <div class=\"uk-faq-wrap\"><div class=\"uk-faq-item\"><h3>ما هو أفضل وقت لزيارة إسطنبول والتخطيط لرحلة متوازنة؟</h3><p>تُعد فترتا الربيع (أبريل–يونيو) والخريف (سبتمبر–نوفمبر) الأفضل من حيث اعتدال الطقس وهدوء المعالم، كما يُنصح بالتخطيط قبل 3 إلى 6 أسابيع للحصول على أوسع خيارات الإقامة والرحلات.</p></div><div class=\"uk-faq-item\"><h3>ما هي أسرع وأوفر طريقة للتنقل من المطار إلى وسط إسطنبول؟</h3><p>تخدم المدينة عبر مطار إسطنبول الدولي (IST) ومطار صبيحة كوكجن (SAW)، وتُعد مترو المطار السريع M11 نحو غايريت تبه، حافلات هافايست (Havaist) المباشرة، ومترو M4 من مطار صبيحة إلى كاديكوي أسرع وأدق الوسائل. وللتنقل اليومي داخل المدينة، تمنحك بطاقة إسطنبول كارت (Istanbulkart) توفيراً ملموساً مقارنة بالتذاكر الفردية.</p></div><div class=\"uk-faq-item\"><h3>ما هو أفضل حي للسكن في إسطنبول للعائلات والزيارة الأولى؟</h3><p>للزيارة الأولى والمعالم التاريخية يتصدر السلطان أحمد والفاتح، بينما تتفوق شيشلي ونيشانتاشي في الشقق الفندقية الواسعة للعائلات، وتبقى بشكتاش وخط البوسفور العنوان الأبرز للإقامة الفاخرة.</p></div><div class=\"uk-faq-item\"><h3>هل الشقق الفندقية أم الفنادق أم المنتجعات أنسب في إسطنبول؟</h3><p>للرحلات القصيرة (2–4 ليالٍ) توفر الفنادق المركزية مرونة عالية، أما للعائلات من 4 أفراد فأكثر فتوفر الشقق الفندقية المزوّدة بمطبخ راحة وخصوصية أعلى، بينما تتفوق المنتجعات الشاملة في رحلات الاستجمام.</p></div><div class=\"uk-faq-item\"><h3>كم تبلغ الميزانية اليومية التقريبية للشخص في إسطنبول؟</h3><p>تتراوح الميزانية الاقتصادية حول $65–$95 يومياً، والمتوسطة المريحة حول $130–$210، بينما تبدأ تجربة الفنادق الفاخرة والمطاعم الراقية من $320+ يومياً.</p></div><div class=\"uk-faq-item\"><h3>كيف أتجنب خسارة فروقات الصرف عند الدفع بالبطاقة في تركيا؟</h3><p>اختر دائماً الدفع أو السحب بالليرة التركية (TRY) على أجهزة الدفع والصراف الآلي، وارفض خيار التحويل الفوري لعملة بلدك لتجنب عمولة خفية تتراوح بين 6% و11%.</p></div></div>\n          <aside class=\"uk-deal-box\" data-mode=\"flight\" style=\"border:1px solid rgba(232,197,90,0.48);background:linear-gradient(135deg,#0f172a,#1e293b);color:#f8fafc;padding:22px;border-radius:16px;margin:26px 0;\"><div class=\"uk-deal-badge\" style=\"color:#e8c55a;font-weight:800;font-size:0.95rem;margin-bottom:6px;\">✨ التحقق المباشر من الرحلات عبر UcuzaKal</div><div class=\"uk-deal-title\" style=\"font-size:1.18rem;font-weight:800;margin-bottom:8px;\">الدوحة ← إسطنبول</div><p style=\"margin:0 0 16px;opacity:0.94;line-height:1.7;\">تتوفر خيارات حية محدثة تبدأ من <strong>$129</strong> — استعرض التوافر المباشر وقارن حسب تواريخ رحلتك.</p><a href=\"https://tp.media/r?campaign_id=100&amp;marker=798779&amp;p=4114&amp;trs=597953&amp;u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FDOH0701SAW1\" target=\"_blank\" rel=\"nofollow sponsored noopener\" class=\"uk-deal-cta\" style=\"display:inline-block;background:#e8c55a;color:#0b1120;font-weight:800;padding:12px 24px;border-radius:10px;text-decoration:none;\">قارن الخيارات المتاحة لتواريخك ←</a></aside>\n          <section class=\"uk-internal-links\"><h3>واصل الاستكشاف: أدلة سياحية مرتبطة بهذه الوجهة</h3><ul><li><a href=\"https://ucuzakal.pages.dev/blog/hotel-istanbul-4-gunluk-gezi-plani/?lang=ar\" style=\"color:#e8c55a;text-decoration:underline;\">أفضل جدول سياحي في إسطنبول لمدة 4 أيام: المعالم، المواصلات وأين تسكن</a></li><li><a href=\"https://ucuzakal.pages.dev/blog/hotel-istanbul-ucuz-donem-butce-ucuz-donem-butce-20261127/?lang=ar\" style=\"color:#e8c55a;text-decoration:underline;\">متى تزور إسطنبول؟ دليل الفصول الأربعة وتخطيط الميزانية بذكاء</a></li><li><a href=\"https://ucuzakal.pages.dev/blog/flight-moskova-istanbul-en-ucuz-gunler/?lang=ar\" style=\"color:#e8c55a;text-decoration:underline;\">دليل السفر الجوي على خط موسكو ← إسطنبول: أفضل توقيت للحجز وتخطيط الرحلة</a></li><li><a href=\"https://ucuzakal.pages.dev/blog/flight-dubai-istanbul-en-ucuz-gunler/?lang=ar\" style=\"color:#e8c55a;text-decoration:underline;\">دليل السفر الجوي على خط دبي ← إسطنبول: أفضل توقيت للحجز وتخطيط الرحلة</a></li></ul></section>\n          <section class=\"uk-seo-tags\" style=\"margin-top:26px;padding-top:18px;border-top:1px solid rgba(148,163,184,0.18);\"><strong style=\"display:block;font-size:0.9rem;color:#94a3b8;margin-bottom:8px;\">محاور هذا الدليل السياحي</strong><div><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#طيران الدوحة اسطنبول</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#دليل الطيران إلى إسطنبول</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#مواصلات مطار إسطنبول الجديد</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#شروط الأمتعة السفر إلى تركيا</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#أفضل وقت لحجز طيران إسطنبول</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#دليل الدوحة ← إسطنبول</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#طيران الدوحة ← إسطنبول</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#السياحة في تركيا</span></div></section>\n        </div>\n        "
+    },
+    "ru": {
+      "title": "Гид по перелету Доха ➔ Стамбул: оптимальное время бронирования и выбор дней",
+      "metaDesc": "Гид по перелету Доха ➔ Стамбул: оптимальное время бронирования и выбор дней — экспертный путеводитель UcuzaKal по районам, логистике и планированию.",
+      "excerpt": "Разбор лучших дней вылета, сезонных пиков и стратегии раннего планирования перелета. В этом подробном путеводителе по направлению Доха ➔ Стамбул собраны проверенные советы по выбору района, транспорту, сезонности и ключевым нюансам «когда лучше покупать авиабилеты в стамбул».",
+      "keywords": [
+        "когда лучше покупать авиабилеты в стамбул",
+        "перелет в Стамбул гид",
+        "как добраться из аэропорта Стамбула",
+        "прямые рейсы в Стамбул",
+        "правила багажа в Турцию",
+        "гид Доха ➔ Стамбул",
+        "перелет Доха ➔ Стамбул",
+        "Турция",
+        "UcuzaKal"
+      ],
+      "html": "\n        <div class=\"uk-takeaways\" style=\"background:rgba(232,197,90,0.08);border:1px solid rgba(232,197,90,0.35);border-radius:16px;padding:18px 22px;margin:0 0 24px;\">\n          <strong style=\"color:#f5d678;display:block;margin-bottom:10px;font-size:1.05rem;\">✨ Краткий паспорт направления</strong>\n          <p style=\"margin:0 0 12px;line-height:1.8;\"><strong>Главный ориентир: на маршруте Доха ➔ Стамбул оптимально бронировать билеты за 3–6 недель, заранее сверяя норму багажа и время прилета под городской транспорт.</strong></p>\n          <ul style=\"margin:0;padding-inline-start:20px;line-height:1.8;\">\n            <li><strong>Аэропорты:</strong> Международный аэропорт Стамбула (IST) и аэропорт Сабиха Гёкчен (SAW).</li>\n            <li><strong>Транспорт из аэропорта:</strong> скоростное метро M11 до Гайреттепе, экспресс-автобусы Havaist и линия метро M4 из Сабиха Гёкчен.</li>\n            <li><strong>Городская карта:</strong> транспортная карта Istanbulkart.</li>\n            <li><strong>Ориентир дневного бюджета:</strong> $65–$95 | $130–$210 | $320+.</li>\n          </ul>\n        </div>\n        <p class=\"uk-lead\" style=\"font-size:1.12rem;line-height:1.85;font-weight:500;\">Разбор лучших дней вылета, сезонных пиков и стратегии раннего планирования перелета. В этом подробном путеводителе по направлению Доха ➔ Стамбул собраны проверенные советы по выбору района, транспорту, сезонности и ключевым нюансам «когда лучше покупать авиабилеты в стамбул».</p>\n        <div class=\"uk-fit-verdict\" style=\"background:rgba(15,23,42,0.55);border:1px solid rgba(148,163,184,0.28);border-radius:14px;padding:16px 20px;margin:20px 0;line-height:1.75;\"><p style=\"margin:0 0 10px;\"><strong style=\"color:#4ade80;\">✅ Кому идеально подойдет?</strong> Подходит самостоятельным путешественникам и семьям, которым важны предсказуемая логистика, прямой рейс и прозрачная итоговая стоимость.</p><p style=\"margin:0;\"><strong style=\"color:#f5d678;\">⚠️ Честное предупреждение редакции</strong> Избегайте тарифов без багажа при перелете с чемоданом от 15 кг и заранее продумайте способ оплаты трансфера на месте.</p></div>\n        <h2>📅 Оптимальный календарь планирования перелета Доха ➔ Стамбул</h2><p>Вылеты во вторник, среду и субботу обычно комфортнее по загрузке аэропортов и дают лучший выбор стыковок при планировании за 3–6 недель.</p>\n        <aside class=\"uk-deal-box\" data-mode=\"flight\" style=\"border:1px solid rgba(232,197,90,0.48);background:linear-gradient(135deg,#0f172a,#1e293b);color:#f8fafc;padding:22px;border-radius:16px;margin:26px 0;\"><div class=\"uk-deal-badge\" style=\"color:#e8c55a;font-weight:800;font-size:0.95rem;margin-bottom:6px;\">✨ Живая проверка авиарейсов UcuzaKal</div><div class=\"uk-deal-title\" style=\"font-size:1.18rem;font-weight:800;margin-bottom:8px;\">Доха ➔ Стамбул</div><p style=\"margin:0 0 16px;opacity:0.94;line-height:1.7;\">Актуальные варианты на ближайшие даты начинаются от <strong>$129</strong> — проверьте наличие напрямую.</p><a href=\"https://tp.media/r?campaign_id=100&amp;marker=798779&amp;p=4114&amp;trs=597953&amp;u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FDOH0701SAW1\" target=\"_blank\" rel=\"nofollow sponsored noopener\" class=\"uk-deal-cta\" style=\"display:inline-block;background:#e8c55a;color:#0b1120;font-weight:800;padding:12px 24px;border-radius:10px;text-decoration:none;\">Проверить живые варианты ➔</a></aside>\n        <h2 id=\"sec-1\">1. Сезонность и стратегия поездки в Стамбул</h2>\n        <p>Апрель–июнь и сентябрь–ноябрь радуют мягкой погодой и меньшими очередями в музеях. Зима идеальна для гастрономии, шопинга и уютных хаммамов без летнего ажиотажа.</p>\n        <p><strong>Инсайт редакции UcuzaKal:</strong> Главный секрет комфортной поездки в Стамбул — правильно подобранная база рядом с транспортом и понимание реальных локальных деталей еще до бронирования.</p>\n        <figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/flight-doha-istanbul-en-ucuz-gunler/sec_1.webp?v=97ff3addab\" alt=\"Терминал аэропорта и авиарейсы в Стамбул\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>Терминал аэропорта и авиарейсы в Стамбул</figcaption></figure>\n        <h2 id=\"sec-2\">2. Сравнение тарифов на маршруте Доха ➔ Стамбул</h2>\n        \n            <div class=\"table-wrap\" style=\"overflow-x:auto;\">\n            <table class=\"uk-compare-table\">\n              <thead><tr><th>Тип тарифа</th><th>Норма багажа</th><th>Главное преимущество</th><th>Кому подходит</th></tr></thead>\n              <tbody>\n                <tr><td><strong>Прямой эконом (Light)</strong></td><td>Ручная кладь 8 кг</td><td>Минимальное время в пути</td><td>Короткие поездки на 3–5 дней</td></tr>\n                <tr><td><strong>Стандарт с багажом</strong></td><td>Багаж 20–30 кг + ручная кладь</td><td>Без неожиданных доплат в аэропорту</td><td>Семьи и отпуск от 7 дней</td></tr>\n                <tr><td><strong>С 1 пересадкой</strong></td><td>По правилам перевозчика</td><td>Гибкий выбор времени вылета</td><td>Путешественники без жестких рамок</td></tr>\n                <tr><td><strong>Гибкий (Flex)</strong></td><td>Полный багаж + обмен дат</td><td>Изменение билета без крупных штрафов</td><td>Деловые поездки</td></tr>\n              </tbody>\n            </table>\n            </div>\n            \n        <h2 id=\"sec-3\">3. Логистика из аэропорта и главные локации</h2>\n        <p>По прилету в <strong>Международный аэропорт Стамбула (IST) и аэропорт Сабиха Гёкчен (SAW)</strong> удобнее всего использовать <strong>скоростное метро M11 до Гайреттепе, экспресс-автобусы Havaist и линия метро M4 из Сабиха Гёкчен</strong>.</p>\n        <ul><li><strong>Айя-София и площадь Султанахмет</strong></li><li><strong>Дворец Топкапы и парк Гюльхане</strong></li><li><strong>Закатный паром по проливу Босфор</strong></li><li><strong>Галатская башня и квартал Каракёй</strong></li><li><strong>Гранд-Базар и Египетский рынок специй</strong></li><li><strong>Дворец Долмабахче</strong></li><li><strong>Исторические кварталы Балат и Кузгунджук</strong></li></ul>\n        <figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/flight-doha-istanbul-en-ucuz-gunler/sec_2.webp?v=be696e7be7\" alt=\"Центр города Стамбул и транспорт после прилета\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>Центр города Стамбул и транспорт после прилета</figcaption></figure>\n        <h2 id=\"sec-4\">4. Локальная кухня и гастрономия города Стамбул</h2>\n        <ul><li>Традиционный турецкий завтрак с видом на Босфор</li><li>Балык-экмек в Эминёню и свежая фисташковая пахлава в Каракёе</li><li>Блюда османской кухни и кебабы на углях</li><li>Кофейни третьей волны в Бейоглу и Моде</li></ul>\n        <figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/flight-doha-istanbul-en-ucuz-gunler/sec_3.webp?v=9e523f5ea9\" alt=\"Панорамные виды и лучшие маршруты в городе Стамбул\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>Панорамные виды и лучшие маршруты в городе Стамбул</figcaption></figure>\n        <figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/flight-doha-istanbul-en-ucuz-gunler/sec_4.webp?v=de8de29c6a\" alt=\"Турецкая кухня и сладости в городе Стамбул\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>Турецкая кухня и сладости в городе Стамбул</figcaption></figure>\n        <h2 id=\"sec-5\">5. Частые вопросы о направлении Доха ➔ Стамбул</h2>\n        <div class=\"uk-faq-wrap\"><div class=\"uk-faq-item\"><h3>Когда лучше всего планировать поездку в Стамбул?</h3><p>Весна (апрель–июнь) и осень (сентябрь–ноябрь) обеспечивают идеальный баланс мягкой погоды и комфортной загрузки, а бронирование за 3–6 недель открывает лучший выбор.</p></div><div class=\"uk-faq-item\"><h3>Как удобнее добраться из аэропорта в центр города Стамбул?</h3><p>Город обслуживают Международный аэропорт Стамбула (IST) и аэропорт Сабиха Гёкчен (SAW). Оптимальные варианты: скоростное метро M11 до Гайреттепе, экспресс-автобусы Havaist и линия метро M4 из Сабиха Гёкчен. Для ежедневных поездок оформите транспортная карта Istanbulkart.</p></div><div class=\"uk-faq-item\"><h3>Какой район в Стамбуле выбрать для проживания?</h3><p>Для экскурсий лучше всего подходит Султанахмет и Фатих, для семей и апартаментов — Шишли и Нишанташи, а для премиального отдыха — Бешикташ и берег Босфора.</p></div><div class=\"uk-faq-item\"><h3>Какой реальный дневной бюджет закладывать в Стамбуле?</h3><p>Эконом-формат — около $65–$95 в день, комфортный средний уровень — $130–$210, а премиальный отдых — от $320+ на человека.</p></div><div class=\"uk-faq-item\"><h3>В какой валюте выгоднее оплачивать покупки в Турции?</h3><p>Всегда выбирайте списание в турецких лирах (TRY) на терминалах и в банкоматах, отказываясь от мгновенной конвертации, чтобы избежать комиссии 6%–11%.</p></div></div>\n        <aside class=\"uk-deal-box\" data-mode=\"flight\" style=\"border:1px solid rgba(232,197,90,0.48);background:linear-gradient(135deg,#0f172a,#1e293b);color:#f8fafc;padding:22px;border-radius:16px;margin:26px 0;\"><div class=\"uk-deal-badge\" style=\"color:#e8c55a;font-weight:800;font-size:0.95rem;margin-bottom:6px;\">✨ Живая проверка авиарейсов UcuzaKal</div><div class=\"uk-deal-title\" style=\"font-size:1.18rem;font-weight:800;margin-bottom:8px;\">Доха ➔ Стамбул</div><p style=\"margin:0 0 16px;opacity:0.94;line-height:1.7;\">Актуальные варианты на ближайшие даты начинаются от <strong>$129</strong> — проверьте наличие напрямую.</p><a href=\"https://tp.media/r?campaign_id=100&amp;marker=798779&amp;p=4114&amp;trs=597953&amp;u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FDOH0701SAW1\" target=\"_blank\" rel=\"nofollow sponsored noopener\" class=\"uk-deal-cta\" style=\"display:inline-block;background:#e8c55a;color:#0b1120;font-weight:800;padding:12px 24px;border-radius:10px;text-decoration:none;\">Смотреть наличие на ваши даты ➔</a></aside>\n        <section class=\"uk-internal-links\"><h3>Читайте также: подробные гиды по Турции</h3><ul><li><a href=\"https://ucuzakal.pages.dev/blog/hotel-istanbul-4-gunluk-gezi-plani/?lang=ru\" style=\"color:#e8c55a;text-decoration:underline;\">Идеальный маршрут по Стамбуле на 4 дня: локации, логистика и выбор базы</a></li><li><a href=\"https://ucuzakal.pages.dev/blog/hotel-istanbul-ucuz-donem-butce-ucuz-donem-butce-20261127/?lang=ru\" style=\"color:#e8c55a;text-decoration:underline;\">Когда лучше ехать в Стамбул: календарь сезонов и разумный бюджет</a></li><li><a href=\"https://ucuzakal.pages.dev/blog/flight-moskova-istanbul-en-ucuz-gunler/?lang=ru\" style=\"color:#e8c55a;text-decoration:underline;\">Гид по перелету Москва ➔ Стамбул: оптимальное время бронирования и выбор дней</a></li><li><a href=\"https://ucuzakal.pages.dev/blog/flight-dubai-istanbul-en-ucuz-gunler/?lang=ru\" style=\"color:#e8c55a;text-decoration:underline;\">Гид по перелету Дубай ➔ Стамбул: оптимальное время бронирования и выбор дней</a></li></ul></section>\n        <section class=\"uk-seo-tags\" style=\"margin-top:26px;padding-top:18px;border-top:1px solid rgba(148,163,184,0.18);\"><strong style=\"display:block;font-size:0.9rem;color:#94a3b8;margin-bottom:8px;\">Ключевые темы гида</strong><div><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#когда лучше покупать авиабилеты в стамбул</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#перелет в Стамбул гид</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#как добраться из аэропорта Стамбула</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#прямые рейсы в Стамбул</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#правила багажа в Турцию</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#гид Доха ➔ Стамбул</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#перелет Доха ➔ Стамбул</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#Турция</span></div></section>\n        "
+    },
+    "en": {
+      "title": "Doha ➔ Istanbul Flight Planning Guide: Best Booking Windows & Route Timing",
+      "metaDesc": "Doha ➔ Istanbul Flight Planning Guide: Best Booking Windows & Route Timing — Authoritative UcuzaKal travel guide to districts, transit & local tips.",
+      "excerpt": "Evergreen blueprint covering weekly fare patterns, booking windows, and seasonal timing. This timeless travel blueprint for Doha ➔ Istanbul breaks down neighborhood trade-offs, airport logistics, seasonal rhythms, and insider guidance on Istanbul flight guide.",
+      "keywords": [
+        "Istanbul flight guide",
+        "Istanbul Airport to city center",
+        "direct flights to Istanbul",
+        "Turkey arrival logistics",
+        "Doha ➔ Istanbul travel guide",
+        "Türkiye travel",
+        "UcuzaKal"
+      ],
+      "html": "\n        <div class=\"uk-takeaways\" style=\"background:rgba(232,197,90,0.08);border:1px solid rgba(232,197,90,0.35);border-radius:16px;padding:18px 22px;margin:0 0 24px;\">\n          <strong style=\"color:#f5d678;display:block;margin-bottom:10px;font-size:1.05rem;\">✨ Destination Snapshot at a Glance</strong>\n          <p style=\"margin:0 0 12px;line-height:1.8;\"><strong>At a glance: planning Doha ➔ Istanbul 3–6 weeks ahead with daytime arrival and pre-bundled luggage consistently delivers the smoothest door-to-hotel journey.</strong></p>\n          <ul style=\"margin:0;padding-inline-start:20px;line-height:1.8;\">\n            <li><strong>Primary Airports:</strong> Istanbul Airport (IST) and Sabiha Gökçen Airport (SAW).</li>\n            <li><strong>Airport Connections:</strong> the M11 high-speed airport metro to Gayrettepe, Havaist express coaches, and the M4 metro line from SAW.</li>\n            <li><strong>Local Transit Pass:</strong> Istanbulkart transit pass.</li>\n            <li><strong>Daily Budget Range:</strong> $65–$95 | $130–$210 | $320+.</li>\n          </ul>\n        </div>\n        <p class=\"uk-lead\" style=\"font-size:1.12rem;line-height:1.85;font-weight:500;\">Evergreen blueprint covering weekly fare patterns, booking windows, and seasonal timing. This timeless travel blueprint for Doha ➔ Istanbul breaks down neighborhood trade-offs, airport logistics, seasonal rhythms, and insider guidance on Istanbul flight guide.</p>\n        <div class=\"uk-fit-verdict\" style=\"background:rgba(15,23,42,0.55);border:1px solid rgba(148,163,184,0.28);border-radius:14px;padding:16px 20px;margin:20px 0;line-height:1.75;\"><p style=\"margin:0 0 10px;\"><strong style=\"color:#4ade80;\">✅ Ideal Traveler Profile</strong> Best for travelers who value direct routing, predictable baggage rules, and effortless rail or express-bus links into Istanbul.</p><p style=\"margin:0;\"><strong style=\"color:#f5d678;\">⚠️ Honest Editorial Heads-Up</strong> Skip cabin-only Light tickets if traveling with a 20 kg suitcase—airport gate baggage surcharges quickly erase upfront savings.</p></div>\n        <h2>📅 Smart Timing &amp; Weekly Patterns on Doha ➔ Istanbul</h2><p>Midweek departures (Tuesday, Wednesday, and Saturday) routinely pair calmer airport terminals with wider fare availability when planned 3–6 weeks in advance.</p>\n        <aside class=\"uk-deal-box\" data-mode=\"flight\" style=\"border:1px solid rgba(232,197,90,0.48);background:linear-gradient(135deg,#0f172a,#1e293b);color:#f8fafc;padding:22px;border-radius:16px;margin:26px 0;\"><div class=\"uk-deal-badge\" style=\"color:#e8c55a;font-weight:800;font-size:0.95rem;margin-bottom:6px;\">✨ UcuzaKal Live Flight Availability Check</div><div class=\"uk-deal-title\" style=\"font-size:1.18rem;font-weight:800;margin-bottom:8px;\">Doha ➔ Istanbul</div><p style=\"margin:0 0 16px;opacity:0.94;line-height:1.7;\">Verified real-time options currently open around <strong>$129</strong> — inspect live dates and direct booking terms.</p><a href=\"https://tp.media/r?campaign_id=100&amp;marker=798779&amp;p=4114&amp;trs=597953&amp;u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FDOH0701SAW1\" target=\"_blank\" rel=\"nofollow sponsored noopener\" class=\"uk-deal-cta\" style=\"display:inline-block;background:#e8c55a;color:#0b1120;font-weight:800;padding:12px 24px;border-radius:10px;text-decoration:none;\">Explore Live Availability ➔</a></aside>\n        <h2 id=\"sec-1\">1. Seasons, Rhythm &amp; Local Strategy in Istanbul</h2>\n        <p>April–June and September–November combine crisp sightseeing weather with shorter museum lines, while winter delivers atmospheric hammams and quieter luxury stays.</p>\n        <p><strong>UcuzaKal Editorial Insight:</strong> Experienced travelers in Istanbul focus on door-to-door rhythm—pairing walkable transit bases with authentic local neighborhoods rather than chasing surface-level listings.</p>\n        <figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/flight-doha-istanbul-en-ucuz-gunler/sec_1.webp?v=97ff3addab\" alt=\"Airport terminal and flight guide for Istanbul\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>Airport terminal and flight guide for Istanbul</figcaption></figure>\n        <h2 id=\"sec-2\">2. Fare & Baggage Comparison for Doha ➔ Istanbul</h2>\n        \n            <div class=\"table-wrap\" style=\"overflow-x:auto;\">\n            <table class=\"uk-compare-table\">\n              <thead><tr><th>Fare Tier</th><th>Luggage Allowance</th><th>Key Advantage</th><th>Best Suited For</th></tr></thead>\n              <tbody>\n                <tr><td><strong>Direct Economy (Light)</strong></td><td>8 kg cabin bag</td><td>Fastest non-stop transit</td><td>3–5 day city breaks</td></tr>\n                <tr><td><strong>Standard Checked-Bag</strong></td><td>20–30 kg checked + cabin</td><td>Zero gate-fee surprises</td><td>Families &amp; 7+ day trips</td></tr>\n                <tr><td><strong>1-Stop Routing</strong></td><td>Carrier-dependent</td><td>Flexible departure times</td><td>Schedule-flexible travelers</td></tr>\n                <tr><td><strong>Flexible Ticket (Flex)</strong></td><td>Full luggage + changes</td><td>Low-friction date adjustments</td><td>Business &amp; evolving plans</td></tr>\n              </tbody>\n            </table>\n            </div>\n            \n        <h2 id=\"sec-3\">3. Airport Transfers &amp; Essential Highlights in Istanbul</h2>\n        <p>Arriving through <strong>Istanbul Airport (IST) and Sabiha Gökçen Airport (SAW)</strong> links smoothly with <strong>the M11 high-speed airport metro to Gayrettepe, Havaist express coaches, and the M4 metro line from SAW</strong>.</p>\n        <ul><li><strong>Hagia Sophia &amp; Sultanahmet Square</strong></li><li><strong>Topkapı Palace &amp; Gülhane Park</strong></li><li><strong>Sunset Bosphorus Ferry Crossing</strong></li><li><strong>Galata Tower &amp; Karaköy Waterfront</strong></li><li><strong>Grand Bazaar &amp; Egyptian Spice Market</strong></li><li><strong>Dolmabahçe Palace</strong></li><li><strong>Colorful Streets of Balat &amp; Kuzguncuk</strong></li></ul>\n        <figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/flight-doha-istanbul-en-ucuz-gunler/sec_2.webp?v=be696e7be7\" alt=\"Istanbul city center highlights and airport transfers\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>Istanbul city center highlights and airport transfers</figcaption></figure>\n        <h2 id=\"sec-4\">4. Authentic Local Turkish Food &amp; Culinary Traditions</h2>\n        <ul><li>Full Turkish spread breakfast overlooking the Bosphorus</li><li>Grilled fish wraps in Eminönü and pistachio baklava in Karaköy</li><li>Slow-cooked Ottoman stews and charcoal-grilled kebabs</li><li>Specialty coffee roasters across Beyoğlu and Moda</li></ul>\n        <figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/flight-doha-istanbul-en-ucuz-gunler/sec_3.webp?v=9e523f5ea9\" alt=\"Scenic landmarks and itinerary in Istanbul\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>Scenic landmarks and itinerary in Istanbul</figcaption></figure>\n        <figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/flight-doha-istanbul-en-ucuz-gunler/sec_4.webp?v=de8de29c6a\" alt=\"Local Turkish food and sweets in Istanbul\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>Local Turkish food and sweets in Istanbul</figcaption></figure>\n        <h2 id=\"sec-5\">5. Frequently Asked Questions</h2>\n        <div class=\"uk-faq-wrap\"><div class=\"uk-faq-item\"><h3>When is the best season to visit Istanbul?</h3><p>April–June and September–November pair comfortable sightseeing temperatures with calmer crowds, while planning 3–6 weeks ahead gives the broadest accommodation and flight choice.</p></div><div class=\"uk-faq-item\"><h3>What is the smoothest airport transfer into Istanbul?</h3><p>Arrivals via Istanbul Airport (IST) and Sabiha Gökçen Airport (SAW) connect efficiently through the M11 high-speed airport metro to Gayrettepe, Havaist express coaches, and the M4 metro line from SAW. Picking up Istanbulkart transit pass streamlines citywide public transit.</p></div><div class=\"uk-faq-item\"><h3>Which neighborhood is best to stay in Istanbul?</h3><p>Stay in Sultanahmet &amp; Fatih for first-time landmarks, Şişli &amp; Nişantaşı for spacious family residences, or Beşiktaş &amp; Bosphorus Line for luxury stays.</p></div><div class=\"uk-faq-item\"><h3>What is a realistic daily travel budget in Istanbul?</h3><p>Plan around $65–$95 per day for value travel, $130–$210 for mid-range comfort, and $320+ for 5-star luxury dining and stays.</p></div><div class=\"uk-faq-item\"><h3>Should I pay card terminals in Turkish Lira (TRY)?</h3><p>Yes—always select Turkish Lira (TRY) at POS terminals and ATMs. Declining Dynamic Currency Conversion avoids hidden 6%–11% exchange markups.</p></div></div>\n        <aside class=\"uk-deal-box\" data-mode=\"flight\" style=\"border:1px solid rgba(232,197,90,0.48);background:linear-gradient(135deg,#0f172a,#1e293b);color:#f8fafc;padding:22px;border-radius:16px;margin:26px 0;\"><div class=\"uk-deal-badge\" style=\"color:#e8c55a;font-weight:800;font-size:0.95rem;margin-bottom:6px;\">✨ UcuzaKal Live Flight Availability Check</div><div class=\"uk-deal-title\" style=\"font-size:1.18rem;font-weight:800;margin-bottom:8px;\">Doha ➔ Istanbul</div><p style=\"margin:0 0 16px;opacity:0.94;line-height:1.7;\">Verified real-time options currently open around <strong>$129</strong> — inspect live dates and direct booking terms.</p><a href=\"https://tp.media/r?campaign_id=100&amp;marker=798779&amp;p=4114&amp;trs=597953&amp;u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FDOH0701SAW1\" target=\"_blank\" rel=\"nofollow sponsored noopener\" class=\"uk-deal-cta\" style=\"display:inline-block;background:#e8c55a;color:#0b1120;font-weight:800;padding:12px 24px;border-radius:10px;text-decoration:none;\">Check Your Travel Dates ➔</a></aside>\n        <section class=\"uk-internal-links\"><h3>Continue Exploring: Related Türkiye Destination Guides</h3><ul><li><a href=\"https://ucuzakal.pages.dev/blog/hotel-istanbul-4-gunluk-gezi-plani/?lang=en\" style=\"color:#e8c55a;text-decoration:underline;\">The Ultimate 4-Day Istanbul Itinerary: Landmarks, Transit &amp; Where to Base Yourself</a></li><li><a href=\"https://ucuzakal.pages.dev/blog/hotel-istanbul-ucuz-donem-butce-ucuz-donem-butce-20261127/?lang=en\" style=\"color:#e8c55a;text-decoration:underline;\">Best Time to Visit Istanbul: Seasonal Calendar &amp; Smart Travel Budget Guide</a></li><li><a href=\"https://ucuzakal.pages.dev/blog/flight-moskova-istanbul-en-ucuz-gunler/?lang=en\" style=\"color:#e8c55a;text-decoration:underline;\">Moscow ➔ Istanbul Flight Planning Guide: Best Booking Windows &amp; Route Timing</a></li><li><a href=\"https://ucuzakal.pages.dev/blog/flight-dubai-istanbul-en-ucuz-gunler/?lang=en\" style=\"color:#e8c55a;text-decoration:underline;\">Dubai ➔ Istanbul Flight Planning Guide: Best Booking Windows &amp; Route Timing</a></li></ul></section>\n        <section class=\"uk-seo-tags\" style=\"margin-top:26px;padding-top:18px;border-top:1px solid rgba(148,163,184,0.18);\"><strong style=\"display:block;font-size:0.9rem;color:#94a3b8;margin-bottom:8px;\">Explore Related Topics</strong><div><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#Istanbul flight guide</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#Istanbul Airport to city center</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#direct flights to Istanbul</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#Turkey arrival logistics</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#Doha ➔ Istanbul travel guide</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#Türkiye travel</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#UcuzaKal</span></div></section>\n        "
+    }
+  }
+}

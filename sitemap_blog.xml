@@ -3,9 +3,35 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://ucuzakal.pages.dev/blog/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://ucuzakal.pages.dev/blog/flight-doha-istanbul-en-ucuz-gunler/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/flight-doha-istanbul-en-ucuz-gunler/hero.webp?v=ba6066e02d</image:loc>
+      <image:title>Doha ➔ İstanbul Uçuş Rehberi: En Doğru Rezervasyon Zamanı ve Rota Planlaması</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/flight-doha-istanbul-en-ucuz-gunler/sec_1.webp?v=97ff3addab</image:loc>
+      <image:title>İstanbul uçuş ve havalimanı terminali rehberi</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/flight-doha-istanbul-en-ucuz-gunler/sec_2.webp?v=be696e7be7</image:loc>
+      <image:title>İstanbul varış sonrası şehir merkezi ve ulaşım</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/flight-doha-istanbul-en-ucuz-gunler/sec_3.webp?v=9e523f5ea9</image:loc>
+      <image:title>İstanbul gezi rotası ve en güzel manzaralar</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/flight-doha-istanbul-en-ucuz-gunler/sec_4.webp?v=de8de29c6a</image:loc>
+      <image:title>İstanbul yerel Türk mutfağı ve lezzetler</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://ucuzakal.pages.dev/blog/hotel-antalya-aile-apart-resort/</loc>
