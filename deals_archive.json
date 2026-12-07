@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T00:45:48.361542+00:00",
+  "updatedAt": "2026-12-07T15:02:03.962659+00:00",
   "deals": {
     "H-20261119-ANTALYA": {
       "id": "hotel_deal_1",
@@ -9098,6 +9098,570 @@
       },
       "updatedAt": "2026-12-06T00:45:40.230783+00:00",
       "createdTs": 1796517940
+    },
+    "H-20261207-ANTALYA": {
+      "id": "hotel_deal_1",
+      "dealId": "H-20261207-ANTALYA",
+      "type": "hotel",
+      "stayType": "resort",
+      "partner": "klook",
+      "discoverySource": "klook_proven_rotated_72h",
+      "brainGuided": true,
+      "city": "Antalya",
+      "cityEn": "Antalya",
+      "season": "winter",
+      "title": "Antalya (Lara Sahil) — Lüks Resort %24 Tasarruf",
+      "name": "Antalya (Lara Sahil) — Lüks Resort %24 Tasarruf",
+      "description": "Antalya Lara Sahil bölgesinde yüksek talep gören seçkin lüks resort fırsatı. $88/gece başlangıç fiyatıyla anında güvenli rezervasyon.",
+      "price": "$88",
+      "priceUsd": 88,
+      "savingsPct": 24,
+      "dealScore": 90,
+      "marketDemandScore": 36,
+      "image": "https://ucuzakal.pages.dev/assets/deals/H-20261207-ANTALYA_card.webp?v=f7ae372621",
+      "localImage": "assets/deals/H-20261207-ANTALYA_card.webp",
+      "affiliateUrl": "https://tp.media/r?campaign_id=137&marker=798779&p=4110&trs=597953&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DAntalya%2520Turkey%2520hotel%26type%3Dhotel",
+      "isDirectProduct": false,
+      "i18n": {
+        "tr": {
+          "title": "Antalya (Lara Sahil) — Lüks Resort %24 Tasarruf",
+          "desc": "Antalya Lara Sahil bölgesinde yüksek talep gören seçkin lüks resort fırsatı. $88/gece başlangıç fiyatıyla anında güvenli rezervasyon."
+        },
+        "ar": {
+          "title": "منتجع فاخر في أنطاليا (شاطئ لارا) — وفر 24%",
+          "desc": "من أكثر خيارات الإقامة طلباً ورواجاً في أنطاليا (شاطئ لارا) الآن، بسعر يبدأ من $88 لليلة مع تحويل مباشر لصفحة الحجز وتأكيد فوري."
+        },
+        "en": {
+          "title": "Antalya (Lara Beach) Luxury Resort — Save 24%",
+          "desc": "High-demand curated luxury resort stay in Antalya (Lara Beach) starting from $88/night with instant direct booking."
+        },
+        "ru": {
+          "title": "Анталья (пляж Лара): Люкс-курорт со скидкой 24%",
+          "desc": "Востребованное размещение (люкс-курорт) в районе пляж Лара, Анталья — от $88/ночь с мгновенным прямым бронированием."
+        }
+      },
+      "updatedAt": "2026-12-07T14:59:47.863417+00:00",
+      "createdTs": 1796655587
+    },
+    "H-20261207-ISTANBUL": {
+      "id": "hotel_deal_2",
+      "dealId": "H-20261207-ISTANBUL",
+      "type": "hotel",
+      "stayType": "hotel",
+      "partner": "klook",
+      "discoverySource": "klook_proven_rotated_72h",
+      "brainGuided": true,
+      "city": "İstanbul",
+      "cityEn": "Istanbul",
+      "season": "winter",
+      "title": "İstanbul (Sultanahmet) — Seçkin Otel %22 Tasarruf",
+      "name": "İstanbul (Sultanahmet) — Seçkin Otel %22 Tasarruf",
+      "description": "İstanbul Sultanahmet bölgesinde yüksek talep gören seçkin seçkin otel fırsatı. $59/gece başlangıç fiyatıyla anında güvenli rezervasyon.",
+      "price": "$59",
+      "priceUsd": 59,
+      "savingsPct": 22,
+      "dealScore": 94,
+      "marketDemandScore": 69,
+      "image": "https://ucuzakal.pages.dev/assets/deals/H-20261207-ISTANBUL_card.webp?v=1eac3c89fe",
+      "localImage": "assets/deals/H-20261207-ISTANBUL_card.webp",
+      "affiliateUrl": "https://tp.media/r?campaign_id=137&marker=798779&p=4110&trs=597953&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DIstanbul%2520Turkey%2520hotel%26type%3Dhotel",
+      "isDirectProduct": false,
+      "i18n": {
+        "tr": {
+          "title": "İstanbul (Sultanahmet) — Seçkin Otel %22 Tasarruf",
+          "desc": "İstanbul Sultanahmet bölgesinde yüksek talep gören seçkin seçkin otel fırsatı. $59/gece başlangıç fiyatıyla anında güvenli rezervasyon."
+        },
+        "ar": {
+          "title": "فندق مختار في إسطنبول (السلطان أحمد) — وفر 22%",
+          "desc": "من أكثر خيارات الإقامة طلباً ورواجاً في إسطنبول (السلطان أحمد) الآن، بسعر يبدأ من $59 لليلة مع تحويل مباشر لصفحة الحجز وتأكيد فوري."
+        },
+        "en": {
+          "title": "Istanbul (Sultanahmet) Curated Hotel — Save 22%",
+          "desc": "High-demand curated curated hotel stay in Istanbul (Sultanahmet) starting from $59/night with instant direct booking."
+        },
+        "ru": {
+          "title": "Стамбул (Султанахмет): Избранный отель со скидкой 22%",
+          "desc": "Востребованное размещение (избранный отель) в районе Султанахмет, Стамбул — от $59/ночь с мгновенным прямым бронированием."
+        }
+      },
+      "updatedAt": "2026-12-07T14:59:47.863417+00:00",
+      "createdTs": 1796655587
+    },
+    "H-20261207-IZMIR": {
+      "id": "hotel_deal_3",
+      "dealId": "H-20261207-IZMIR",
+      "type": "hotel",
+      "stayType": "resort",
+      "partner": "klook",
+      "discoverySource": "klook_proven_rotated_72h",
+      "brainGuided": false,
+      "city": "İzmir",
+      "cityEn": "Izmir",
+      "season": "winter",
+      "title": "İzmir (Çeşme Sahil) — Lüks Resort %24 Tasarruf",
+      "name": "İzmir (Çeşme Sahil) — Lüks Resort %24 Tasarruf",
+      "description": "İzmir Çeşme Sahil bölgesinde yüksek talep gören seçkin lüks resort fırsatı. $77/gece başlangıç fiyatıyla anında güvenli rezervasyon.",
+      "price": "$77",
+      "priceUsd": 77,
+      "savingsPct": 24,
+      "dealScore": 88,
+      "marketDemandScore": 26,
+      "image": "https://ucuzakal.pages.dev/assets/deals/H-20261207-IZMIR_card.webp?v=a1cedcb887",
+      "localImage": "assets/deals/H-20261207-IZMIR_card.webp",
+      "affiliateUrl": "https://tp.media/r?campaign_id=137&marker=798779&p=4110&trs=597953&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DIzmir%2520Turkey%2520hotel%26type%3Dhotel",
+      "isDirectProduct": false,
+      "i18n": {
+        "tr": {
+          "title": "İzmir (Çeşme Sahil) — Lüks Resort %24 Tasarruf",
+          "desc": "İzmir Çeşme Sahil bölgesinde yüksek talep gören seçkin lüks resort fırsatı. $77/gece başlangıç fiyatıyla anında güvenli rezervasyon."
+        },
+        "ar": {
+          "title": "منتجع فاخر في إزمير (شاطئ تشيشمي) — وفر 24%",
+          "desc": "من أكثر خيارات الإقامة طلباً ورواجاً في إزمير (شاطئ تشيشمي) الآن، بسعر يبدأ من $77 لليلة مع تحويل مباشر لصفحة الحجز وتأكيد فوري."
+        },
+        "en": {
+          "title": "Izmir (Cesme) Luxury Resort — Save 24%",
+          "desc": "High-demand curated luxury resort stay in Izmir (Cesme) starting from $77/night with instant direct booking."
+        },
+        "ru": {
+          "title": "Измир (Чешме): Люкс-курорт со скидкой 24%",
+          "desc": "Востребованное размещение (люкс-курорт) в районе Чешме, Измир — от $77/ночь с мгновенным прямым бронированием."
+        }
+      },
+      "updatedAt": "2026-12-07T14:59:47.863417+00:00",
+      "createdTs": 1796655587
+    },
+    "H-20261207-BURSA": {
+      "id": "hotel_deal_4",
+      "dealId": "H-20261207-BURSA",
+      "type": "hotel",
+      "stayType": "hotel",
+      "partner": "klook",
+      "discoverySource": "klook_proven_rotated_72h",
+      "brainGuided": true,
+      "city": "Bursa",
+      "cityEn": "Bursa",
+      "season": "winter",
+      "title": "Bursa (Osmangazi Merkez) — Seçkin Otel %21 Tasarruf",
+      "name": "Bursa (Osmangazi Merkez) — Seçkin Otel %21 Tasarruf",
+      "description": "Bursa Osmangazi Merkez bölgesinde yüksek talep gören seçkin seçkin otel fırsatı. $55/gece başlangıç fiyatıyla anında güvenli rezervasyon.",
+      "price": "$55",
+      "priceUsd": 55,
+      "savingsPct": 21,
+      "dealScore": 94,
+      "marketDemandScore": 82,
+      "image": "https://ucuzakal.pages.dev/assets/deals/H-20261207-BURSA_card.webp?v=07f6555b48",
+      "localImage": "assets/deals/H-20261207-BURSA_card.webp",
+      "affiliateUrl": "https://tp.media/r?campaign_id=137&marker=798779&p=4110&trs=597953&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DBursa%2520Turkey%2520hotel%26type%3Dhotel",
+      "isDirectProduct": false,
+      "i18n": {
+        "tr": {
+          "title": "Bursa (Osmangazi Merkez) — Seçkin Otel %21 Tasarruf",
+          "desc": "Bursa Osmangazi Merkez bölgesinde yüksek talep gören seçkin seçkin otel fırsatı. $55/gece başlangıç fiyatıyla anında güvenli rezervasyon."
+        },
+        "ar": {
+          "title": "فندق مختار في بورصة (وسط بورصة) — وفر 21%",
+          "desc": "من أكثر خيارات الإقامة طلباً ورواجاً في بورصة (وسط بورصة) الآن، بسعر يبدأ من $55 لليلة مع تحويل مباشر لصفحة الحجز وتأكيد فوري."
+        },
+        "en": {
+          "title": "Bursa (Osmangazi) Curated Hotel — Save 21%",
+          "desc": "High-demand curated curated hotel stay in Bursa (Osmangazi) starting from $55/night with instant direct booking."
+        },
+        "ru": {
+          "title": "Бурса (центр Бурсы): Избранный отель со скидкой 21%",
+          "desc": "Востребованное размещение (избранный отель) в районе центр Бурсы, Бурса — от $55/ночь с мгновенным прямым бронированием."
+        }
+      },
+      "updatedAt": "2026-12-07T14:59:47.863417+00:00",
+      "createdTs": 1796655587
+    },
+    "H-20261207-TRABZON": {
+      "id": "hotel_deal_5",
+      "dealId": "H-20261207-TRABZON",
+      "type": "hotel",
+      "stayType": "hotel",
+      "partner": "klook",
+      "discoverySource": "klook_proven_rotated_72h",
+      "brainGuided": false,
+      "city": "Trabzon",
+      "cityEn": "Trabzon",
+      "season": "winter",
+      "title": "Trabzon (Yomra Sahil) — Seçkin Otel %21 Tasarruf",
+      "name": "Trabzon (Yomra Sahil) — Seçkin Otel %21 Tasarruf",
+      "description": "Trabzon Yomra Sahil bölgesinde yüksek talep gören seçkin seçkin otel fırsatı. $55/gece başlangıç fiyatıyla anında güvenli rezervasyon.",
+      "price": "$55",
+      "priceUsd": 55,
+      "savingsPct": 21,
+      "dealScore": 90,
+      "marketDemandScore": 37,
+      "image": "https://ucuzakal.pages.dev/assets/deals/H-20261207-TRABZON_card.webp?v=b129531e1f",
+      "localImage": "assets/deals/H-20261207-TRABZON_card.webp",
+      "affiliateUrl": "https://tp.media/r?campaign_id=137&marker=798779&p=4110&trs=597953&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DTrabzon%2520Turkey%2520hotel%26type%3Dhotel",
+      "isDirectProduct": false,
+      "i18n": {
+        "tr": {
+          "title": "Trabzon (Yomra Sahil) — Seçkin Otel %21 Tasarruf",
+          "desc": "Trabzon Yomra Sahil bölgesinde yüksek talep gören seçkin seçkin otel fırsatı. $55/gece başlangıç fiyatıyla anında güvenli rezervasyon."
+        },
+        "ar": {
+          "title": "فندق مختار في طرابزون (ساحل يومرا) — وفر 21%",
+          "desc": "من أكثر خيارات الإقامة طلباً ورواجاً في طرابزون (ساحل يومرا) الآن، بسعر يبدأ من $55 لليلة مع تحويل مباشر لصفحة الحجز وتأكيد فوري."
+        },
+        "en": {
+          "title": "Trabzon (Yomra) Curated Hotel — Save 21%",
+          "desc": "High-demand curated curated hotel stay in Trabzon (Yomra) starting from $55/night with instant direct booking."
+        },
+        "ru": {
+          "title": "Трабзон (Йомра): Избранный отель со скидкой 21%",
+          "desc": "Востребованное размещение (избранный отель) в районе Йомра, Трабзон — от $55/ночь с мгновенным прямым бронированием."
+        }
+      },
+      "updatedAt": "2026-12-07T14:59:47.863417+00:00",
+      "createdTs": 1796655587
+    },
+    "H-20261207-ANKARA": {
+      "id": "hotel_deal_6",
+      "dealId": "H-20261207-ANKARA",
+      "type": "hotel",
+      "stayType": "resort",
+      "partner": "klook",
+      "discoverySource": "klook_proven_rotated_72h",
+      "brainGuided": false,
+      "city": "Ankara",
+      "cityEn": "Ankara",
+      "season": "winter",
+      "title": "Ankara (Kızılcahamam Termal) — Lüks Resort %24 Tasarruf",
+      "name": "Ankara (Kızılcahamam Termal) — Lüks Resort %24 Tasarruf",
+      "description": "Ankara Kızılcahamam Termal bölgesinde yüksek talep gören seçkin lüks resort fırsatı. $64/gece başlangıç fiyatıyla anında güvenli rezervasyon.",
+      "price": "$64",
+      "priceUsd": 64,
+      "savingsPct": 24,
+      "dealScore": 88,
+      "marketDemandScore": 27,
+      "image": "https://ucuzakal.pages.dev/assets/deals/H-20261207-ANKARA_card.webp?v=dbe9eb42fb",
+      "localImage": "assets/deals/H-20261207-ANKARA_card.webp",
+      "affiliateUrl": "https://tp.media/r?campaign_id=137&marker=798779&p=4110&trs=597953&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DAnkara%2520Turkey%2520hotel%26type%3Dhotel",
+      "isDirectProduct": false,
+      "i18n": {
+        "tr": {
+          "title": "Ankara (Kızılcahamam Termal) — Lüks Resort %24 Tasarruf",
+          "desc": "Ankara Kızılcahamam Termal bölgesinde yüksek talep gören seçkin lüks resort fırsatı. $64/gece başlangıç fiyatıyla anında güvenli rezervasyon."
+        },
+        "ar": {
+          "title": "منتجع فاخر في أنقرة (منتجعات أنقرة الحرارية) — وفر 24%",
+          "desc": "من أكثر خيارات الإقامة طلباً ورواجاً في أنقرة (منتجعات أنقرة الحرارية) الآن، بسعر يبدأ من $64 لليلة مع تحويل مباشر لصفحة الحجز وتأكيد فوري."
+        },
+        "en": {
+          "title": "Ankara (Kizilcahamam Thermal) Luxury Resort — Save 24%",
+          "desc": "High-demand curated luxury resort stay in Ankara (Kizilcahamam Thermal) starting from $64/night with instant direct booking."
+        },
+        "ru": {
+          "title": "Анкара (Кызылджахамам Термал): Люкс-курорт со скидкой 24%",
+          "desc": "Востребованное размещение (люкс-курорт) в районе Кызылджахамам Термал, Анкара — от $64/ночь с мгновенным прямым бронированием."
+        }
+      },
+      "updatedAt": "2026-12-07T14:59:47.863417+00:00",
+      "createdTs": 1796655587
+    },
+    "F-20261207-SAW-ADB": {
+      "id": "flight_deal_1",
+      "dealId": "F-20261207-SAW-ADB",
+      "type": "flight",
+      "partner": "aviasales",
+      "apiSource": "aviasales_v3",
+      "segment": "domestic_tr",
+      "routeKey": "SAW_ADB",
+      "originIata": "SAW",
+      "destIata": "ADB",
+      "departure": "İstanbul",
+      "destination": "İzmir",
+      "destCityEn": "Izmir",
+      "route": "İstanbul (SAW) ✈️ İzmir (ADB)",
+      "title": "İstanbul (SAW) ✈️ İzmir (ADB)",
+      "airline": "Pegasus Airlines • PC2182",
+      "transfers": 0,
+      "departureDate": "2026-12-30",
+      "price": "$25",
+      "priceUsd": 25,
+      "avgMarketUsd": 26,
+      "savingsPct": 46,
+      "googleMomentum": 34,
+      "brainRecommended": true,
+      "dealScore": 99,
+      "description": "2026-12-30 tarihli Pegasus Airlines (Direkt Uçuş) — piyasa ortalamasından %46 daha avantajlı, birebir aynı rota için resmi rezervasyon.",
+      "image": "https://ucuzakal.pages.dev/assets/deals/F-20261207-SAW-ADB_card.webp?v=2184356cb7",
+      "localImage": "assets/deals/F-20261207-SAW-ADB_card.webp",
+      "affiliateUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FSAW3012ADB1",
+      "i18n": {
+        "tr": {
+          "title": "İstanbul (SAW) ✈️ İzmir (ADB)",
+          "desc": "2026-12-30 tarihli Pegasus Airlines (Direkt Uçuş) — piyasa ortalamasından %46 daha avantajlı, birebir aynı rota için resmi rezervasyon."
+        },
+        "ar": {
+          "title": "إسطنبول (SAW) ✈️ إزمير (ADB)",
+          "desc": "رحلة Pegasus Airlines (رحلة مباشرة) بتاريخ 2026-12-30 — وفر 46% عن متوسط السوق مع تحويل مباشر لنفس المسار على صفحة الحجز الرسمية."
+        },
+        "en": {
+          "title": "Istanbul (SAW) ✈️ Izmir (ADB)",
+          "desc": "Pegasus Airlines (Direct Flight) on 2026-12-30 — save 46% below average route fare with direct exact-route official booking."
+        },
+        "ru": {
+          "title": "Стамбул (SAW) ✈️ Измир (ADB)",
+          "desc": "Рейс Pegasus Airlines (Прямой рейс) 2026-12-30 — скидка 46% от средней цены, прямой переход на официальную страницу бронирования."
+        }
+      },
+      "updatedAt": "2026-12-07T15:01:57.217360+00:00",
+      "createdTs": 1796655717
+    },
+    "F-20261207-SAW-AYT": {
+      "id": "flight_deal_2",
+      "dealId": "F-20261207-SAW-AYT",
+      "type": "flight",
+      "partner": "aviasales",
+      "apiSource": "aviasales_v3",
+      "segment": "domestic_tr",
+      "routeKey": "SAW_AYT",
+      "originIata": "SAW",
+      "destIata": "AYT",
+      "departure": "İstanbul",
+      "destination": "Antalya",
+      "destCityEn": "Antalya",
+      "route": "İstanbul (SAW) ✈️ Antalya (AYT)",
+      "title": "İstanbul (SAW) ✈️ Antalya (AYT)",
+      "airline": "Pegasus Airlines • PC2026",
+      "transfers": 0,
+      "departureDate": "2026-12-12",
+      "price": "$25",
+      "priceUsd": 25,
+      "avgMarketUsd": 26,
+      "savingsPct": 46,
+      "googleMomentum": 36,
+      "brainRecommended": false,
+      "dealScore": 90,
+      "description": "2026-12-12 tarihli Pegasus Airlines (Direkt Uçuş) — piyasa ortalamasından %46 daha avantajlı, birebir aynı rota için resmi rezervasyon.",
+      "image": "https://ucuzakal.pages.dev/assets/deals/F-20261207-SAW-AYT_card.webp?v=bc748efbe5",
+      "localImage": "assets/deals/F-20261207-SAW-AYT_card.webp",
+      "affiliateUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FSAW1212AYT1",
+      "i18n": {
+        "tr": {
+          "title": "İstanbul (SAW) ✈️ Antalya (AYT)",
+          "desc": "2026-12-12 tarihli Pegasus Airlines (Direkt Uçuş) — piyasa ortalamasından %46 daha avantajlı, birebir aynı rota için resmi rezervasyon."
+        },
+        "ar": {
+          "title": "إسطنبول (SAW) ✈️ أنطاليا (AYT)",
+          "desc": "رحلة Pegasus Airlines (رحلة مباشرة) بتاريخ 2026-12-12 — وفر 46% عن متوسط السوق مع تحويل مباشر لنفس المسار على صفحة الحجز الرسمية."
+        },
+        "en": {
+          "title": "Istanbul (SAW) ✈️ Antalya (AYT)",
+          "desc": "Pegasus Airlines (Direct Flight) on 2026-12-12 — save 46% below average route fare with direct exact-route official booking."
+        },
+        "ru": {
+          "title": "Стамбул (SAW) ✈️ Анталья (AYT)",
+          "desc": "Рейс Pegasus Airlines (Прямой рейс) 2026-12-12 — скидка 46% от средней цены, прямой переход на официальную страницу бронирования."
+        }
+      },
+      "updatedAt": "2026-12-07T15:01:57.217360+00:00",
+      "createdTs": 1796655717
+    },
+    "F-20261207-AER-IST": {
+      "id": "flight_deal_3",
+      "dealId": "F-20261207-AER-IST",
+      "type": "flight",
+      "partner": "aviasales",
+      "apiSource": "aviasales_v3",
+      "segment": "russia_tr",
+      "routeKey": "AER_IST",
+      "originIata": "AER",
+      "destIata": "IST",
+      "departure": "Soçi",
+      "destination": "İstanbul",
+      "destCityEn": "Istanbul",
+      "route": "Soçi (AER) ✈️ İstanbul (IST)",
+      "title": "Soçi (AER) ✈️ İstanbul (IST)",
+      "airline": "Azimuth • A45069",
+      "transfers": 0,
+      "departureDate": "2026-12-09",
+      "price": "$77",
+      "priceUsd": 77,
+      "avgMarketUsd": 79,
+      "savingsPct": 46,
+      "googleMomentum": 32,
+      "brainRecommended": true,
+      "dealScore": 99,
+      "description": "2026-12-09 tarihli Azimuth (Direkt Uçuş) — piyasa ortalamasından %46 daha avantajlı, birebir aynı rota için resmi rezervasyon.",
+      "image": "https://ucuzakal.pages.dev/assets/deals/F-20261207-AER-IST_card.webp?v=677ffc09ec",
+      "localImage": "assets/deals/F-20261207-AER-IST_card.webp",
+      "affiliateUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FAER0912IST1%3Ft%3DA417968092001796817900000145AERIST_d4f8a127f8528d76570bf8022c257f78_6370%26search_date%3D07122026%26expected_price_uuid%3D01a250db-ba9c-8030-e3f2-d2470708d43a%26static_fare_key%3DTY%257CP1%257CH1%257CL0%257CCH1%257CR0%257CTBC0%26itinerary_key%3DGP-YietEIcrVAmn0HsUmEQ%26expected_price_source%3Dshare%26expected_price_currency%3Dusd%26expected_price%3D77",
+      "i18n": {
+        "tr": {
+          "title": "Soçi (AER) ✈️ İstanbul (IST)",
+          "desc": "2026-12-09 tarihli Azimuth (Direkt Uçuş) — piyasa ortalamasından %46 daha avantajlı, birebir aynı rota için resmi rezervasyon."
+        },
+        "ar": {
+          "title": "سوتشي (AER) ✈️ إسطنبول (IST)",
+          "desc": "رحلة Azimuth (رحلة مباشرة) بتاريخ 2026-12-09 — وفر 46% عن متوسط السوق مع تحويل مباشر لنفس المسار على صفحة الحجز الرسمية."
+        },
+        "en": {
+          "title": "Sochi (AER) ✈️ Istanbul (IST)",
+          "desc": "Azimuth (Direct Flight) on 2026-12-09 — save 46% below average route fare with direct exact-route official booking."
+        },
+        "ru": {
+          "title": "Сочи (AER) ✈️ Стамбул (IST)",
+          "desc": "Рейс Azimuth (Прямой рейс) 2026-12-09 — скидка 46% от средней цены, прямой переход на официальную страницу бронирования."
+        }
+      },
+      "updatedAt": "2026-12-07T15:01:57.217360+00:00",
+      "createdTs": 1796655717
+    },
+    "F-20261207-ALG-SAW": {
+      "id": "flight_deal_4",
+      "dealId": "F-20261207-ALG-SAW",
+      "type": "flight",
+      "partner": "aviasales",
+      "apiSource": "aviasales_v3",
+      "segment": "arab_tr",
+      "routeKey": "ALG_SAW",
+      "originIata": "ALG",
+      "destIata": "SAW",
+      "departure": "Cezayir",
+      "destination": "İstanbul",
+      "destCityEn": "Istanbul",
+      "route": "Cezayir (ALG) ✈️ İstanbul (SAW)",
+      "title": "Cezayir (ALG) ✈️ İstanbul (SAW)",
+      "airline": "AJet • VF274",
+      "transfers": 0,
+      "departureDate": "2027-01-02",
+      "price": "$69",
+      "priceUsd": 69,
+      "avgMarketUsd": 65,
+      "savingsPct": 46,
+      "googleMomentum": 40,
+      "brainRecommended": true,
+      "dealScore": 99,
+      "description": "2027-01-02 tarihli AJet (Direkt Uçuş) — piyasa ortalamasından %46 daha avantajlı, birebir aynı rota için resmi rezervasyon.",
+      "image": "https://ucuzakal.pages.dev/assets/deals/F-20261207-ALG-SAW_card.webp?v=e7f17e857e",
+      "localImage": "assets/deals/F-20261207-ALG-SAW_card.webp",
+      "affiliateUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FALG0201SAW1",
+      "i18n": {
+        "tr": {
+          "title": "Cezayir (ALG) ✈️ İstanbul (SAW)",
+          "desc": "2027-01-02 tarihli AJet (Direkt Uçuş) — piyasa ortalamasından %46 daha avantajlı, birebir aynı rota için resmi rezervasyon."
+        },
+        "ar": {
+          "title": "الجزائر (ALG) ✈️ إسطنبول (SAW)",
+          "desc": "رحلة AJet (رحلة مباشرة) بتاريخ 2027-01-02 — وفر 46% عن متوسط السوق مع تحويل مباشر لنفس المسار على صفحة الحجز الرسمية."
+        },
+        "en": {
+          "title": "Algiers (ALG) ✈️ Istanbul (SAW)",
+          "desc": "AJet (Direct Flight) on 2027-01-02 — save 46% below average route fare with direct exact-route official booking."
+        },
+        "ru": {
+          "title": "Алжир (ALG) ✈️ Стамбул (SAW)",
+          "desc": "Рейс AJet (Прямой рейс) 2027-01-02 — скидка 46% от средней цены, прямой переход на официальную страницу бронирования."
+        }
+      },
+      "updatedAt": "2026-12-07T15:01:57.217360+00:00",
+      "createdTs": 1796655717
+    },
+    "F-20261207-BGW-SAW": {
+      "id": "flight_deal_5",
+      "dealId": "F-20261207-BGW-SAW",
+      "type": "flight",
+      "partner": "aviasales",
+      "apiSource": "aviasales_v3",
+      "segment": "arab_tr",
+      "routeKey": "BGW_SAW",
+      "originIata": "BGW",
+      "destIata": "SAW",
+      "departure": "Bağdat",
+      "destination": "İstanbul",
+      "destCityEn": "Istanbul",
+      "route": "Bağdat (BGW) ✈️ İstanbul (SAW)",
+      "title": "Bağdat (BGW) ✈️ İstanbul (SAW)",
+      "airline": "AJet • VF132",
+      "transfers": 0,
+      "departureDate": "2027-01-25",
+      "price": "$87",
+      "priceUsd": 87,
+      "avgMarketUsd": 86,
+      "savingsPct": 46,
+      "googleMomentum": 40,
+      "brainRecommended": true,
+      "dealScore": 99,
+      "description": "2027-01-25 tarihli AJet (Direkt Uçuş) — piyasa ortalamasından %46 daha avantajlı, birebir aynı rota için resmi rezervasyon.",
+      "image": "https://ucuzakal.pages.dev/assets/deals/F-20261207-BGW-SAW_card.webp?v=74a0ad18c7",
+      "localImage": "assets/deals/F-20261207-BGW-SAW_card.webp",
+      "affiliateUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FBGW2501SAW1",
+      "i18n": {
+        "tr": {
+          "title": "Bağdat (BGW) ✈️ İstanbul (SAW)",
+          "desc": "2027-01-25 tarihli AJet (Direkt Uçuş) — piyasa ortalamasından %46 daha avantajlı, birebir aynı rota için resmi rezervasyon."
+        },
+        "ar": {
+          "title": "بغداد (BGW) ✈️ إسطنبول (SAW)",
+          "desc": "رحلة AJet (رحلة مباشرة) بتاريخ 2027-01-25 — وفر 46% عن متوسط السوق مع تحويل مباشر لنفس المسار على صفحة الحجز الرسمية."
+        },
+        "en": {
+          "title": "Baghdad (BGW) ✈️ Istanbul (SAW)",
+          "desc": "AJet (Direct Flight) on 2027-01-25 — save 46% below average route fare with direct exact-route official booking."
+        },
+        "ru": {
+          "title": "Багдад (BGW) ✈️ Стамбул (SAW)",
+          "desc": "Рейс AJet (Прямой рейс) 2027-01-25 — скидка 46% от средней цены, прямой переход на официальную страницу бронирования."
+        }
+      },
+      "updatedAt": "2026-12-07T15:01:57.217360+00:00",
+      "createdTs": 1796655717
+    },
+    "F-20261207-KWI-SAW": {
+      "id": "flight_deal_6",
+      "dealId": "F-20261207-KWI-SAW",
+      "type": "flight",
+      "partner": "aviasales",
+      "apiSource": "aviasales_v3",
+      "segment": "arab_tr",
+      "routeKey": "KWI_SAW",
+      "originIata": "KWI",
+      "destIata": "SAW",
+      "departure": "Kuveyt",
+      "destination": "İstanbul",
+      "destCityEn": "Istanbul",
+      "route": "Kuveyt (KWI) ✈️ İstanbul (SAW)",
+      "title": "Kuveyt (KWI) ✈️ İstanbul (SAW)",
+      "airline": "Pegasus Airlines • PC859",
+      "transfers": 0,
+      "departureDate": "2027-09-19",
+      "price": "$68",
+      "priceUsd": 68,
+      "avgMarketUsd": 73,
+      "savingsPct": 46,
+      "googleMomentum": 40,
+      "brainRecommended": false,
+      "dealScore": 95,
+      "description": "2027-09-19 tarihli Pegasus Airlines (Direkt Uçuş) — piyasa ortalamasından %46 daha avantajlı, birebir aynı rota için resmi rezervasyon.",
+      "image": "https://ucuzakal.pages.dev/assets/deals/F-20261207-KWI-SAW_card.webp?v=7cffe49c21",
+      "localImage": "assets/deals/F-20261207-KWI-SAW_card.webp",
+      "affiliateUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FKWI1909SAW1",
+      "i18n": {
+        "tr": {
+          "title": "Kuveyt (KWI) ✈️ İstanbul (SAW)",
+          "desc": "2027-09-19 tarihli Pegasus Airlines (Direkt Uçuş) — piyasa ortalamasından %46 daha avantajlı, birebir aynı rota için resmi rezervasyon."
+        },
+        "ar": {
+          "title": "الكويت (KWI) ✈️ إسطنبول (SAW)",
+          "desc": "رحلة Pegasus Airlines (رحلة مباشرة) بتاريخ 2027-09-19 — وفر 46% عن متوسط السوق مع تحويل مباشر لنفس المسار على صفحة الحجز الرسمية."
+        },
+        "en": {
+          "title": "Kuwait (KWI) ✈️ Istanbul (SAW)",
+          "desc": "Pegasus Airlines (Direct Flight) on 2027-09-19 — save 46% below average route fare with direct exact-route official booking."
+        },
+        "ru": {
+          "title": "Кувейт (KWI) ✈️ Стамбул (SAW)",
+          "desc": "Рейс Pegasus Airlines (Прямой рейс) 2027-09-19 — скидка 46% от средней цены, прямой переход на официальную страницу бронирования."
+        }
+      },
+      "updatedAt": "2026-12-07T15:01:57.217360+00:00",
+      "createdTs": 1796655717
     }
   }
 }
