@@ -1,6 +1,45 @@
 {
-  "updatedAt": "2026-12-06T15:29:27.181325+00:00",
+  "updatedAt": "2026-12-07T18:56:56.417362+00:00",
   "posts": [
+    {
+      "slug": "hotel-ankara-en-iyi-bolgeler",
+      "category": "hotel",
+      "clusterAngle": "districts",
+      "templateType": "hotel_blog",
+      "status": "published",
+      "city": "Ankara",
+      "cityEn": "Ankara",
+      "cities": {
+        "tr": "Ankara",
+        "ar": "أنقرة",
+        "ru": "Анкара",
+        "en": "Ankara"
+      },
+      "routeLabel": "",
+      "title": "Ankara'da Nerede Kalınır? Semtler, Ulaşım ve Konaklama Rehberi",
+      "excerpt": "Semt bazlı yürüyüş mesafesi, metro/tramvay erişimi, gece sakinliği ve atmosfer karşılaştırması. Ankara için hazırlanan bu kapsamlı başucu rehberi; doğru konum seçimi, havalimanı bağlantıları, mevsim dengesi ve Ankara'da nerede kalınır odaklı saha notlarını bir araya getirir.",
+      "titles": {
+        "tr": "Ankara'da Nerede Kalınır? Semtler, Ulaşım ve Konaklama Rehberi",
+        "ar": "أين تقيم في أنقرة؟ الدليل الكامل لأفضل الأحياء والمواصلات",
+        "ru": "Где остановиться в Анкаре: подробный гид по районам и отелям",
+        "en": "Where to Stay in Ankara: Complete Neighborhood & Hotel Guide"
+      },
+      "excerpts": {
+        "tr": "Semt bazlı yürüyüş mesafesi, metro/tramvay erişimi, gece sakinliği ve atmosfer karşılaştırması. Ankara için hazırlanan bu kapsamlı başucu rehberi; doğru konum seçimi, havalimanı bağlantıları, mevsim dengesi ve Ankara'da nerede kalınır odaklı saha notlarını bir araya getirir.",
+        "ar": "مقارنة ميدانية شاملة لأحياء السكن حسب قرب المواصلات والمعالم والهدوء الليلي ومستوى الأمان. يأخذك هذا الدليل المرجعي الشامل حول أنقرة في جولة دقيقة تغطي اختيار الموقع المثالي، تفاصيل المواصلات، وأهم النصائح الميدانية حول فنادق أنقرة كزلاي.",
+        "ru": "Детальный разбор районов с акцентом на транспорт, тишину и близость к знаковым локациям. В этом подробном путеводителе по направлению Анкара собраны проверенные советы по выбору района, транспорту, сезонности и ключевым нюансам «где остановиться в Анкаре».",
+        "en": "Neighborhood-first insider guide comparing walkability, transit lines, and local character. This timeless travel blueprint for Ankara breaks down neighborhood trade-offs, airport logistics, seasonal rhythms, and insider guidance on where to stay in Ankara."
+      },
+      "heroImage": "https://ucuzakal.pages.dev/assets/blog/images/hotel-ankara-en-iyi-bolgeler/hero.webp?v=07656fc268",
+      "heroHash": "07656fc268",
+      "jsonUrl": "https://ucuzakal.pages.dev/assets/blog/posts/hotel-ankara-en-iyi-bolgeler.json",
+      "affiliateUrl": "https://tp.media/r?campaign_id=137&marker=798779&p=4110&trs=597953&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DAnkara%2520Turkey%2520hotel%26type%3Dhotel",
+      "price": "$64",
+      "wordCountTr": 890,
+      "readingTimeMin": 8,
+      "publishedAt": "2026-12-07T18:56:56.417362+00:00",
+      "updatedAt": "2026-12-07T18:56:56.417362+00:00"
+    },
     {
       "slug": "flight-doha-istanbul-en-ucuz-gunler",
       "category": "flight",
@@ -1796,5 +1835,5 @@
       "updatedAt": "2026-12-05T22:53:21.616715+00:00"
     }
   ],
-  "totalPosts": 46
+  "totalPosts": 47
 }

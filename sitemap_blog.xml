@@ -3,9 +3,35 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://ucuzakal.pages.dev/blog/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://ucuzakal.pages.dev/blog/hotel-ankara-en-iyi-bolgeler/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/hotel-ankara-en-iyi-bolgeler/hero.webp?v=07656fc268</image:loc>
+      <image:title>Ankara&#x27;da Nerede Kalınır? Semtler, Ulaşım ve Konaklama Rehberi</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/hotel-ankara-en-iyi-bolgeler/sec_1.webp?v=e4e4d29e8a</image:loc>
+      <image:title>Ankara en iyi konaklama bölgeleri ve şehir manzarası</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/hotel-ankara-en-iyi-bolgeler/sec_2.webp?v=6423a632bb</image:loc>
+      <image:title>Ankara otel, resort ve apart daire seçenekleri</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/hotel-ankara-en-iyi-bolgeler/sec_3.webp?v=780e287c43</image:loc>
+      <image:title>Ankara öne çıkan duraklar ve gezi rotası</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/hotel-ankara-en-iyi-bolgeler/sec_4.webp?v=77f87c7f47</image:loc>
+      <image:title>Ankara yerel gastronomi ve geleneksel Türk mutfağı</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://ucuzakal.pages.dev/blog/flight-doha-istanbul-en-ucuz-gunler/</loc>
