@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>UcuzaKal Cinema Reels Studio — غرفة المعاينة المباشرة</title>
+  <style>
+    :root {
+      --bg: #080d16;
+      --card: #101929;
+      --border: rgba(224, 188, 92, 0.35);
+      --gold: #e0bc5c;
+      --text: #f3f6fb;
+      --muted: #9fb0c7;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 24px 16px 60px;
+      line-height: 1.6;
+    }
+    .wrap { max-width: 1200px; margin: 0 auto; }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 { font-size: 1.5rem; color: var(--gold); }
+    .meta { color: var(--muted); font-size: 0.92rem; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 9px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #172338;
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn.gold { background: var(--gold); color: #0a0f18; border-color: var(--gold); }
+    .alert {
+      background: rgba(210, 56, 56, 0.14);
+      border: 1px solid rgba(210, 56, 56, 0.55);
+      color: #ffd5d5;
+      padding: 16px;
+      border-radius: 12px;
+      margin-bottom: 22px;
+      display: none;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .card-head {
+      padding: 12px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    .badge {
+      background: rgba(224, 188, 92, 0.16);
+      color: var(--gold);
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+    video {
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      background: #000;
+      display: block;
+      max-height: 540px;
+    }
+    .card-body { padding: 14px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+    .info-row { font-size: 0.84rem; color: var(--muted); }
+    .info-row strong { color: var(--text); }
+    .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 6px; }
+    .section-title {
+      margin: 36px 0 16px;
+      font-size: 1.15rem;
+      color: var(--gold);
+      border-right: 4px solid var(--gold);
+      padding-right: 10px;
+    }
+    .archive-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 12px;
+    }
+    .archive-item {
+      background: var(--card);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 12px;
+      padding: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.85rem;
+    }
+    .archive-item code { color: var(--gold); direction: ltr; word-break: break-all; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>🎬 استوديو UcuzaKal السينمائي — المعاينة المباشرة</h1>
+        <div id="statusMeta" class="meta">جاري تحميل أحدث الفيديوهات من خزنة R2...</div>
+      </div>
+      <button class="btn gold" onclick="loadStudio()">🔄 تحديث الفيديوهات</button>
+    </header>
+
+    <div id="errorBox" class="alert"></div>
+
+    <div id="latestGrid" class="grid"></div>
+
+    <h2 class="section-title">📂 جميع الفيديوهات المحفوظة على R2 الآن</h2>
+    <div id="archiveList" class="archive-list"></div>
+  </div>
+
+  <script>
+    function showError(msg) {
+      const box = document.getElementById("errorBox");
+      box.style.display = "block";
+      box.innerHTML = msg;
+    }
+
+    async function loadStudio() {
+      const statusEl = document.getElementById("statusMeta");
+      const grid = document.getElementById("latestGrid");
+      const arch = document.getElementById("archiveList");
+      document.getElementById("errorBox").style.display = "none";
+      grid.innerHTML = "";
+      arch.innerHTML = "";
+      const bust = Date.now();
+
+      try {
+        const res = await fetch(`/r2/feeds/daily_reels_manifest.json?t=${bust}`);
+        if (res.status === 503) {
+          const err = await res.json().catch(() => ({}));
+          showError(
+            `<strong>الخطوة الأخيرة مطلوبة في Cloudflare Pages:</strong><br/>` +
+            `افتح مشروع <code>ucuzakal</code> ← <b>Settings</b> ← <b>Bindings</b> ← <b>Add</b> ← <b>R2 bucket</b><br/>` +
+            `اكتب اسم المتغير: <code>MEDIA_BUCKET</code> واختر الخزنة: <code>ucuzakal-media</code> ثم اضغط <b>Save</b>.`
+          );
+          statusEl.textContent = err.message || "بانتظار ربط R2 Bucket بالاستضافة.";
+          return;
+        }
+
+        if (res.ok) {
+          const manifest = await res.json();
+          const videos = manifest.videos || [];
+          statusEl.textContent =
+            `الإصدار: ${manifest.studio_version || "-"} | التاريخ: ${manifest.date_utc || "-"} | عدد الفيديوهات الجاهزة: ${videos.length}`;
+
+          if (!videos.length) {
+            grid.innerHTML = `<div class="meta">لا توجد فيديوهات في الفهرس الحالي بعد.</div>`;
+          }
+
+          videos.forEach((v) => {
+            const videoSrc = `/r2/${v.video_r2_key}`;
+            const coverSrc = v.cover_r2_key ? `/r2/${v.cover_r2_key}` : "";
+            const card = document.createElement("div");
+            card.className = "card";
+            card.innerHTML = `
+              <div class="card-head">
+                <strong>${(v.deal_type || "").toUpperCase()} / ${(v.lang || "").toUpperCase()}</strong>
+                <span class="badge">${v.duration_sec || 60}s • ${v.size_mb || "-"} MB</span>
+              </div>
+              <video controls playsinline preload="metadata" ${coverSrc ? `poster="${coverSrc}"` : ""}>
+                <source src="${videoSrc}" type="video/mp4" />
+              </video>
+              <div class="card-body">
+                <div class="info-row"><strong>العنوان:</strong> ${v.hook_title || "-"}</div>
+                <div class="info-row"><strong>الصوت:</strong> ${(v.voice_providers || []).join(", ") || "-"}</div>
+                <div class="info-row"><strong>الموسيقى:</strong> ${v.music_track || "-"}</div>
+                <div class="actions">
+                  <a class="btn gold" href="${videoSrc}" target="_blank">▶ فتح مستقل</a>
+                  <a class="btn" href="${videoSrc}" download>⬇ تحميل MP4</a>
+                  ${coverSrc ? `<a class="btn" href="${coverSrc}" target="_blank">🖼 الغلاف</a>` : ""}
+                </div>
+              </div>
+            `;
+            grid.appendChild(card);
+          });
+        } else {
+          statusEl.textContent = "لم يُعثر على الفهرس اليومي؛ جاري عرض ملفات R2 مباشرة...";
+        }
+
+        const listRes = await fetch(`/r2/_list?t=${bust}`);
+        if (listRes.ok) {
+          const data = await listRes.json();
+          const mp4s = (data.items || []).filter((x) => x.key.endsWith(".mp4"));
+          if (!mp4s.length) {
+            arch.innerHTML = `<div class="meta">لا توجد ملفات MP4 في مجلد reels/ حالياً.</div>`;
+          }
+          mp4s.forEach((item) => {
+            const mb = (item.size / (1024 * 1024)).toFixed(2);
+            const url = `/r2/${item.key}`;
+            const div = document.createElement("div");
+            div.className = "archive-item";
+            div.innerHTML = `
+              <div>
+                <code>${item.key}</code>
+                <div class="meta">${mb} MB</div>
+              </div>
+              <a class="btn gold" href="${url}" target="_blank">▶ تشغيل</a>
+            `;
+            arch.appendChild(div);
+          });
+        }
+      } catch (e) {
+        showError("حدث خطأ أثناء الاتصال بالاستضافة: " + e.message);
+      }
+    }
+
+    loadStudio();
+  </script>
+</body>
+</html>
