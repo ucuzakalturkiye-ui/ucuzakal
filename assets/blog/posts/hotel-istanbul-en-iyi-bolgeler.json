@@ -1,0 +1,438 @@
+{
+  "slug": "hotel-istanbul-en-iyi-bolgeler",
+  "category": "hotel",
+  "clusterAngle": "districts",
+  "evergreenVersion": "6.0",
+  "marketBrainCycle": 7,
+  "templateType": "hotel_blog",
+  "originalLanguage": "tr",
+  "status": "published",
+  "publishedAt": "2026-12-09T20:26:06.673976+00:00",
+  "updatedAt": "2026-12-09T20:26:06.673976+00:00",
+  "city": "İstanbul",
+  "cityEn": "Istanbul",
+  "cities": {
+    "tr": "İstanbul",
+    "ar": "إسطنبول",
+    "ru": "Стамбул",
+    "en": "Istanbul"
+  },
+  "wordCountTr": 936,
+  "wordCounts": {
+    "tr": 936,
+    "ar": 1050,
+    "ru": 763,
+    "en": 821
+  },
+  "readingTimeMin": 8,
+  "externalAiPct": 14.0,
+  "heroImage": {
+    "publicUrl": "https://ucuzakal.pages.dev/assets/blog/images/hotel-istanbul-en-iyi-bolgeler/hero.webp?v=99c571d791",
+    "localPath": "assets/blog/images/hotel-istanbul-en-iyi-bolgeler/hero.webp",
+    "hash": "99c571d791",
+    "width": 1280,
+    "height": 720,
+    "aspect": "16:9",
+    "source": "UcuzaKal Curated Library",
+    "credit": "UcuzaKal",
+    "alt": "Istanbul Turkey Luxury Travel Guide",
+    "alts": {
+      "tr": "İstanbul'da Nerede Kalınır? Semtler, Ulaşım ve Konaklama Rehberi",
+      "ar": "أين تقيم في إسطنبول؟ الدليل الكامل لأفضل الأحياء والمواصلات",
+      "ru": "Где остановиться в Стамбуле: подробный гид по районам и отелям",
+      "en": "Where to Stay in Istanbul: Complete Neighborhood & Hotel Guide"
+    }
+  },
+  "sectionImages": [
+    {
+      "publicUrl": "https://ucuzakal.pages.dev/assets/blog/images/hotel-istanbul-en-iyi-bolgeler/sec_1.webp?v=2c568c46b3",
+      "localPath": "assets/blog/images/hotel-istanbul-en-iyi-bolgeler/sec_1.webp",
+      "hash": "2c568c46b3",
+      "width": 1200,
+      "height": 675,
+      "aspect": "16:9",
+      "source": "UcuzaKal Curated Library",
+      "credit": "UcuzaKal",
+      "alt": "İstanbul en iyi konaklama bölgeleri ve şehir manzarası",
+      "alts": {
+        "tr": "İstanbul en iyi konaklama bölgeleri ve şehir manzarası",
+        "ar": "أفضل الأحياء السكنية والإطلالات البانورامية في إسطنبول",
+        "ru": "Лучшие районы и панорамные виды города Стамбул",
+        "en": "Top neighborhoods and panoramic skyline of Istanbul"
+      },
+      "captions": {
+        "tr": "İstanbul en iyi konaklama bölgeleri ve şehir manzarası",
+        "ar": "أفضل الأحياء السكنية والإطلالات البانورامية في إسطنبول",
+        "ru": "Лучшие районы и панорамные виды города Стамбул",
+        "en": "Top neighborhoods and panoramic skyline of Istanbul"
+      }
+    },
+    {
+      "publicUrl": "https://ucuzakal.pages.dev/assets/blog/images/hotel-istanbul-en-iyi-bolgeler/sec_2.webp?v=208e47a9de",
+      "localPath": "assets/blog/images/hotel-istanbul-en-iyi-bolgeler/sec_2.webp",
+      "hash": "208e47a9de",
+      "width": 1200,
+      "height": 675,
+      "aspect": "16:9",
+      "source": "Pixabay",
+      "credit": "MagicDesk",
+      "alt": "İstanbul otel, resort ve apart daire seçenekleri",
+      "alts": {
+        "tr": "İstanbul otel, resort ve apart daire seçenekleri",
+        "ar": "مقارنة الفنادق والمنتجعات والشقق الفندقية في إسطنبول",
+        "ru": "Сравнение отелей, курортов и апартаментов в городе Стамбул",
+        "en": "Hotel, resort, and apartment stay options in Istanbul"
+      },
+      "captions": {
+        "tr": "İstanbul otel, resort ve apart daire seçenekleri",
+        "ar": "مقارنة الفنادق والمنتجعات والشقق الفندقية في إسطنبول",
+        "ru": "Сравнение отелей, курортов и апартаментов в городе Стамбул",
+        "en": "Hotel, resort, and apartment stay options in Istanbul"
+      }
+    },
+    {
+      "publicUrl": "https://ucuzakal.pages.dev/assets/blog/images/hotel-istanbul-en-iyi-bolgeler/sec_3.webp?v=015b2f7d6c",
+      "localPath": "assets/blog/images/hotel-istanbul-en-iyi-bolgeler/sec_3.webp",
+      "hash": "015b2f7d6c",
+      "width": 1200,
+      "height": 675,
+      "aspect": "16:9",
+      "source": "UcuzaKal Curated Library",
+      "credit": "UcuzaKal",
+      "alt": "İstanbul öne çıkan duraklar ve gezi rotası",
+      "alts": {
+        "tr": "İstanbul öne çıkan duraklar ve gezi rotası",
+        "ar": "أجمل المعالم التاريخية وخطة التجول في إسطنبول",
+        "ru": "Исторические улицы и прогулки по городу Стамбул",
+        "en": "Historic quarters and sightseeing route in Istanbul"
+      },
+      "captions": {
+        "tr": "İstanbul öne çıkan duraklar ve gezi rotası",
+        "ar": "أجمل المعالم التاريخية وخطة التجول في إسطنبول",
+        "ru": "Исторические улицы и прогулки по городу Стамбул",
+        "en": "Historic quarters and sightseeing route in Istanbul"
+      }
+    },
+    {
+      "publicUrl": "https://ucuzakal.pages.dev/assets/blog/images/hotel-istanbul-en-iyi-bolgeler/sec_4.webp?v=ff9fcbc5ef",
+      "localPath": "assets/blog/images/hotel-istanbul-en-iyi-bolgeler/sec_4.webp",
+      "hash": "ff9fcbc5ef",
+      "width": 1200,
+      "height": 675,
+      "aspect": "16:9",
+      "source": "UcuzaKal Curated Library",
+      "credit": "UcuzaKal",
+      "alt": "İstanbul yerel gastronomi ve geleneksel Türk mutfağı",
+      "alts": {
+        "tr": "İstanbul yerel gastronomi ve geleneksel Türk mutfağı",
+        "ar": "أشهى أطباق المطبخ التركي والحلويات في إسطنبول",
+        "ru": "Национальная турецкая кухня и сладости города Стамбул",
+        "en": "Authentic local Turkish gastronomy and sweets in Istanbul"
+      },
+      "captions": {
+        "tr": "İstanbul yerel gastronomi ve geleneksel Türk mutfağı",
+        "ar": "أشهى أطباق المطبخ التركي والحلويات في إسطنبول",
+        "ru": "Национальная турецкая кухня и сладости города Стамбул",
+        "en": "Authentic local Turkish gastronomy and sweets in Istanbul"
+      }
+    }
+  ],
+  "deal": {
+    "price": "$59",
+    "savingsPct": 22,
+    "affiliateUrl": "https://tp.media/r?campaign_id=137&marker=798779&p=4110&trs=597953&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DIstanbul%2520Turkey%2520hotel%26type%3Dhotel",
+    "partner": "UcuzaKal",
+    "routeLabel": ""
+  },
+  "keywords": [
+    "İstanbul'da nerede kalınır",
+    "İstanbul konaklama rehberi",
+    "Sultanahmet butik otelleri",
+    "Beşiktaş Boğaz otelleri",
+    "Şişli aile apart otelleri",
+    "İstanbul gezi rehberi",
+    "فنادق إسطنبول تقسيم",
+    "فنادق إسطنبول",
+    "فنادق إسطنبول تقسيم 4 نجوم",
+    "أين تقيم في إسطنبول",
+    "where to stay in Istanbul",
+    "best neighborhoods in Istanbul",
+    "Istanbul travel guide",
+    "Istanbul Bosphorus hotels",
+    "где остановиться в Стамбуле",
+    "лучшие районы Стамбула",
+    "отели Стамбула у Босфора"
+  ],
+  "keywordsByLang": {
+    "tr": [
+      "İstanbul'da nerede kalınır",
+      "İstanbul konaklama rehberi",
+      "Sultanahmet butik otelleri",
+      "Beşiktaş Boğaz otelleri",
+      "Şişli aile apart otelleri",
+      "İstanbul gezi rehberi",
+      "İstanbul rehberi",
+      "İstanbul seyahat kılavuzu",
+      "UcuzaKal Türkiye",
+      "stanbul",
+      "görülmesi",
+      "gereken",
+      "tarihi"
+    ],
+    "ar": [
+      "فنادق إسطنبول تقسيم",
+      "فنادق إسطنبول",
+      "فنادق إسطنبول تقسيم 4 نجوم",
+      "أين تقيم في إسطنبول",
+      "أفضل أحياء السكن في إسطنبول",
+      "فنادق إسطنبول للعائلات",
+      "شقق فندقية إسطنبول شيشلي",
+      "فنادق السلطان أحمد وتقسيم",
+      "دليل السياحة في إسطنبول",
+      "دليل إسطنبول",
+      "السياحة في إسطنبول",
+      "السياحة في تركيا",
+      "UcuzaKal"
+    ],
+    "ru": [
+      "где остановиться в Стамбуле",
+      "лучшие районы Стамбула",
+      "отели Стамбула у Босфора",
+      "апартаменты в Стамбуле для семей",
+      "путеводитель по Стамбулу",
+      "гид Стамбул",
+      "отдых в Стамбуле",
+      "Турция",
+      "UcuzaKal"
+    ],
+    "en": [
+      "where to stay in Istanbul",
+      "best neighborhoods in Istanbul",
+      "Istanbul travel guide",
+      "Istanbul Bosphorus hotels",
+      "family apartments in Istanbul",
+      "Istanbul neighborhood guide",
+      "Türkiye travel",
+      "UcuzaKal"
+    ]
+  },
+  "hreflang": {
+    "tr": "https://ucuzakal.pages.dev/blog/hotel-istanbul-en-iyi-bolgeler/?lang=tr",
+    "ar": "https://ucuzakal.pages.dev/blog/hotel-istanbul-en-iyi-bolgeler/?lang=ar",
+    "ru": "https://ucuzakal.pages.dev/blog/hotel-istanbul-en-iyi-bolgeler/?lang=ru",
+    "en": "https://ucuzakal.pages.dev/blog/hotel-istanbul-en-iyi-bolgeler/?lang=en",
+    "x-default": "https://ucuzakal.pages.dev/blog/hotel-istanbul-en-iyi-bolgeler/"
+  },
+  "schemas": {
+    "article": {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "İstanbul'da Nerede Kalınır? Semtler, Ulaşım ve Konaklama Rehberi",
+      "description": "İstanbul'da Nerede Kalınır? Semtler, Ulaşım ve Konaklama Rehberi — UcuzaKal kapsamlı semt, ulaşım ve uzman seyahat rehberi.",
+      "articleSection": "Otel & Seyahat Rehberi",
+      "keywords": "İstanbul'da nerede kalınır, İstanbul konaklama rehberi, Sultanahmet butik otelleri, Beşiktaş Boğaz otelleri, Şişli aile apart otelleri, İstanbul gezi rehberi, İstanbul rehberi, İstanbul seyahat kılavuzu, UcuzaKal Türkiye, stanbul, görülmesi, gereken",
+      "wordCount": 936,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://ucuzakal.pages.dev/assets/blog/images/hotel-istanbul-en-iyi-bolgeler/hero.webp?v=99c571d791",
+          "width": 1280,
+          "height": 720,
+          "caption": "İstanbul'da Nerede Kalınır? Semtler, Ulaşım ve Konaklama Rehberi"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://ucuzakal.pages.dev/assets/blog/images/hotel-istanbul-en-iyi-bolgeler/sec_1.webp?v=2c568c46b3",
+          "width": 1200,
+          "height": 675,
+          "caption": "İstanbul en iyi konaklama bölgeleri ve şehir manzarası"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://ucuzakal.pages.dev/assets/blog/images/hotel-istanbul-en-iyi-bolgeler/sec_2.webp?v=208e47a9de",
+          "width": 1200,
+          "height": 675,
+          "caption": "İstanbul otel, resort ve apart daire seçenekleri"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://ucuzakal.pages.dev/assets/blog/images/hotel-istanbul-en-iyi-bolgeler/sec_3.webp?v=015b2f7d6c",
+          "width": 1200,
+          "height": 675,
+          "caption": "İstanbul öne çıkan duraklar ve gezi rotası"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://ucuzakal.pages.dev/assets/blog/images/hotel-istanbul-en-iyi-bolgeler/sec_4.webp?v=ff9fcbc5ef",
+          "width": 1200,
+          "height": 675,
+          "caption": "İstanbul yerel gastronomi ve geleneksel Türk mutfağı"
+        }
+      ],
+      "datePublished": "2026-12-09T20:26:06.673976+00:00",
+      "dateModified": "2026-12-09T20:26:50.502615+00:00",
+      "inLanguage": "tr-TR",
+      "author": {
+        "@type": "Organization",
+        "name": "UcuzaKal Türkiye Editorial",
+        "url": "https://ucuzakal.pages.dev"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "UcuzaKal Türkiye",
+        "url": "https://ucuzakal.pages.dev"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://ucuzakal.pages.dev/blog/hotel-istanbul-en-iyi-bolgeler/"
+      }
+    },
+    "faq": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "İstanbul seyahatinde konaklamak için en iyi bölge hangisidir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sultanahmet & Fatih bölgesi tarihi yarımada, ayasofya ve topkapı'ya yürüme mesafesi ile öne çıkarken, Beşiktaş & Boğaz Hattı seçkin lüks deneyim sunar. Aileler için Şişli & Nişantaşı en dengeli alan ve ulaşım konforunu verir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "İstanbul otel, resort ve apart daire arasında nasıl seçim yapılmalı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kısa şehir gezilerinde merkezi oteller ulaşım kolaylığıyla öne çıkar. 4+ kişilik ailelerde mutfaklı apart daireler geniş alan sunarken, deniz ve spa tatillerinde resortlar tam konfor sağlar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "İstanbul için yılın en keyifli seyahat dönemi hangisidir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nisan–Haziran ve Eylül–Kasım ayları hem ılıman hava hem de sakin müze sıraları sunar. Temmuz–Ağustos deniz ve festival zirvesi, Ocak–Mart ise kültür ve gastronomi kaçamakları için en avantajlı dönemdir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "İstanbul havalimanından otele en güvenli ve hızlı ulaşım nedir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "İstanbul Havalimanı (IST) ve Sabiha Gökçen Havalimanı (SAW) varışlarında M11 Gayrettepe-İstanbul Havalimanı metrosu, Havaist ekspres otobüsleri ve M4 Kadıköy-Sabiha Gökçen metrosu en güvenilir bağlantıları sunar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "İstanbul gezisi için günlük kişi başı bütçe ne kadar olmalıdır?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ekonomik planda günlük $65–$95, konforlu planda $130–$210, lüks deneyimde ise $320+ aralığı gerçekçi bir rehber sunar."
+          }
+        }
+      ]
+    },
+    "breadcrumb": {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "UcuzaKal",
+          "item": "https://ucuzakal.pages.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Otel & Seyahat Rehberi",
+          "item": "https://ucuzakal.pages.dev/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "İstanbul'da Nerede Kalınır? Semtler, Ulaşım ve Konaklama Rehberi",
+          "item": "https://ucuzakal.pages.dev/blog/hotel-istanbul-en-iyi-bolgeler/"
+        }
+      ]
+    }
+  },
+  "i18n": {
+    "tr": {
+      "title": "İstanbul'da Nerede Kalınır? Semtler, Ulaşım ve Konaklama Rehberi",
+      "metaDesc": "İstanbul'da Nerede Kalınır? Semtler, Ulaşım ve Konaklama Rehberi — UcuzaKal kapsamlı semt, ulaşım ve uzman seyahat rehberi.",
+      "excerpt": "Semt bazlı yürüyüş mesafesi, metro/tramvay erişimi, gece sakinliği ve atmosfer karşılaştırması. İstanbul için hazırlanan bu kapsamlı başucu rehberi; doğru konum seçimi, havalimanı bağlantıları, mevsim dengesi ve İstanbul'da nerede kalınır odaklı saha notlarını bir araya getirir.",
+      "keywords": [
+        "İstanbul'da nerede kalınır",
+        "İstanbul konaklama rehberi",
+        "Sultanahmet butik otelleri",
+        "Beşiktaş Boğaz otelleri",
+        "Şişli aile apart otelleri",
+        "İstanbul gezi rehberi",
+        "İstanbul rehberi",
+        "İstanbul seyahat kılavuzu",
+        "UcuzaKal Türkiye",
+        "stanbul",
+        "görülmesi",
+        "gereken",
+        "tarihi"
+      ],
+      "html": "<div class=\"uk-takeaways\" style=\"background:rgba(232,197,90,0.08);border:1px solid rgba(232,197,90,0.35);border-radius:16px;padding:18px 22px;margin:0 0 24px;\">\n          <strong style=\"color:#f5d678;display:block;margin-bottom:10px;font-size:1.05rem;\">✨ Destinasyon Özet Kartı — Editör Rehberi</strong>\n          <p style=\"margin:0 0 12px;line-height:1.8;\"><strong>Özet rehber: İstanbul seyahatinde yürüyerek keşif için Sultanahmet &amp; Fatih, geniş aile konforu için Şişli &amp; Nişantaşı, seçkin lüks deneyim için Beşiktaş &amp; Boğaz Hattı öne çıkar.</strong></p>\n          <ul style=\"margin:0;padding-inline-start:20px;line-height:1.8;\">\n            <li><strong>Ana Havalimanları:</strong> İstanbul Havalimanı (IST) ve Sabiha Gökçen Havalimanı (SAW).</li>\n            <li><strong>Havalimanı Ulaşımı:</strong> M11 Gayrettepe-İstanbul Havalimanı metrosu, Havaist ekspres otobüsleri ve M4 Kadıköy-Sabiha Gökçen metrosu.</li>\n            <li><strong>Önerilen Şehir Kartı:</strong> İstanbulkart.</li>\n            <li><strong>Günlük Kişi Başı Bütçe:</strong> $65–$95 (Ekonomik) | $130–$210 (Orta-Üst) | $320+ (Lüks).</li>\n          </ul>\n        </div>\n<p class=\"uk-lead\" style=\"font-size:1.12rem;line-height:1.85;font-weight:500;\">Semt bazlı yürüyüş mesafesi, metro/tramvay erişimi, gece sakinliği ve atmosfer karşılaştırması. İstanbul için hazırlanan bu kapsamlı başucu rehberi; doğru konum seçimi, havalimanı bağlantıları, mevsim dengesi ve İstanbul&#x27;da nerede kalınır odaklı saha notlarını bir araya getirir.</p>\n<div class=\"uk-fit-verdict\" style=\"background:rgba(15,23,42,0.55);border:1px solid rgba(148,163,184,0.28);border-radius:14px;padding:16px 20px;margin:20px 0;line-height:1.75;\"><p style=\"margin:0 0 10px;\"><strong style=\"color:#4ade80;\">✅ Kimler İçin İdeal?</strong> Semt karakteri, toplu taşıma erişimi ve gerçek konfor dengesini arayan seçici gezginler ve aileler için ideal.</p><p style=\"margin:0;\"><strong style=\"color:#f5d678;\">⚠️ Dürüst Editör Notu (Kimler Dikkat Etmeli?)</strong> Yalnızca oda fiyatına bakarak merkeze ve raylı sisteme uzak bölgeleri seçmeyin; günlük ulaşım süresi tatil ritminizi düşürür.</p></div>\n<h2>🎯 İstanbul Semt Karakterleri: Seyahat Tarzınıza Göre Doğru Üs</h2><p>Kısa ve yoğun keşif programlarında <strong>Sultanahmet &amp; Fatih</strong> yürüme mesafesi avantajıyla öne çıkarken, geniş alan ve sakinlik arayan aileler için <strong>Şişli &amp; Nişantaşı</strong> en dengeli konforu sunar.</p>\n<aside class=\"uk-deal-box\" data-mode=\"hotel\" style=\"border:1px solid rgba(232,197,90,0.48);background:linear-gradient(135deg,#0f172a,#1e293b);color:#f8fafc;padding:22px;border-radius:16px;margin:26px 0;\"><div class=\"uk-deal-badge\" style=\"color:#e8c55a;font-weight:800;font-size:0.95rem;margin-bottom:6px;\">✨ UcuzaKal Canlı Konaklama Karşılaştırması</div><div class=\"uk-deal-title\" style=\"font-size:1.18rem;font-weight:800;margin-bottom:8px;\">İstanbul</div><p style=\"margin:0 0 16px;opacity:0.94;line-height:1.7;\">Güncel canlı seçenekler <strong>$59</strong> seviyesinden başlıyor — anlık müsaitliği doğrudan kontrol edin.</p><a href=\"https://tp.media/r?campaign_id=137&amp;marker=798779&amp;p=4110&amp;trs=597953&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DIstanbul%2520Turkey%2520hotel%26type%3Dhotel\" target=\"_blank\" rel=\"nofollow sponsored noopener\" class=\"uk-deal-cta\" style=\"display:inline-block;background:#e8c55a;color:#0b1120;font-weight:800;padding:12px 24px;border-radius:10px;text-decoration:none;\">Canlı Seçenekleri İncele ➔</a></aside>\n<h2 id=\"bolum-1\">1. İstanbul Seyahat Stratejisi ve Mevsim Takvimi</h2>\n        <p>Nisan–Haziran ve Eylül–Kasım ayları hem ılıman hava hem de sakin müze sıraları sunar. Temmuz–Ağustos deniz ve festival zirvesi, Ocak–Mart ise kültür ve gastronomi kaçamakları için en avantajlı dönemdir.</p>\n        <p><strong>UcuzaKal Editör Notu:</strong> İstanbul seyahatinde fark yaratan detay; yalnızca ilk ekrandaki seçeneğe odaklanmak yerine semt dokusu, toplu taşıma bağlantısı ve günlük rota akışını birlikte planlamaktır.</p>\n<figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/hotel-istanbul-en-iyi-bolgeler/sec_1.webp?v=2c568c46b3\" alt=\"İstanbul en iyi konaklama bölgeleri ve şehir manzarası\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>İstanbul en iyi konaklama bölgeleri ve şehir manzarası</figcaption></figure>\n<h2 id=\"bolum-2\">2. İstanbul Konaklama Bölgeleri Karşılaştırması: Semt ve Konaklama Tipi Seçimi</h2>\n        <p>İstanbul gibi zengin mikro-bölgelere sahip bir destinasyonda doğru semti seçmek günlük ulaşım sürenizi, yeme-içme keyfinizi ve tatil ritminizi belirler:</p>\n        <div class=\"table-wrap\" style=\"overflow-x:auto;\">\n        <table class=\"uk-compare-table\">\n          <thead><tr><th>Bölge / Semt</th><th>Öne Çıkan Özellikler</th><th>Gecelik Referans Aralığı</th><th>En Uygun Profil</th></tr></thead>\n          <tbody><tr><td><strong>Sultanahmet &amp; Fatih</strong></td><td>Tarihi yarımada, Ayasofya ve Topkapı&#x27;ya yürüme mesafesi</td><td>$68–$145</td><td>İlk ziyaretçiler ve tarih tutkunları</td></tr><tr><td><strong>Beşiktaş &amp; Boğaz Hattı</strong></td><td>Boğaz manzaralı 5 yıldızlı oteller, sahil yürüyüşü ve seçkin restoranlar</td><td>$125–$340</td><td>Lüks konaklama ve balayı</td></tr><tr><td><strong>Şişli &amp; Nişantaşı</strong></td><td>Geniş apart rezidanslar, metro erişimi ve prestijli alışveriş caddeleri</td><td>$82–$175</td><td>Aileler ve uzun konaklamalar</td></tr><tr><td><strong>Taksim, Galata &amp; Karaköy</strong></td><td>Butik tasarım oteller, tramvay/vapur ağı ve canlı akşam kültürü</td><td>$75–$160</td><td>Çiftler ve şehir kâşifleri</td></tr><tr><td><strong>Kadıköy &amp; Moda (Anadolu)</strong></td><td>Otantik yerel mutfak, sahil parkları ve dengeli konaklama seçenekleri</td><td>$60–$120</td><td>Yerel atmosfer ve akıllı bütçe</td></tr></tbody>\n        </table>\n        </div>\n        \n<h2 id=\"bolum-3\">3. Gerçekçi İstanbul Günlük Bütçe Planı ve Akıllı Seyahat İpuçları</h2>\n        <div class=\"table-wrap\" style=\"overflow-x:auto;\">\n        <table class=\"uk-compare-table\">\n          <thead><tr><th>Harcama Kalemi</th><th>Ekonomik Plan ($65–$95)</th><th>Konforlu Plan ($130–$210)</th><th>Lüks Plan ($320+)</th></tr></thead>\n          <tbody>\n            <tr><td><strong>Konaklama (Kişi Başı)</strong></td><td>$28 – $45</td><td>$55 – $95</td><td>$150+</td></tr>\n            <tr><td><strong>Yeme &amp; İçme</strong></td><td>$18 – $28</td><td>$38 – $65</td><td>$95+</td></tr>\n            <tr><td><strong>Şehir İçi Ulaşım</strong></td><td>$4 – $7 (İstanbulkart)</td><td>$12 – $22</td><td>$45+</td></tr>\n            <tr><td><strong>Kültür ve Aktiviteler</strong></td><td>$12 – $18</td><td>$25 – $40</td><td>$70+</td></tr>\n          </tbody>\n        </table>\n        </div>\n        <ol>\n          <li><strong>Yerel Para Birimiyle (TRY) Ödeme:</strong> POS ve ATM'lerde dinamik kur çevirimini reddedin.</li>\n          <li><strong>Resmi Şehir Kartı:</strong> İstanbulkart ile metro, tramvay ve vapur aktarmalarını hızlandırın.</li>\n          <li><strong>Erken Saat Stratejisi:</strong> Ana müze ve tarihi meydanları 09:00'dan önce ziyaret edin.</li>\n          <li><strong>İniş Öncesi eSIM:</strong> Havalimanı sırasına girmeden kesintisiz internetle yola çıkın.</li>\n        </ol>\n<figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/hotel-istanbul-en-iyi-bolgeler/sec_2.webp?v=208e47a9de\" alt=\"İstanbul otel, resort ve apart daire seçenekleri\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>İstanbul otel, resort ve apart daire seçenekleri</figcaption></figure>\n<h2 id=\"bolum-4\">4. Havalimanı Transferi ve Mutlaka Görülmesi Gereken Duraklar</h2>\n        <p>İstanbul varışlarında <strong>İstanbul Havalimanı (IST) ve Sabiha Gökçen Havalimanı (SAW)</strong> üzerinden <strong>M11 Gayrettepe-İstanbul Havalimanı metrosu, Havaist ekspres otobüsleri ve M4 Kadıköy-Sabiha Gökçen metrosu</strong> ile merkeze kolayca ulaşabilirsiniz.</p>\n        <ul><li><strong>Ayasofya-i Kebir ve Sultanahmet Meydanı</strong></li><li><strong>Topkapı Sarayı ve Gülhane Parkı</strong></li><li><strong>Boğaz Gün Batımı Vapur Turu</strong></li><li><strong>Galata Kulesi ve Karaköy Sahili</strong></li><li><strong>Kapalıçarşı ve Mısır Çarşısı</strong></li><li><strong>Dolmabahçe Sarayı</strong></li><li><strong>Balat ve Kuzguncuk Tarihi Sokakları</strong></li></ul>\n<figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/hotel-istanbul-en-iyi-bolgeler/sec_3.webp?v=015b2f7d6c\" alt=\"İstanbul öne çıkan duraklar ve gezi rotası\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>İstanbul öne çıkan duraklar ve gezi rotası</figcaption></figure>\n<h2 id=\"bolum-5\">5. İstanbul Gastronomi Rehberi ve Yerel Lezzetler</h2>\n        <ul><li>Boğaz kenarında serpme Türk kahvaltısı</li><li>Eminönü balık-ekmek ve Karaköy fıstıklı baklavası</li><li>Osmanlı mutfağı güveçleri ve odun ateşinde kebap</li><li>Moda ve Beyoğlu nitelikli kahvecileri</li></ul>\n<figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/hotel-istanbul-en-iyi-bolgeler/sec_4.webp?v=ff9fcbc5ef\" alt=\"İstanbul yerel gastronomi ve geleneksel Türk mutfağı\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>İstanbul yerel gastronomi ve geleneksel Türk mutfağı</figcaption></figure>\n<h2 id=\"bolum-6\">6. Sıkça Sorulan Sorular (SSS — İstanbul)</h2>\n        <div class=\"uk-faq-wrap\"><div class=\"uk-faq-item\"><h3>İstanbul seyahatinde konaklamak için en iyi bölge hangisidir?</h3><p>Sultanahmet &amp; Fatih bölgesi tarihi yarımada, ayasofya ve topkapı&#x27;ya yürüme mesafesi ile öne çıkarken, Beşiktaş &amp; Boğaz Hattı seçkin lüks deneyim sunar. Aileler için Şişli &amp; Nişantaşı en dengeli alan ve ulaşım konforunu verir.</p></div><div class=\"uk-faq-item\"><h3>İstanbul otel, resort ve apart daire arasında nasıl seçim yapılmalı?</h3><p>Kısa şehir gezilerinde merkezi oteller ulaşım kolaylığıyla öne çıkar. 4+ kişilik ailelerde mutfaklı apart daireler geniş alan sunarken, deniz ve spa tatillerinde resortlar tam konfor sağlar.</p></div><div class=\"uk-faq-item\"><h3>İstanbul için yılın en keyifli seyahat dönemi hangisidir?</h3><p>Nisan–Haziran ve Eylül–Kasım ayları hem ılıman hava hem de sakin müze sıraları sunar. Temmuz–Ağustos deniz ve festival zirvesi, Ocak–Mart ise kültür ve gastronomi kaçamakları için en avantajlı dönemdir.</p></div><div class=\"uk-faq-item\"><h3>İstanbul havalimanından otele en güvenli ve hızlı ulaşım nedir?</h3><p>İstanbul Havalimanı (IST) ve Sabiha Gökçen Havalimanı (SAW) varışlarında M11 Gayrettepe-İstanbul Havalimanı metrosu, Havaist ekspres otobüsleri ve M4 Kadıköy-Sabiha Gökçen metrosu en güvenilir bağlantıları sunar.</p></div><div class=\"uk-faq-item\"><h3>İstanbul gezisi için günlük kişi başı bütçe ne kadar olmalıdır?</h3><p>Ekonomik planda günlük $65–$95, konforlu planda $130–$210, lüks deneyimde ise $320+ aralığı gerçekçi bir rehber sunar.</p></div></div>\n<aside class=\"uk-deal-box\" data-mode=\"hotel\" style=\"border:1px solid rgba(232,197,90,0.48);background:linear-gradient(135deg,#0f172a,#1e293b);color:#f8fafc;padding:22px;border-radius:16px;margin:26px 0;\"><div class=\"uk-deal-badge\" style=\"color:#e8c55a;font-weight:800;font-size:0.95rem;margin-bottom:6px;\">✨ UcuzaKal Canlı Konaklama Karşılaştırması</div><div class=\"uk-deal-title\" style=\"font-size:1.18rem;font-weight:800;margin-bottom:8px;\">İstanbul</div><p style=\"margin:0 0 16px;opacity:0.94;line-height:1.7;\">Güncel canlı seçenekler <strong>$59</strong> seviyesinden başlıyor — anlık müsaitliği doğrudan kontrol edin.</p><a href=\"https://tp.media/r?campaign_id=137&amp;marker=798779&amp;p=4110&amp;trs=597953&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DIstanbul%2520Turkey%2520hotel%26type%3Dhotel\" target=\"_blank\" rel=\"nofollow sponsored noopener\" class=\"uk-deal-cta\" style=\"display:inline-block;background:#e8c55a;color:#0b1120;font-weight:800;padding:12px 24px;border-radius:10px;text-decoration:none;\">Müsaitliği ve Tarihleri Gör ➔</a></aside>\n<section class=\"uk-internal-links\"><h3>Keşfetmeye Devam Edin: İlgili Türkiye Rehberleri</h3><ul><li><a href=\"https://ucuzakal.pages.dev/blog/flight-soci-istanbul-en-ucuz-gunler/\" style=\"color:#e8c55a;text-decoration:underline;\">Soçi ➔ İstanbul Uçuş Rehberi: En Doğru Rezervasyon Zamanı ve Rota Planlaması</a></li><li><a href=\"https://ucuzakal.pages.dev/blog/flight-doha-istanbul-en-ucuz-gunler/\" style=\"color:#e8c55a;text-decoration:underline;\">Doha ➔ İstanbul Uçuş Rehberi: En Doğru Rezervasyon Zamanı ve Rota Planlaması</a></li><li><a href=\"https://ucuzakal.pages.dev/blog/hotel-istanbul-4-gunluk-gezi-plani/\" style=\"color:#e8c55a;text-decoration:underline;\">İstanbul 4 Günlük Kusursuz Gezi Planı: Duraklar, Ulaşım ve Konaklama Üssü</a></li><li><a href=\"https://ucuzakal.pages.dev/blog/hotel-istanbul-ucuz-donem-butce-ucuz-donem-butce-20261127/\" style=\"color:#e8c55a;text-decoration:underline;\">İstanbul&#x27;a Ne Zaman Gidilir? Mevsim Takvimi ve Akıllı Bütçe Rehberi</a></li></ul></section>\n<section class=\"uk-seo-tags\" style=\"margin-top:26px;padding-top:18px;border-top:1px solid rgba(148,163,184,0.18);\"><strong style=\"display:block;font-size:0.9rem;color:#94a3b8;margin-bottom:8px;\">İlgili Seyahat Konuları</strong><div><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#İstanbul&#x27;da nerede kalınır</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#İstanbul konaklama rehberi</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#Sultanahmet butik otelleri</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#Beşiktaş Boğaz otelleri</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#Şişli aile apart otelleri</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#İstanbul gezi rehberi</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#İstanbul rehberi</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#İstanbul seyahat kılavuzu</span></div></section>"
+    },
+    "ar": {
+      "title": "أين تقيم في إسطنبول؟ الدليل الكامل لأفضل الأحياء والمواصلات",
+      "metaDesc": "أين تقيم في إسطنبول؟ الدليل الكامل لأفضل الأحياء والمواصلات — دليل UcuzaKal المرجعي الشامل للأحياء والمواصلات ونصائح الخبراء.",
+      "excerpt": "مقارنة ميدانية شاملة لأحياء السكن حسب قرب المواصلات والمعالم والهدوء الليلي ومستوى الأمان. يأخذك هذا الدليل المرجعي الشامل حول إسطنبول في جولة دقيقة تغطي اختيار الموقع المثالي، تفاصيل المواصلات، وأهم النصائح الميدانية حول فنادق إسطنبول تقسيم.",
+      "keywords": [
+        "فنادق إسطنبول تقسيم",
+        "فنادق إسطنبول",
+        "فنادق إسطنبول تقسيم 4 نجوم",
+        "أين تقيم في إسطنبول",
+        "أفضل أحياء السكن في إسطنبول",
+        "فنادق إسطنبول للعائلات",
+        "شقق فندقية إسطنبول شيشلي",
+        "فنادق السلطان أحمد وتقسيم",
+        "دليل السياحة في إسطنبول",
+        "دليل إسطنبول",
+        "السياحة في إسطنبول",
+        "السياحة في تركيا",
+        "UcuzaKal"
+      ],
+      "html": "\n        <div dir=\"rtl\" class=\"uk-rtl-article\">\n          <div class=\"uk-takeaways\" style=\"background:rgba(232,197,90,0.08);border:1px solid rgba(232,197,90,0.35);border-radius:16px;padding:18px 22px;margin:0 0 24px;\">\n            <strong style=\"color:#f5d678;display:block;margin-bottom:10px;font-size:1.05rem;\">✨ بطاقة الوجهة السريعة — دليل الخبراء</strong>\n            <p style=\"margin:0 0 12px;line-height:1.8;\"><strong>الخلاصة الميدانية: اختر السلطان أحمد والفاتح للوصول السريع للمعالم، أو شيشلي ونيشانتاشي للشقق الفندقية الواسعة وراحة العائلات، أو بشكتاش وخط البوسفور لتجربة الـ 5 نجوم الفاخرة في إسطنبول.</strong></p>\n            <ul style=\"margin:0;padding-inline-start:20px;line-height:1.85;\">\n              <li><strong>المطارات الرئيسية:</strong> مطار إسطنبول الدولي (IST) ومطار صبيحة كوكجن (SAW).</li>\n              <li><strong>وسائل الوصول الأسرع:</strong> مترو المطار السريع M11 نحو غايريت تبه، حافلات هافايست (Havaist) المباشرة، ومترو M4 من مطار صبيحة إلى كاديكوي.</li>\n              <li><strong>بطاقة المواصلات المحلية:</strong> بطاقة إسطنبول كارت (Istanbulkart).</li>\n              <li><strong>الميزانية اليومية التقديرية للفرد:</strong> $65–$95 (اقتصادي) | $130–$210 (مريح) | $320+ (فاخر).</li>\n            </ul>\n          </div>\n\n          <p class=\"uk-lead\" style=\"font-size:1.12rem;line-height:1.95;font-weight:500;\">مقارنة ميدانية شاملة لأحياء السكن حسب قرب المواصلات والمعالم والهدوء الليلي ومستوى الأمان. يأخذك هذا الدليل المرجعي الشامل حول إسطنبول في جولة دقيقة تغطي اختيار الموقع المثالي، تفاصيل المواصلات، وأهم النصائح الميدانية حول فنادق إسطنبول تقسيم.</p>\n          <div class=\"uk-fit-verdict\" style=\"background:rgba(15,23,42,0.55);border:1px solid rgba(148,163,184,0.28);border-radius:14px;padding:16px 20px;margin:20px 0;line-height:1.75;\"><p style=\"margin:0 0 10px;\"><strong style=\"color:#4ade80;\">✅ لمن يناسب هذا الاختيار؟</strong> مثالي للعائلات العربية والأزواج الذين يضعون الأمان وقرب المواصلات والمطاعم الأصيلة في مقدمة أولوياتهم.</p><p style=\"margin:0;\"><strong style=\"color:#f5d678;\">⚠️ ملاحظة صريحة من الخبراء قبل الحجز</strong> تجنّب الشوارع الصاخبة ليلاً أو الأحياء المرتفعة شديدة الانحدار إذا كان برفقتك كبار سن أو عربات أطفال دون مراجعة قرب محطة المترو أو الترام.</p></div>\n          <h2>🎯 كيف تختار الحي الأنسب في إسطنبول حسب أسلوب سفرك؟</h2><p>تتباين تجربة السفر في إسطنبول جذرياً باختلاف الحي الذي تقيم فيه. للرحلات القصيرة واكتشاف المعالم مشياً على الأقدام، يضعك <strong>السلطان أحمد والفاتح</strong> في قلب الحدث، بينما تمنحك منطقة <strong>شيشلي ونيشانتاشي</strong> شققاً أوسع وهدوءاً عائلياً أفضل مع وصول سريع لخطوط المواصلات.</p>\n          <aside class=\"uk-deal-box\" data-mode=\"hotel\" style=\"border:1px solid rgba(232,197,90,0.48);background:linear-gradient(135deg,#0f172a,#1e293b);color:#f8fafc;padding:22px;border-radius:16px;margin:26px 0;\"><div class=\"uk-deal-badge\" style=\"color:#e8c55a;font-weight:800;font-size:0.95rem;margin-bottom:6px;\">✨ التحقق المباشر من الإقامة والفنادق عبر UcuzaKal</div><div class=\"uk-deal-title\" style=\"font-size:1.18rem;font-weight:800;margin-bottom:8px;\">إسطنبول</div><p style=\"margin:0 0 16px;opacity:0.94;line-height:1.7;\">تتوفر خيارات حية محدثة تبدأ من <strong>$59</strong> — استعرض التوافر المباشر وقارن حسب تواريخ رحلتك.</p><a href=\"https://tp.media/r?campaign_id=137&amp;marker=798779&amp;p=4110&amp;trs=597953&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DIstanbul%2520Turkey%2520hotel%26type%3Dhotel\" target=\"_blank\" rel=\"nofollow sponsored noopener\" class=\"uk-deal-cta\" style=\"display:inline-block;background:#e8c55a;color:#0b1120;font-weight:800;padding:12px 24px;border-radius:10px;text-decoration:none;\">استعرض التوافر المباشر ←</a></aside>\n\n          <h2 id=\"sec-1\">1. استراتيجية التوقيت والفصول الأربعة في إسطنبول</h2>\n          <p>يُعد الربيع (أبريل–يونيو) والخريف (سبتمبر–نوفمبر) أفضل فصول الزيارة لاعتدال الطقس وهدوء المعالم مقارنة بذروة الصيف، فيما يمنحك الشتاء أجواءً ثقافية دافئة ومعدلات إقامة أكثر هدوءاً.</p>\n          <p><strong>رؤية محرري UcuzaKal:</strong> الفرق بين رحلة عادية وتجربة لا تُنسى في إسطنبول يبدأ بفهم خريطة الأحياء وإيقاع المواصلات اليومية وتوزيع ميزانيتك بذكاء بين السكن والموقع والتجارب الأصيلة.</p>\n          <figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/hotel-istanbul-en-iyi-bolgeler/sec_1.webp?v=2c568c46b3\" alt=\"أفضل الأحياء السكنية والإطلالات البانورامية في إسطنبول\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>أفضل الأحياء السكنية والإطلالات البانورامية في إسطنبول</figcaption></figure>\n\n          <h2 id=\"sec-2\">2. مقارنة شاملة لأفضل أحياء السكن في إسطنبول</h2>\n          \n            <p>اختيار الحي الصحيح في <strong>إسطنبول</strong> يختصر عليك ساعات من التنقل اليومي ويمنح رحلتك طابعاً متناغماً. فيما يلي مقارنة شاملة لأفضل 5 أحياء للإقامة:</p>\n            <div class=\"table-wrap\" style=\"overflow-x:auto;\">\n            <table class=\"uk-compare-table\">\n              <thead><tr><th>الحي / المنطقة</th><th>أبرز المميزات والموقع</th><th>النطاق الإرشادي الليلي</th><th>الأنسب لـ</th></tr></thead>\n              <tbody><tr><td><strong>السلطان أحمد والفاتح</strong></td><td>قلب المدينة التاريخي على بُعد خطوات من آيا صوفيا وقصر توبكابي والترام</td><td>$68–$145</td><td>الزيارة الأولى وعشاق التاريخ</td></tr><tr><td><strong>بشكتاش وخط البوسفور</strong></td><td>فنادق 5 نجوم فاخرة بإطلالات بانورامية على البوسفور ومطاعم راقية</td><td>$125–$340</td><td>الإقامة الفاخرة وشهر العسل</td></tr><tr><td><strong>شيشلي ونيشانتاشي</strong></td><td>شقق فندقية واسعة وريزيدنس حديثة قريبة من المولات وخطوط المترو</td><td>$82–$175</td><td>العائلات والإقامات الطويلة</td></tr><tr><td><strong>تقسيم وغلطة وكاراكوي</strong></td><td>فنادق بوتيك عصرية قريبة من الترام وعبّارات البحر والمقاهي الحيوية</td><td>$75–$160</td><td>الأزواج ومحبو الأجواء العصرية</td></tr><tr><td><strong>كاديكوي ومودا (الآسيوية)</strong></td><td>أجواء محلية أصيلة، ممشى بحري هادئ ومطاعم مميزة بقيمة ممتازة</td><td>$60–$120</td><td>الباحثون عن الهدوء والتجربة الأصيلة</td></tr></tbody>\n            </table>\n            </div>\n            \n\n          <h2 id=\"sec-3\">3. تخطيط الميزانية اليومية وأهم نصائح السفر الذكي</h2>\n          <div class=\"table-wrap\" style=\"overflow-x:auto;\">\n          <table class=\"uk-compare-table\">\n            <thead><tr><th>بند المصروف</th><th>الخطة الاقتصادية ($65–$95)</th><th>الخطة المريحة ($130–$210)</th><th>التجربة الفاخرة ($320+)</th></tr></thead>\n            <tbody>\n              <tr><td><strong>الإقامة (حصة الفرد)</strong></td><td>$28 – $45</td><td>$55 – $95</td><td>$150+</td></tr>\n              <tr><td><strong>الطعام والمقاهي</strong></td><td>$18 – $28</td><td>$38 – $65</td><td>$95+</td></tr>\n              <tr><td><strong>المواصلات اليومية</strong></td><td>$4 – $7</td><td>$12 – $22</td><td>$45+</td></tr>\n              <tr><td><strong>الأنشطة والمعالم</strong></td><td>$12 – $18</td><td>$25 – $40</td><td>$70+</td></tr>\n            </tbody>\n          </table>\n          </div>\n          <ol>\n            <li><strong>ادفع بالليرة التركية دائماً (TRY):</strong> ارفض التحويل الفوري لعملة بلدك عند أجهزة الدفع لتفادي عمولات خفية.</li>\n            <li><strong>استخرج بطاقة إسطنبول كارت (Istanbulkart) فور الوصول:</strong> تسهّل استخدام المترو والترام والعبّارات بتكلفة منخفضة.</li>\n            <li><strong>ابدأ جولات المعالم قبل 09:00 صباحاً:</strong> تتفادى الطوابير وتلتقط صوراً هادئة بإضاءة مثالية.</li>\n            <li><strong>جهّز شريحة eSIM قبل الإقلاع:</strong> تضمن اتصالاً فورياً للخرائط والمواصلات لحظة الهبوط.</li>\n          </ol>\n          <figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/hotel-istanbul-en-iyi-bolgeler/sec_2.webp?v=208e47a9de\" alt=\"مقارنة الفنادق والمنتجعات والشقق الفندقية في إسطنبول\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>مقارنة الفنادق والمنتجعات والشقق الفندقية في إسطنبول</figcaption></figure>\n\n          <h2 id=\"sec-4\">4. المواصلات من المطار وأبرز معالم إسطنبول</h2>\n          <p>تبدأ رحلتك عبر <strong>مطار إسطنبول الدولي (IST) ومطار صبيحة كوكجن (SAW)</strong> مع شبكة نقل موثوقة تشمل <strong>مترو المطار السريع M11 نحو غايريت تبه، حافلات هافايست (Havaist) المباشرة، ومترو M4 من مطار صبيحة إلى كاديكوي</strong>. احرص على تضمين هذه المحطات الأساسية في برنامجك:</p>\n          <ul><li><strong>مسجد آيا صوفيا وميدان السلطان أحمد</strong></li><li><strong>قصر توبكابي وحديقة غولهانه</strong></li><li><strong>رحلة العبّارة في مضيق البوسفور عند الغروب</strong></li><li><strong>برج غلطة وممشى كاراكوي</strong></li><li><strong>البازار الكبير وسوق التوابل المصري</strong></li><li><strong>قصر دولمة بهجة على البوسفور</strong></li><li><strong>أحياء بلاط وكوزغونجوك الملونة</strong></li></ul>\n          <figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/hotel-istanbul-en-iyi-bolgeler/sec_3.webp?v=015b2f7d6c\" alt=\"أجمل المعالم التاريخية وخطة التجول في إسطنبول\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>أجمل المعالم التاريخية وخطة التجول في إسطنبول</figcaption></figure>\n\n          <h2 id=\"sec-5\">5. المطبخ المحلي وأشهر الأطباق والحلويات الأصيلة</h2>\n          <ul><li>الفطور التركي المتكامل بإطلالة على مضيق البوسفور</li><li>شطيرة السمك الطازج في أمينونو وبقلاوة كاراكوي بالفستق</li><li>المشويات العثمانية وطواجن الفخار والكباب التركي الأصيل</li><li>القهوة التركية المختصة والحلويات التقليدية في بيوغلو ومودا</li></ul>\n          <figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/hotel-istanbul-en-iyi-bolgeler/sec_4.webp?v=ff9fcbc5ef\" alt=\"أشهى أطباق المطبخ التركي والحلويات في إسطنبول\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>أشهى أطباق المطبخ التركي والحلويات في إسطنبول</figcaption></figure>\n\n          <h2 id=\"sec-6\">6. الأسئلة الشائعة حول إسطنبول</h2>\n          <div class=\"uk-faq-wrap\"><div class=\"uk-faq-item\"><h3>ما هو أفضل وقت لزيارة إسطنبول والتخطيط لرحلة متوازنة؟</h3><p>تُعد فترتا الربيع (أبريل–يونيو) والخريف (سبتمبر–نوفمبر) الأفضل من حيث اعتدال الطقس وهدوء المعالم، كما يُنصح بالتخطيط قبل 3 إلى 6 أسابيع للحصول على أوسع خيارات الإقامة والرحلات.</p></div><div class=\"uk-faq-item\"><h3>ما هي أسرع وأوفر طريقة للتنقل من المطار إلى وسط إسطنبول؟</h3><p>تخدم المدينة عبر مطار إسطنبول الدولي (IST) ومطار صبيحة كوكجن (SAW)، وتُعد مترو المطار السريع M11 نحو غايريت تبه، حافلات هافايست (Havaist) المباشرة، ومترو M4 من مطار صبيحة إلى كاديكوي أسرع وأدق الوسائل. وللتنقل اليومي داخل المدينة، تمنحك بطاقة إسطنبول كارت (Istanbulkart) توفيراً ملموساً مقارنة بالتذاكر الفردية.</p></div><div class=\"uk-faq-item\"><h3>ما هو أفضل حي للسكن في إسطنبول للعائلات والزيارة الأولى؟</h3><p>للزيارة الأولى والمعالم التاريخية يتصدر السلطان أحمد والفاتح، بينما تتفوق شيشلي ونيشانتاشي في الشقق الفندقية الواسعة للعائلات، وتبقى بشكتاش وخط البوسفور العنوان الأبرز للإقامة الفاخرة.</p></div><div class=\"uk-faq-item\"><h3>هل الشقق الفندقية أم الفنادق أم المنتجعات أنسب في إسطنبول؟</h3><p>للرحلات القصيرة (2–4 ليالٍ) توفر الفنادق المركزية مرونة عالية، أما للعائلات من 4 أفراد فأكثر فتوفر الشقق الفندقية المزوّدة بمطبخ راحة وخصوصية أعلى، بينما تتفوق المنتجعات الشاملة في رحلات الاستجمام.</p></div><div class=\"uk-faq-item\"><h3>كم تبلغ الميزانية اليومية التقريبية للشخص في إسطنبول؟</h3><p>تتراوح الميزانية الاقتصادية حول $65–$95 يومياً، والمتوسطة المريحة حول $130–$210، بينما تبدأ تجربة الفنادق الفاخرة والمطاعم الراقية من $320+ يومياً.</p></div><div class=\"uk-faq-item\"><h3>كيف أتجنب خسارة فروقات الصرف عند الدفع بالبطاقة في تركيا؟</h3><p>اختر دائماً الدفع أو السحب بالليرة التركية (TRY) على أجهزة الدفع والصراف الآلي، وارفض خيار التحويل الفوري لعملة بلدك لتجنب عمولة خفية تتراوح بين 6% و11%.</p></div></div>\n          <aside class=\"uk-deal-box\" data-mode=\"hotel\" style=\"border:1px solid rgba(232,197,90,0.48);background:linear-gradient(135deg,#0f172a,#1e293b);color:#f8fafc;padding:22px;border-radius:16px;margin:26px 0;\"><div class=\"uk-deal-badge\" style=\"color:#e8c55a;font-weight:800;font-size:0.95rem;margin-bottom:6px;\">✨ التحقق المباشر من الإقامة والفنادق عبر UcuzaKal</div><div class=\"uk-deal-title\" style=\"font-size:1.18rem;font-weight:800;margin-bottom:8px;\">إسطنبول</div><p style=\"margin:0 0 16px;opacity:0.94;line-height:1.7;\">تتوفر خيارات حية محدثة تبدأ من <strong>$59</strong> — استعرض التوافر المباشر وقارن حسب تواريخ رحلتك.</p><a href=\"https://tp.media/r?campaign_id=137&amp;marker=798779&amp;p=4110&amp;trs=597953&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DIstanbul%2520Turkey%2520hotel%26type%3Dhotel\" target=\"_blank\" rel=\"nofollow sponsored noopener\" class=\"uk-deal-cta\" style=\"display:inline-block;background:#e8c55a;color:#0b1120;font-weight:800;padding:12px 24px;border-radius:10px;text-decoration:none;\">قارن الخيارات المتاحة لتواريخك ←</a></aside>\n          <section class=\"uk-internal-links\"><h3>واصل الاستكشاف: أدلة سياحية مرتبطة بهذه الوجهة</h3><ul><li><a href=\"https://ucuzakal.pages.dev/blog/flight-soci-istanbul-en-ucuz-gunler/?lang=ar\" style=\"color:#e8c55a;text-decoration:underline;\">دليل السفر الجوي على خط Soçi ← إسطنبول: أفضل توقيت للحجز وتخطيط الرحلة</a></li><li><a href=\"https://ucuzakal.pages.dev/blog/flight-doha-istanbul-en-ucuz-gunler/?lang=ar\" style=\"color:#e8c55a;text-decoration:underline;\">دليل السفر الجوي على خط الدوحة ← إسطنبول: أفضل توقيت للحجز وتخطيط الرحلة</a></li><li><a href=\"https://ucuzakal.pages.dev/blog/hotel-istanbul-4-gunluk-gezi-plani/?lang=ar\" style=\"color:#e8c55a;text-decoration:underline;\">أفضل جدول سياحي في إسطنبول لمدة 4 أيام: المعالم، المواصلات وأين تسكن</a></li><li><a href=\"https://ucuzakal.pages.dev/blog/hotel-istanbul-ucuz-donem-butce-ucuz-donem-butce-20261127/?lang=ar\" style=\"color:#e8c55a;text-decoration:underline;\">متى تزور إسطنبول؟ دليل الفصول الأربعة وتخطيط الميزانية بذكاء</a></li></ul></section>\n          <section class=\"uk-seo-tags\" style=\"margin-top:26px;padding-top:18px;border-top:1px solid rgba(148,163,184,0.18);\"><strong style=\"display:block;font-size:0.9rem;color:#94a3b8;margin-bottom:8px;\">محاور هذا الدليل السياحي</strong><div><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#فنادق إسطنبول تقسيم</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#فنادق إسطنبول</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#فنادق إسطنبول تقسيم 4 نجوم</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#أين تقيم في إسطنبول</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#أفضل أحياء السكن في إسطنبول</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#فنادق إسطنبول للعائلات</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#شقق فندقية إسطنبول شيشلي</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#فنادق السلطان أحمد وتقسيم</span></div></section>\n        </div>\n        "
+    },
+    "ru": {
+      "title": "Где остановиться в Стамбуле: подробный гид по районам и отелям",
+      "metaDesc": "Где остановиться в Стамбуле: подробный гид по районам и отелям — экспертный путеводитель UcuzaKal по районам, логистике и планированию.",
+      "excerpt": "Детальный разбор районов с акцентом на транспорт, тишину и близость к знаковым локациям. В этом подробном путеводителе по направлению Стамбул собраны проверенные советы по выбору района, транспорту, сезонности и ключевым нюансам «где остановиться в Стамбуле».",
+      "keywords": [
+        "где остановиться в Стамбуле",
+        "лучшие районы Стамбула",
+        "отели Стамбула у Босфора",
+        "апартаменты в Стамбуле для семей",
+        "путеводитель по Стамбулу",
+        "гид Стамбул",
+        "отдых в Стамбуле",
+        "Турция",
+        "UcuzaKal"
+      ],
+      "html": "\n        <div class=\"uk-takeaways\" style=\"background:rgba(232,197,90,0.08);border:1px solid rgba(232,197,90,0.35);border-radius:16px;padding:18px 22px;margin:0 0 24px;\">\n          <strong style=\"color:#f5d678;display:block;margin-bottom:10px;font-size:1.05rem;\">✨ Краткий паспорт направления</strong>\n          <p style=\"margin:0 0 12px;line-height:1.8;\"><strong>Главный ориентир: для экскурсий в Стамбуле выбирайте Султанахмет и Фатих, для семейных апартаментов — Шишли и Нишанташи, а для премиального отдыха — Бешикташ и берег Босфора.</strong></p>\n          <ul style=\"margin:0;padding-inline-start:20px;line-height:1.8;\">\n            <li><strong>Аэропорты:</strong> Международный аэропорт Стамбула (IST) и аэропорт Сабиха Гёкчен (SAW).</li>\n            <li><strong>Транспорт из аэропорта:</strong> скоростное метро M11 до Гайреттепе, экспресс-автобусы Havaist и линия метро M4 из Сабиха Гёкчен.</li>\n            <li><strong>Городская карта:</strong> транспортная карта Istanbulkart.</li>\n            <li><strong>Ориентир дневного бюджета:</strong> $65–$95 | $130–$210 | $320+.</li>\n          </ul>\n        </div>\n        <p class=\"uk-lead\" style=\"font-size:1.12rem;line-height:1.85;font-weight:500;\">Детальный разбор районов с акцентом на транспорт, тишину и близость к знаковым локациям. В этом подробном путеводителе по направлению Стамбул собраны проверенные советы по выбору района, транспорту, сезонности и ключевым нюансам «где остановиться в Стамбуле».</p>\n        <div class=\"uk-fit-verdict\" style=\"background:rgba(15,23,42,0.55);border:1px solid rgba(148,163,184,0.28);border-radius:14px;padding:16px 20px;margin:20px 0;line-height:1.75;\"><p style=\"margin:0 0 10px;\"><strong style=\"color:#4ade80;\">✅ Кому идеально подойдет?</strong> Идеально для путешественников, которым важно честное сравнение районов, транспортной доступности и реального уровня комфорта.</p><p style=\"margin:0;\"><strong style=\"color:#f5d678;\">⚠️ Честное предупреждение редакции</strong> Не ориентируйтесь только на низкую цену на окраине без учета времени в дороге и заранее проверяйте доступные способы оплаты.</p></div>\n        <h2>🎯 Разбор районов в Стамбуле: как выбрать идеальную локацию</h2><p>Для насыщенных пеших прогулок и музеев лучше всего подходит <strong>Султанахмет и Фатих</strong>, а семьям и любителям просторных апартаментов стоит присмотреться к <strong>Шишли и Нишанташи</strong>.</p>\n        <aside class=\"uk-deal-box\" data-mode=\"hotel\" style=\"border:1px solid rgba(232,197,90,0.48);background:linear-gradient(135deg,#0f172a,#1e293b);color:#f8fafc;padding:22px;border-radius:16px;margin:26px 0;\"><div class=\"uk-deal-badge\" style=\"color:#e8c55a;font-weight:800;font-size:0.95rem;margin-bottom:6px;\">✨ Живая проверка отелей и апартаментов UcuzaKal</div><div class=\"uk-deal-title\" style=\"font-size:1.18rem;font-weight:800;margin-bottom:8px;\">Стамбул</div><p style=\"margin:0 0 16px;opacity:0.94;line-height:1.7;\">Актуальные варианты на ближайшие даты начинаются от <strong>$59</strong> — проверьте наличие напрямую.</p><a href=\"https://tp.media/r?campaign_id=137&amp;marker=798779&amp;p=4110&amp;trs=597953&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DIstanbul%2520Turkey%2520hotel%26type%3Dhotel\" target=\"_blank\" rel=\"nofollow sponsored noopener\" class=\"uk-deal-cta\" style=\"display:inline-block;background:#e8c55a;color:#0b1120;font-weight:800;padding:12px 24px;border-radius:10px;text-decoration:none;\">Проверить живые варианты ➔</a></aside>\n        <h2 id=\"sec-1\">1. Сезонность и стратегия поездки в Стамбул</h2>\n        <p>Апрель–июнь и сентябрь–ноябрь радуют мягкой погодой и меньшими очередями в музеях. Зима идеальна для гастрономии, шопинга и уютных хаммамов без летнего ажиотажа.</p>\n        <p><strong>Инсайт редакции UcuzaKal:</strong> Главный секрет комфортной поездки в Стамбул — правильно подобранная база рядом с транспортом и понимание реальных локальных деталей еще до бронирования.</p>\n        <figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/hotel-istanbul-en-iyi-bolgeler/sec_1.webp?v=2c568c46b3\" alt=\"Лучшие районы и панорамные виды города Стамбул\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>Лучшие районы и панорамные виды города Стамбул</figcaption></figure>\n        <h2 id=\"sec-2\">2. Сравнение лучших районов в Стамбуле</h2>\n        \n            <div class=\"table-wrap\" style=\"overflow-x:auto;\">\n            <table class=\"uk-compare-table\">\n              <thead><tr><th>Район</th><th>Ключевые особенности</th><th>Ориентир за ночь</th><th>Кому подходит</th></tr></thead>\n              <tbody><tr><td><strong>Султанахмет и Фатих</strong></td><td>Исторический полуостров в пешей доступности от Айя-Софии и Топкапы</td><td>$68–$145</td><td>Первый визит и экскурсии</td></tr><tr><td><strong>Бешикташ и берег Босфора</strong></td><td>Отели 5* на первой линии, панорамы пролива и лучшие рестораны</td><td>$125–$340</td><td>Премиум-отдых и романтика</td></tr><tr><td><strong>Шишли и Нишанташи</strong></td><td>Просторные апарт-отели, резиденции, метро и ведущие торговые центры</td><td>$82–$175</td><td>Семьи и длительные поездки</td></tr><tr><td><strong>Таксим, Галата и Каракёй</strong></td><td>Дизайнерские бутик-отели, трамваи, паромы и яркая вечерняя жизнь</td><td>$75–$160</td><td>Пары и городские исследователи</td></tr><tr><td><strong>Кадыкёй и Мода (Азия)</strong></td><td>Аутентичная гастрономия, набережные и честное соотношение цены и качества</td><td>$60–$120</td><td>Местный колорит и разумный бюджет</td></tr></tbody>\n            </table>\n            </div>\n            \n        <h2 id=\"sec-3\">3. Логистика из аэропорта и главные локации</h2>\n        <p>По прилету в <strong>Международный аэропорт Стамбула (IST) и аэропорт Сабиха Гёкчен (SAW)</strong> удобнее всего использовать <strong>скоростное метро M11 до Гайреттепе, экспресс-автобусы Havaist и линия метро M4 из Сабиха Гёкчен</strong>.</p>\n        <ul><li><strong>Айя-София и площадь Султанахмет</strong></li><li><strong>Дворец Топкапы и парк Гюльхане</strong></li><li><strong>Закатный паром по проливу Босфор</strong></li><li><strong>Галатская башня и квартал Каракёй</strong></li><li><strong>Гранд-Базар и Египетский рынок специй</strong></li><li><strong>Дворец Долмабахче</strong></li><li><strong>Исторические кварталы Балат и Кузгунджук</strong></li></ul>\n        <figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/hotel-istanbul-en-iyi-bolgeler/sec_2.webp?v=208e47a9de\" alt=\"Сравнение отелей, курортов и апартаментов в городе Стамбул\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>Сравнение отелей, курортов и апартаментов в городе Стамбул</figcaption></figure>\n        <h2 id=\"sec-4\">4. Локальная кухня и гастрономия города Стамбул</h2>\n        <ul><li>Традиционный турецкий завтрак с видом на Босфор</li><li>Балык-экмек в Эминёню и свежая фисташковая пахлава в Каракёе</li><li>Блюда османской кухни и кебабы на углях</li><li>Кофейни третьей волны в Бейоглу и Моде</li></ul>\n        <figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/hotel-istanbul-en-iyi-bolgeler/sec_3.webp?v=015b2f7d6c\" alt=\"Исторические улицы и прогулки по городу Стамбул\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>Исторические улицы и прогулки по городу Стамбул</figcaption></figure>\n        <figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/hotel-istanbul-en-iyi-bolgeler/sec_4.webp?v=ff9fcbc5ef\" alt=\"Национальная турецкая кухня и сладости города Стамбул\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>Национальная турецкая кухня и сладости города Стамбул</figcaption></figure>\n        <h2 id=\"sec-5\">5. Частые вопросы о направлении Стамбул</h2>\n        <div class=\"uk-faq-wrap\"><div class=\"uk-faq-item\"><h3>Когда лучше всего планировать поездку в Стамбул?</h3><p>Весна (апрель–июнь) и осень (сентябрь–ноябрь) обеспечивают идеальный баланс мягкой погоды и комфортной загрузки, а бронирование за 3–6 недель открывает лучший выбор.</p></div><div class=\"uk-faq-item\"><h3>Как удобнее добраться из аэропорта в центр города Стамбул?</h3><p>Город обслуживают Международный аэропорт Стамбула (IST) и аэропорт Сабиха Гёкчен (SAW). Оптимальные варианты: скоростное метро M11 до Гайреттепе, экспресс-автобусы Havaist и линия метро M4 из Сабиха Гёкчен. Для ежедневных поездок оформите транспортная карта Istanbulkart.</p></div><div class=\"uk-faq-item\"><h3>Какой район в Стамбуле выбрать для проживания?</h3><p>Для экскурсий лучше всего подходит Султанахмет и Фатих, для семей и апартаментов — Шишли и Нишанташи, а для премиального отдыха — Бешикташ и берег Босфора.</p></div><div class=\"uk-faq-item\"><h3>Какой реальный дневной бюджет закладывать в Стамбуле?</h3><p>Эконом-формат — около $65–$95 в день, комфортный средний уровень — $130–$210, а премиальный отдых — от $320+ на человека.</p></div><div class=\"uk-faq-item\"><h3>В какой валюте выгоднее оплачивать покупки в Турции?</h3><p>Всегда выбирайте списание в турецких лирах (TRY) на терминалах и в банкоматах, отказываясь от мгновенной конвертации, чтобы избежать комиссии 6%–11%.</p></div></div>\n        <aside class=\"uk-deal-box\" data-mode=\"hotel\" style=\"border:1px solid rgba(232,197,90,0.48);background:linear-gradient(135deg,#0f172a,#1e293b);color:#f8fafc;padding:22px;border-radius:16px;margin:26px 0;\"><div class=\"uk-deal-badge\" style=\"color:#e8c55a;font-weight:800;font-size:0.95rem;margin-bottom:6px;\">✨ Живая проверка отелей и апартаментов UcuzaKal</div><div class=\"uk-deal-title\" style=\"font-size:1.18rem;font-weight:800;margin-bottom:8px;\">Стамбул</div><p style=\"margin:0 0 16px;opacity:0.94;line-height:1.7;\">Актуальные варианты на ближайшие даты начинаются от <strong>$59</strong> — проверьте наличие напрямую.</p><a href=\"https://tp.media/r?campaign_id=137&amp;marker=798779&amp;p=4110&amp;trs=597953&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DIstanbul%2520Turkey%2520hotel%26type%3Dhotel\" target=\"_blank\" rel=\"nofollow sponsored noopener\" class=\"uk-deal-cta\" style=\"display:inline-block;background:#e8c55a;color:#0b1120;font-weight:800;padding:12px 24px;border-radius:10px;text-decoration:none;\">Смотреть наличие на ваши даты ➔</a></aside>\n        <section class=\"uk-internal-links\"><h3>Читайте также: подробные гиды по Турции</h3><ul><li><a href=\"https://ucuzakal.pages.dev/blog/flight-soci-istanbul-en-ucuz-gunler/?lang=ru\" style=\"color:#e8c55a;text-decoration:underline;\">Гид по перелету Soçi ➔ Стамбул: оптимальное время бронирования и выбор дней</a></li><li><a href=\"https://ucuzakal.pages.dev/blog/flight-doha-istanbul-en-ucuz-gunler/?lang=ru\" style=\"color:#e8c55a;text-decoration:underline;\">Гид по перелету Доха ➔ Стамбул: оптимальное время бронирования и выбор дней</a></li><li><a href=\"https://ucuzakal.pages.dev/blog/hotel-istanbul-4-gunluk-gezi-plani/?lang=ru\" style=\"color:#e8c55a;text-decoration:underline;\">Идеальный маршрут по Стамбуле на 4 дня: локации, логистика и выбор базы</a></li><li><a href=\"https://ucuzakal.pages.dev/blog/hotel-istanbul-ucuz-donem-butce-ucuz-donem-butce-20261127/?lang=ru\" style=\"color:#e8c55a;text-decoration:underline;\">Когда лучше ехать в Стамбул: календарь сезонов и разумный бюджет</a></li></ul></section>\n        <section class=\"uk-seo-tags\" style=\"margin-top:26px;padding-top:18px;border-top:1px solid rgba(148,163,184,0.18);\"><strong style=\"display:block;font-size:0.9rem;color:#94a3b8;margin-bottom:8px;\">Ключевые темы гида</strong><div><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#где остановиться в Стамбуле</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#лучшие районы Стамбула</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#отели Стамбула у Босфора</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#апартаменты в Стамбуле для семей</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#путеводитель по Стамбулу</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#гид Стамбул</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#отдых в Стамбуле</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#Турция</span></div></section>\n        "
+    },
+    "en": {
+      "title": "Where to Stay in Istanbul: Complete Neighborhood & Hotel Guide",
+      "metaDesc": "Where to Stay in Istanbul: Complete Neighborhood & Hotel Guide — Authoritative UcuzaKal travel guide to districts, transit & local tips.",
+      "excerpt": "Neighborhood-first insider guide comparing walkability, transit lines, and local character. This timeless travel blueprint for Istanbul breaks down neighborhood trade-offs, airport logistics, seasonal rhythms, and insider guidance on where to stay in Istanbul.",
+      "keywords": [
+        "where to stay in Istanbul",
+        "best neighborhoods in Istanbul",
+        "Istanbul travel guide",
+        "Istanbul Bosphorus hotels",
+        "family apartments in Istanbul",
+        "Istanbul neighborhood guide",
+        "Türkiye travel",
+        "UcuzaKal"
+      ],
+      "html": "\n        <div class=\"uk-takeaways\" style=\"background:rgba(232,197,90,0.08);border:1px solid rgba(232,197,90,0.35);border-radius:16px;padding:18px 22px;margin:0 0 24px;\">\n          <strong style=\"color:#f5d678;display:block;margin-bottom:10px;font-size:1.05rem;\">✨ Destination Snapshot at a Glance</strong>\n          <p style=\"margin:0 0 12px;line-height:1.8;\"><strong>At a glance: stay in Sultanahmet &amp; Fatih for walkable sights, choose Şişli &amp; Nişantaşı for spacious family suites, or pick Beşiktaş &amp; Bosphorus Line for flagship luxury in Istanbul.</strong></p>\n          <ul style=\"margin:0;padding-inline-start:20px;line-height:1.8;\">\n            <li><strong>Primary Airports:</strong> Istanbul Airport (IST) and Sabiha Gökçen Airport (SAW).</li>\n            <li><strong>Airport Connections:</strong> the M11 high-speed airport metro to Gayrettepe, Havaist express coaches, and the M4 metro line from SAW.</li>\n            <li><strong>Local Transit Pass:</strong> Istanbulkart transit pass.</li>\n            <li><strong>Daily Budget Range:</strong> $65–$95 | $130–$210 | $320+.</li>\n          </ul>\n        </div>\n        <p class=\"uk-lead\" style=\"font-size:1.12rem;line-height:1.85;font-weight:500;\">Neighborhood-first insider guide comparing walkability, transit lines, and local character. This timeless travel blueprint for Istanbul breaks down neighborhood trade-offs, airport logistics, seasonal rhythms, and insider guidance on where to stay in Istanbul.</p>\n        <div class=\"uk-fit-verdict\" style=\"background:rgba(15,23,42,0.55);border:1px solid rgba(148,163,184,0.28);border-radius:14px;padding:16px 20px;margin:20px 0;line-height:1.75;\"><p style=\"margin:0 0 10px;\"><strong style=\"color:#4ade80;\">✅ Ideal Traveler Profile</strong> Ideal for travelers who want verified neighborhood trade-offs, strong transit access, and local insider advice.</p><p style=\"margin:0;\"><strong style=\"color:#f5d678;\">⚠️ Honest Editorial Heads-Up</strong> Skip nightlife-heavy streets if you are a light sleeper, and always pay card terminals in Turkish Lira (TRY) to avoid dynamic currency fees.</p></div>\n        <h2>🎯 Choosing the Right Neighborhood in Istanbul</h2><p>For landmark-packed itineraries, <strong>Sultanahmet &amp; Fatih</strong> keeps major icons within an easy walk, whereas <strong>Şişli &amp; Nişantaşı</strong> offers quieter streets, modern residences, and stronger space-to-comfort value for families.</p>\n        <aside class=\"uk-deal-box\" data-mode=\"hotel\" style=\"border:1px solid rgba(232,197,90,0.48);background:linear-gradient(135deg,#0f172a,#1e293b);color:#f8fafc;padding:22px;border-radius:16px;margin:26px 0;\"><div class=\"uk-deal-badge\" style=\"color:#e8c55a;font-weight:800;font-size:0.95rem;margin-bottom:6px;\">✨ UcuzaKal Live Stay Availability Check</div><div class=\"uk-deal-title\" style=\"font-size:1.18rem;font-weight:800;margin-bottom:8px;\">Istanbul</div><p style=\"margin:0 0 16px;opacity:0.94;line-height:1.7;\">Verified real-time options currently open around <strong>$59</strong> — inspect live dates and direct booking terms.</p><a href=\"https://tp.media/r?campaign_id=137&amp;marker=798779&amp;p=4110&amp;trs=597953&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DIstanbul%2520Turkey%2520hotel%26type%3Dhotel\" target=\"_blank\" rel=\"nofollow sponsored noopener\" class=\"uk-deal-cta\" style=\"display:inline-block;background:#e8c55a;color:#0b1120;font-weight:800;padding:12px 24px;border-radius:10px;text-decoration:none;\">Explore Live Availability ➔</a></aside>\n        <h2 id=\"sec-1\">1. Seasons, Rhythm &amp; Local Strategy in Istanbul</h2>\n        <p>April–June and September–November combine crisp sightseeing weather with shorter museum lines, while winter delivers atmospheric hammams and quieter luxury stays.</p>\n        <p><strong>UcuzaKal Editorial Insight:</strong> Experienced travelers in Istanbul focus on door-to-door rhythm—pairing walkable transit bases with authentic local neighborhoods rather than chasing surface-level listings.</p>\n        <figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/hotel-istanbul-en-iyi-bolgeler/sec_1.webp?v=2c568c46b3\" alt=\"Top neighborhoods and panoramic skyline of Istanbul\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>Top neighborhoods and panoramic skyline of Istanbul</figcaption></figure>\n        <h2 id=\"sec-2\">2. Top Neighborhoods & Stay Styles in Istanbul</h2>\n        \n            <div class=\"table-wrap\" style=\"overflow-x:auto;\">\n            <table class=\"uk-compare-table\">\n              <thead><tr><th>Neighborhood</th><th>Key Strengths</th><th>Typical Nightly Range</th><th>Best For</th></tr></thead>\n              <tbody><tr><td><strong>Sultanahmet &amp; Fatih</strong></td><td>Historic peninsula steps from Hagia Sophia, Topkapı Palace, and the T1 tram</td><td>$68–$145</td><td>First-timers &amp; history lovers</td></tr><tr><td><strong>Beşiktaş &amp; Bosphorus Line</strong></td><td>Flagship 5-star waterfront hotels, Bosphorus panoramas, and fine dining</td><td>$125–$340</td><td>Luxury stays &amp; honeymoons</td></tr><tr><td><strong>Şişli &amp; Nişantaşı</strong></td><td>Spacious serviced residences, direct metro links, and upscale shopping</td><td>$82–$175</td><td>Families &amp; extended stays</td></tr><tr><td><strong>Taksim, Galata &amp; Karaköy</strong></td><td>Design boutique hotels, ferry access, and vibrant culinary lanes</td><td>$75–$160</td><td>Couples &amp; city explorers</td></tr><tr><td><strong>Kadıköy &amp; Moda (Asian Side)</strong></td><td>Authentic local dining, seaside parks, and relaxed neighborhood charm</td><td>$60–$120</td><td>Local character &amp; value</td></tr></tbody>\n            </table>\n            </div>\n            \n        <h2 id=\"sec-3\">3. Airport Transfers &amp; Essential Highlights in Istanbul</h2>\n        <p>Arriving through <strong>Istanbul Airport (IST) and Sabiha Gökçen Airport (SAW)</strong> links smoothly with <strong>the M11 high-speed airport metro to Gayrettepe, Havaist express coaches, and the M4 metro line from SAW</strong>.</p>\n        <ul><li><strong>Hagia Sophia &amp; Sultanahmet Square</strong></li><li><strong>Topkapı Palace &amp; Gülhane Park</strong></li><li><strong>Sunset Bosphorus Ferry Crossing</strong></li><li><strong>Galata Tower &amp; Karaköy Waterfront</strong></li><li><strong>Grand Bazaar &amp; Egyptian Spice Market</strong></li><li><strong>Dolmabahçe Palace</strong></li><li><strong>Colorful Streets of Balat &amp; Kuzguncuk</strong></li></ul>\n        <figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/hotel-istanbul-en-iyi-bolgeler/sec_2.webp?v=208e47a9de\" alt=\"Hotel, resort, and apartment stay options in Istanbul\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>Hotel, resort, and apartment stay options in Istanbul</figcaption></figure>\n        <h2 id=\"sec-4\">4. Authentic Local Turkish Food &amp; Culinary Traditions</h2>\n        <ul><li>Full Turkish spread breakfast overlooking the Bosphorus</li><li>Grilled fish wraps in Eminönü and pistachio baklava in Karaköy</li><li>Slow-cooked Ottoman stews and charcoal-grilled kebabs</li><li>Specialty coffee roasters across Beyoğlu and Moda</li></ul>\n        <figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/hotel-istanbul-en-iyi-bolgeler/sec_3.webp?v=015b2f7d6c\" alt=\"Historic quarters and sightseeing route in Istanbul\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>Historic quarters and sightseeing route in Istanbul</figcaption></figure>\n        <figure class=\"uk-article-figure\"><div class=\"uk-fig-frame\" style=\"aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#0b1120;\"><img src=\"https://ucuzakal.pages.dev/assets/blog/images/hotel-istanbul-en-iyi-bolgeler/sec_4.webp?v=ff9fcbc5ef\" alt=\"Authentic local Turkish gastronomy and sweets in Istanbul\" width=\"1200\" height=\"675\" loading=\"lazy\" decoding=\"async\" style=\"width:100%;height:100%;object-fit:cover;object-position:center;display:block;\" /></div><figcaption>Authentic local Turkish gastronomy and sweets in Istanbul</figcaption></figure>\n        <h2 id=\"sec-5\">5. Frequently Asked Questions</h2>\n        <div class=\"uk-faq-wrap\"><div class=\"uk-faq-item\"><h3>When is the best season to visit Istanbul?</h3><p>April–June and September–November pair comfortable sightseeing temperatures with calmer crowds, while planning 3–6 weeks ahead gives the broadest accommodation and flight choice.</p></div><div class=\"uk-faq-item\"><h3>What is the smoothest airport transfer into Istanbul?</h3><p>Arrivals via Istanbul Airport (IST) and Sabiha Gökçen Airport (SAW) connect efficiently through the M11 high-speed airport metro to Gayrettepe, Havaist express coaches, and the M4 metro line from SAW. Picking up Istanbulkart transit pass streamlines citywide public transit.</p></div><div class=\"uk-faq-item\"><h3>Which neighborhood is best to stay in Istanbul?</h3><p>Stay in Sultanahmet &amp; Fatih for first-time landmarks, Şişli &amp; Nişantaşı for spacious family residences, or Beşiktaş &amp; Bosphorus Line for luxury stays.</p></div><div class=\"uk-faq-item\"><h3>What is a realistic daily travel budget in Istanbul?</h3><p>Plan around $65–$95 per day for value travel, $130–$210 for mid-range comfort, and $320+ for 5-star luxury dining and stays.</p></div><div class=\"uk-faq-item\"><h3>Should I pay card terminals in Turkish Lira (TRY)?</h3><p>Yes—always select Turkish Lira (TRY) at POS terminals and ATMs. Declining Dynamic Currency Conversion avoids hidden 6%–11% exchange markups.</p></div></div>\n        <aside class=\"uk-deal-box\" data-mode=\"hotel\" style=\"border:1px solid rgba(232,197,90,0.48);background:linear-gradient(135deg,#0f172a,#1e293b);color:#f8fafc;padding:22px;border-radius:16px;margin:26px 0;\"><div class=\"uk-deal-badge\" style=\"color:#e8c55a;font-weight:800;font-size:0.95rem;margin-bottom:6px;\">✨ UcuzaKal Live Stay Availability Check</div><div class=\"uk-deal-title\" style=\"font-size:1.18rem;font-weight:800;margin-bottom:8px;\">Istanbul</div><p style=\"margin:0 0 16px;opacity:0.94;line-height:1.7;\">Verified real-time options currently open around <strong>$59</strong> — inspect live dates and direct booking terms.</p><a href=\"https://tp.media/r?campaign_id=137&amp;marker=798779&amp;p=4110&amp;trs=597953&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DIstanbul%2520Turkey%2520hotel%26type%3Dhotel\" target=\"_blank\" rel=\"nofollow sponsored noopener\" class=\"uk-deal-cta\" style=\"display:inline-block;background:#e8c55a;color:#0b1120;font-weight:800;padding:12px 24px;border-radius:10px;text-decoration:none;\">Check Your Travel Dates ➔</a></aside>\n        <section class=\"uk-internal-links\"><h3>Continue Exploring: Related Türkiye Destination Guides</h3><ul><li><a href=\"https://ucuzakal.pages.dev/blog/flight-soci-istanbul-en-ucuz-gunler/?lang=en\" style=\"color:#e8c55a;text-decoration:underline;\">Soçi ➔ Istanbul Flight Planning Guide: Best Booking Windows &amp; Route Timing</a></li><li><a href=\"https://ucuzakal.pages.dev/blog/flight-doha-istanbul-en-ucuz-gunler/?lang=en\" style=\"color:#e8c55a;text-decoration:underline;\">Doha ➔ Istanbul Flight Planning Guide: Best Booking Windows &amp; Route Timing</a></li><li><a href=\"https://ucuzakal.pages.dev/blog/hotel-istanbul-4-gunluk-gezi-plani/?lang=en\" style=\"color:#e8c55a;text-decoration:underline;\">The Ultimate 4-Day Istanbul Itinerary: Landmarks, Transit &amp; Where to Base Yourself</a></li><li><a href=\"https://ucuzakal.pages.dev/blog/hotel-istanbul-ucuz-donem-butce-ucuz-donem-butce-20261127/?lang=en\" style=\"color:#e8c55a;text-decoration:underline;\">Best Time to Visit Istanbul: Seasonal Calendar &amp; Smart Travel Budget Guide</a></li></ul></section>\n        <section class=\"uk-seo-tags\" style=\"margin-top:26px;padding-top:18px;border-top:1px solid rgba(148,163,184,0.18);\"><strong style=\"display:block;font-size:0.9rem;color:#94a3b8;margin-bottom:8px;\">Explore Related Topics</strong><div><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#where to stay in Istanbul</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#best neighborhoods in Istanbul</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#Istanbul travel guide</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#Istanbul Bosphorus hotels</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#family apartments in Istanbul</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#Istanbul neighborhood guide</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#Türkiye travel</span><span style=\"display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.82rem;background:rgba(232,197,90,0.10);border:1px solid rgba(232,197,90,0.28);color:#f5d678;margin:4px;\">#UcuzaKal</span></div></section>\n        "
+    }
+  }
+}

@@ -1,6 +1,45 @@
 {
-  "updatedAt": "2026-12-08T17:59:40.530232+00:00",
+  "updatedAt": "2026-12-09T20:26:06.673976+00:00",
   "posts": [
+    {
+      "slug": "hotel-istanbul-en-iyi-bolgeler",
+      "category": "hotel",
+      "clusterAngle": "districts",
+      "templateType": "hotel_blog",
+      "status": "published",
+      "city": "İstanbul",
+      "cityEn": "Istanbul",
+      "cities": {
+        "tr": "İstanbul",
+        "ar": "إسطنبول",
+        "ru": "Стамбул",
+        "en": "Istanbul"
+      },
+      "routeLabel": "",
+      "title": "İstanbul'da Nerede Kalınır? Semtler, Ulaşım ve Konaklama Rehberi",
+      "excerpt": "Semt bazlı yürüyüş mesafesi, metro/tramvay erişimi, gece sakinliği ve atmosfer karşılaştırması. İstanbul için hazırlanan bu kapsamlı başucu rehberi; doğru konum seçimi, havalimanı bağlantıları, mevsim dengesi ve İstanbul'da nerede kalınır odaklı saha notlarını bir araya getirir.",
+      "titles": {
+        "tr": "İstanbul'da Nerede Kalınır? Semtler, Ulaşım ve Konaklama Rehberi",
+        "ar": "أين تقيم في إسطنبول؟ الدليل الكامل لأفضل الأحياء والمواصلات",
+        "ru": "Где остановиться в Стамбуле: подробный гид по районам и отелям",
+        "en": "Where to Stay in Istanbul: Complete Neighborhood & Hotel Guide"
+      },
+      "excerpts": {
+        "tr": "Semt bazlı yürüyüş mesafesi, metro/tramvay erişimi, gece sakinliği ve atmosfer karşılaştırması. İstanbul için hazırlanan bu kapsamlı başucu rehberi; doğru konum seçimi, havalimanı bağlantıları, mevsim dengesi ve İstanbul'da nerede kalınır odaklı saha notlarını bir araya getirir.",
+        "ar": "مقارنة ميدانية شاملة لأحياء السكن حسب قرب المواصلات والمعالم والهدوء الليلي ومستوى الأمان. يأخذك هذا الدليل المرجعي الشامل حول إسطنبول في جولة دقيقة تغطي اختيار الموقع المثالي، تفاصيل المواصلات، وأهم النصائح الميدانية حول فنادق إسطنبول تقسيم.",
+        "ru": "Детальный разбор районов с акцентом на транспорт, тишину и близость к знаковым локациям. В этом подробном путеводителе по направлению Стамбул собраны проверенные советы по выбору района, транспорту, сезонности и ключевым нюансам «где остановиться в Стамбуле».",
+        "en": "Neighborhood-first insider guide comparing walkability, transit lines, and local character. This timeless travel blueprint for Istanbul breaks down neighborhood trade-offs, airport logistics, seasonal rhythms, and insider guidance on where to stay in Istanbul."
+      },
+      "heroImage": "https://ucuzakal.pages.dev/assets/blog/images/hotel-istanbul-en-iyi-bolgeler/hero.webp?v=99c571d791",
+      "heroHash": "99c571d791",
+      "jsonUrl": "https://ucuzakal.pages.dev/assets/blog/posts/hotel-istanbul-en-iyi-bolgeler.json",
+      "affiliateUrl": "https://tp.media/r?campaign_id=137&marker=798779&p=4110&trs=597953&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DIstanbul%2520Turkey%2520hotel%26type%3Dhotel",
+      "price": "$59",
+      "wordCountTr": 936,
+      "readingTimeMin": 8,
+      "publishedAt": "2026-12-09T20:26:06.673976+00:00",
+      "updatedAt": "2026-12-09T20:26:06.673976+00:00"
+    },
     {
       "slug": "flight-soci-istanbul-en-ucuz-gunler",
       "category": "flight",
@@ -1874,5 +1913,5 @@
       "updatedAt": "2026-12-05T22:53:21.616715+00:00"
     }
   ],
-  "totalPosts": 48
+  "totalPosts": 49
 }

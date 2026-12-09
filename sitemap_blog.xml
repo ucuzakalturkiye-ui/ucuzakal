@@ -3,9 +3,35 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://ucuzakal.pages.dev/blog/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://ucuzakal.pages.dev/blog/hotel-istanbul-en-iyi-bolgeler/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/hotel-istanbul-en-iyi-bolgeler/hero.webp?v=99c571d791</image:loc>
+      <image:title>İstanbul&#x27;da Nerede Kalınır? Semtler, Ulaşım ve Konaklama Rehberi</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/hotel-istanbul-en-iyi-bolgeler/sec_1.webp?v=2c568c46b3</image:loc>
+      <image:title>İstanbul en iyi konaklama bölgeleri ve şehir manzarası</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/hotel-istanbul-en-iyi-bolgeler/sec_2.webp?v=208e47a9de</image:loc>
+      <image:title>İstanbul otel, resort ve apart daire seçenekleri</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/hotel-istanbul-en-iyi-bolgeler/sec_3.webp?v=015b2f7d6c</image:loc>
+      <image:title>İstanbul öne çıkan duraklar ve gezi rotası</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/hotel-istanbul-en-iyi-bolgeler/sec_4.webp?v=ff9fcbc5ef</image:loc>
+      <image:title>İstanbul yerel gastronomi ve geleneksel Türk mutfağı</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://ucuzakal.pages.dev/blog/flight-soci-istanbul-en-ucuz-gunler/</loc>
