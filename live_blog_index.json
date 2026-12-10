@@ -1,6 +1,45 @@
 {
-  "updatedAt": "2026-12-09T20:26:06.673976+00:00",
+  "updatedAt": "2026-12-10T22:18:29.451648+00:00",
   "posts": [
+    {
+      "slug": "flight-istanbul-moskova-en-ucuz-gunler",
+      "category": "flight",
+      "clusterAngle": "cheapest_dates",
+      "templateType": "flight_blog",
+      "status": "published",
+      "city": "İstanbul",
+      "cityEn": "Istanbul",
+      "cities": {
+        "tr": "İstanbul",
+        "ar": "إسطنبول",
+        "ru": "Стамбул",
+        "en": "Istanbul"
+      },
+      "routeLabel": "İstanbul ➔ Moskova",
+      "title": "İstanbul ➔ Moskova Uçuş Rehberi: En Doğru Rezervasyon Zamanı ve Rota Planlaması",
+      "excerpt": "Haftalık uçuş yoğunluğu, erken rezervasyon penceresi ve sezonlara göre rota planlama stratejisi. İstanbul ➔ Moskova için hazırlanan bu kapsamlı başucu rehberi; doğru konum seçimi, havalimanı bağlantıları, mevsim dengesi ve İstanbul uçuş rehberi odaklı saha notlarını bir araya getirir.",
+      "titles": {
+        "tr": "İstanbul ➔ Moskova Uçuş Rehberi: En Doğru Rezervasyon Zamanı ve Rota Planlaması",
+        "ar": "دليل السفر الجوي على خط إسطنبول ← موسكو: أفضل توقيت للحجز وتخطيط الرحلة",
+        "ru": "Гид по перелету Стамбул ➔ Москва: оптимальное время бронирования и выбор дней",
+        "en": "Istanbul ➔ Moscow Flight Planning Guide: Best Booking Windows & Route Timing"
+      },
+      "excerpts": {
+        "tr": "Haftalık uçuş yoğunluğu, erken rezervasyon penceresi ve sezonlara göre rota planlama stratejisi. İstanbul ➔ Moskova için hazırlanan bu kapsamlı başucu rehberi; doğru konum seçimi, havalimanı bağlantıları, mevsim dengesi ve İstanbul uçuş rehberi odaklı saha notlarını bir araya getirir.",
+        "ar": "دليل شامل حول أنسب أيام الأسبوع للطيران، نافذة الحجز المثالية، وتفادي أوقات الذروة الموسمية. يأخذك هذا الدليل المرجعي الشامل حول إسطنبول ← موسكو في جولة دقيقة تغطي اختيار الموقع المثالي، تفاصيل المواصلات، وأهم النصائح الميدانية حول دليل الطيران إلى إسطنبول.",
+        "ru": "Разбор лучших дней вылета, сезонных пиков и стратегии раннего планирования перелета. В этом подробном путеводителе по направлению Стамбул ➔ Москва собраны проверенные советы по выбору района, транспорту, сезонности и ключевым нюансам «авиабилеты стамбул москва».",
+        "en": "Evergreen blueprint covering weekly fare patterns, booking windows, and seasonal timing. This timeless travel blueprint for Istanbul ➔ Moscow breaks down neighborhood trade-offs, airport logistics, seasonal rhythms, and insider guidance on Istanbul flight guide."
+      },
+      "heroImage": "https://ucuzakal.pages.dev/assets/blog/images/flight-istanbul-moskova-en-ucuz-gunler/hero.webp?v=adeebcf6fd",
+      "heroHash": "adeebcf6fd",
+      "jsonUrl": "https://ucuzakal.pages.dev/assets/blog/posts/flight-istanbul-moskova-en-ucuz-gunler.json",
+      "affiliateUrl": "https://tp.media/r?campaign_id=100&marker=798779&p=4114&trs=597953&u=https%3A%2F%2Fwww.aviasales.com%2Fsearch%2FIST2512SVO1",
+      "price": "$68",
+      "wordCountTr": 858,
+      "readingTimeMin": 8,
+      "publishedAt": "2026-12-10T22:18:29.451648+00:00",
+      "updatedAt": "2026-12-10T22:18:29.451648+00:00"
+    },
     {
       "slug": "hotel-istanbul-en-iyi-bolgeler",
       "category": "hotel",
@@ -1913,5 +1952,5 @@
       "updatedAt": "2026-12-05T22:53:21.616715+00:00"
     }
   ],
-  "totalPosts": 49
+  "totalPosts": 50
 }

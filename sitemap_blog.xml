@@ -3,9 +3,35 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://ucuzakal.pages.dev/blog/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://ucuzakal.pages.dev/blog/flight-istanbul-moskova-en-ucuz-gunler/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/flight-istanbul-moskova-en-ucuz-gunler/hero.webp?v=adeebcf6fd</image:loc>
+      <image:title>İstanbul ➔ Moskova Uçuş Rehberi: En Doğru Rezervasyon Zamanı ve Rota Planlaması</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/flight-istanbul-moskova-en-ucuz-gunler/sec_1.webp?v=fcbb68f264</image:loc>
+      <image:title>İstanbul uçuş ve havalimanı terminali rehberi</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/flight-istanbul-moskova-en-ucuz-gunler/sec_2.webp?v=66693a21e4</image:loc>
+      <image:title>İstanbul varış sonrası şehir merkezi ve ulaşım</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/flight-istanbul-moskova-en-ucuz-gunler/sec_3.webp?v=c9a68189bf</image:loc>
+      <image:title>İstanbul gezi rotası ve en güzel manzaralar</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/flight-istanbul-moskova-en-ucuz-gunler/sec_4.webp?v=d27f64f4e1</image:loc>
+      <image:title>İstanbul yerel Türk mutfağı ve lezzetler</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://ucuzakal.pages.dev/blog/hotel-istanbul-en-iyi-bolgeler/</loc>
