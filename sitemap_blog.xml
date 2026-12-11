@@ -3,9 +3,35 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://ucuzakal.pages.dev/blog/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://ucuzakal.pages.dev/blog/hotel-bursa-ucuz-donem-butce/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/hotel-bursa-ucuz-donem-butce/hero.webp?v=703fe319dd</image:loc>
+      <image:title>Bursa&#x27;a Ne Zaman Gidilir? Mevsim Takvimi ve Akıllı Bütçe Rehberi</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/hotel-bursa-ucuz-donem-butce/sec_1.webp?v=c653632c3d</image:loc>
+      <image:title>Bursa en iyi konaklama bölgeleri ve şehir manzarası</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/hotel-bursa-ucuz-donem-butce/sec_2.webp?v=394ae25f87</image:loc>
+      <image:title>Bursa otel, resort ve apart daire seçenekleri</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/hotel-bursa-ucuz-donem-butce/sec_3.webp?v=003500e4b4</image:loc>
+      <image:title>Bursa öne çıkan duraklar ve gezi rotası</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ucuzakal.pages.dev/assets/blog/images/hotel-bursa-ucuz-donem-butce/sec_4.webp?v=dcf25fa7fe</image:loc>
+      <image:title>Bursa yerel gastronomi ve geleneksel Türk mutfağı</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://ucuzakal.pages.dev/blog/flight-istanbul-moskova-en-ucuz-gunler/</loc>

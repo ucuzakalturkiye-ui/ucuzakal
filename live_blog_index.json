@@ -1,6 +1,45 @@
 {
-  "updatedAt": "2026-12-10T22:18:29.451648+00:00",
+  "updatedAt": "2026-12-11T23:10:03.709162+00:00",
   "posts": [
+    {
+      "slug": "hotel-bursa-ucuz-donem-butce",
+      "category": "hotel",
+      "clusterAngle": "budget_seasons",
+      "templateType": "hotel_blog",
+      "status": "published",
+      "city": "Bursa",
+      "cityEn": "Bursa",
+      "cities": {
+        "tr": "Bursa",
+        "ar": "بورصة",
+        "ru": "Бурса",
+        "en": "Bursa"
+      },
+      "routeLabel": "",
+      "title": "Bursa'a Ne Zaman Gidilir? Mevsim Takvimi ve Akıllı Bütçe Rehberi",
+      "excerpt": "Dört mevsim hava durumu, kalabalık yoğunluğu, omuz sezon avantajları ve gerçek günlük bütçe planı. Bursa için hazırlanan bu kapsamlı başucu rehberi; doğru konum seçimi, havalimanı bağlantıları, mevsim dengesi ve Bursa'da nerede kalınır odaklı saha notlarını bir araya getirir.",
+      "titles": {
+        "tr": "Bursa'a Ne Zaman Gidilir? Mevsim Takvimi ve Akıllı Bütçe Rehberi",
+        "ar": "متى تزور بورصة؟ دليل الفصول الأربعة وتخطيط الميزانية بذكاء",
+        "ru": "Когда лучше ехать в Бурсу: календарь сезонов и разумный бюджет",
+        "en": "Best Time to Visit Bursa: Seasonal Calendar & Smart Travel Budget Guide"
+      },
+      "excerpts": {
+        "tr": "Dört mevsim hava durumu, kalabalık yoğunluğu, omuz sezon avantajları ve gerçek günlük bütçe planı. Bursa için hazırlanan bu kapsamlı başucu rehberi; doğru konum seçimi, havalimanı bağlantıları, mevsim dengesi ve Bursa'da nerede kalınır odaklı saha notlarını bir araya getirir.",
+        "ar": "تحليل الطقس والازدحام على مدار العام مع جدول مصاريف يومية واقعية ونصائح تفادي التكاليف الخفية. يأخذك هذا الدليل المرجعي الشامل حول بورصة في جولة دقيقة تغطي اختيار الموقع المثالي، تفاصيل المواصلات، وأهم النصائح الميدانية حول فنادق بورصة تركيا 5 نجوم.",
+        "ru": "Погода по сезонам, загрузка курортов, таблица реальных трат и защита от скрытых комиссий. В этом подробном путеводителе по направлению Бурса собраны проверенные советы по выбору района, транспорту, сезонности и ключевым нюансам «где остановиться в Бурсе».",
+        "en": "Season-by-season weather, crowd levels, shoulder-season advantages, and realistic daily costs. This timeless travel blueprint for Bursa breaks down neighborhood trade-offs, airport logistics, seasonal rhythms, and insider guidance on where to stay in Bursa."
+      },
+      "heroImage": "https://ucuzakal.pages.dev/assets/blog/images/hotel-bursa-ucuz-donem-butce/hero.webp?v=703fe319dd",
+      "heroHash": "703fe319dd",
+      "jsonUrl": "https://ucuzakal.pages.dev/assets/blog/posts/hotel-bursa-ucuz-donem-butce.json",
+      "affiliateUrl": "https://tp.media/r?campaign_id=137&marker=798779&p=4110&trs=597953&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fsearch%2Fresult%2F%3Fquery%3DBursa%2520Turkey%2520hotel%26type%3Dhotel",
+      "price": "$61",
+      "wordCountTr": 904,
+      "readingTimeMin": 8,
+      "publishedAt": "2026-12-11T23:10:03.709162+00:00",
+      "updatedAt": "2026-12-11T23:10:03.709162+00:00"
+    },
     {
       "slug": "flight-istanbul-moskova-en-ucuz-gunler",
       "category": "flight",
@@ -1952,5 +1991,5 @@
       "updatedAt": "2026-12-05T22:53:21.616715+00:00"
     }
   ],
-  "totalPosts": 50
+  "totalPosts": 51
 }
